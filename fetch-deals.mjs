@@ -75,8 +75,34 @@ async function epic() {
   return out;
 }
 
+const FEEDS = [
+  ["PC Gamer", "https://www.pcgamer.com/rss/"],
+  ["Rock Paper Shotgun", "https://www.rockpapershotgun.com/feed"],
+  ["Eurogamer", "https://www.eurogamer.net/feed"],
+];
+const dec = (s) => s.replace(/<!\[CDATA\[|\]\]>/g, "").replace(/&amp;/g, "&").replace(/&#8217;|&#039;/g, "’").replace(/&#8211;/g, "–").replace(/&quot;|&#8220;|&#8221;/g, '"').replace(/&lt;|&gt;/g, "").trim();
+async function news() {
+  const out = [];
+  for (const [src, url] of FEEDS) {
+    try {
+      const r = await fetch(url, H); if (!r.ok) throw new Error(r.status);
+      const xml = await r.text();
+      const items = [...xml.matchAll(/<(item|entry)[ >][\s\S]*?<\/\1>/g)].slice(0, 6);
+      for (const m of items) {
+        const b = m[0];
+        const t = b.match(/<title[^>]*>([\s\S]*?)<\/title>/)?.[1];
+        const l = b.match(/<link[^>]*href="([^"]+)"/)?.[1] || b.match(/<link[^>]*>\s*(?:<!\[CDATA\[)?\s*(https?:[^<\s\]]+)/)?.[1];
+        const dt = b.match(/<(?:pubDate|published|updated)>([\s\S]*?)<\/(?:pubDate|published|updated)>/)?.[1];
+        if (t && l) out.push({ t: dec(t), u: l, s: src, d: dt ? new Date(dt).toISOString() : "" });
+      }
+    } catch (e) { console.error(src, "haber hatası:", e.message); }
+  }
+  return out.sort((a, b) => (b.d || "").localeCompare(a.d || "")).slice(0, 20);
+}
+
 const games = [];
 for (const fn of [epic, steam]) { try { games.push(...(await fn())); } catch (e) { console.error(fn.name, "hata:", e.message); } }
 if (!games.length) { console.error("Hiç veri alınamadı, games.json değiştirilmedi."); process.exit(1); }
-writeFileSync("games.json", JSON.stringify({ updated: new Date().toISOString(), games }, null, 1));
-console.log(games.length + " oyun yazıldı.");
+const newsList = await news();
+writeFileSync("games.json", JSON.stringify({ updated: new Date().toISOString(), games, news: newsList }, null, 1));
+console.log(games.length + " oyun, " + newsList.length + " haber yazıldı.");
