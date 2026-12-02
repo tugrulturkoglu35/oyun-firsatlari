@@ -1,5 +1,5 @@
 // Steam + Epic fırsatlarını çeker, TL fiyatlarıyla games.json yazar. Node 18+ gerekir.
-import { writeFileSync } from "node:fs";
+import { writeFileSync, readFileSync } from "node:fs";
 
 const H = { headers: { "User-Agent": "Mozilla/5.0" } };
 const getJson = async (u) => { const r = await fetch(u, H); if (!r.ok) throw new Error(r.status + " " + u); return r.json(); };
@@ -100,9 +100,93 @@ async function news() {
   return out.sort((a, b) => (b.d || "").localeCompare(a.d || "")).slice(0, 20);
 }
 
+const SITE = "https://tugrulturkoglu35.github.io/oyun-firsatlari/";
+
+// Epic indirimleri (resmi olmayan GraphQL; engellenirse atlanır)
+async function epicSale() {
+  const query = `query q($allowCountries:String,$count:Int,$country:String!,$locale:String,$onSale:Boolean,$sortBy:String,$sortDir:String){Catalog{searchStore(allowCountries:$allowCountries,count:$count,country:$country,locale:$locale,onSale:$onSale,sortBy:$sortBy,sortDir:$sortDir){elements{title description productSlug urlSlug offerMappings{pageSlug} price(country:$country){totalPrice{discountPrice originalPrice currencyCode currencyInfo{decimals}}}}}}}`;
+  const variables = { country: "TR", allowCountries: "TR", locale: "tr", count: 60, onSale: true, sortBy: "releaseDate", sortDir: "DESC" };
+  const r = await fetch("https://store.epicgames.com/graphql", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", "User-Agent": "Mozilla/5.0", Referer: "https://store.epicgames.com/tr/browse" },
+    body: JSON.stringify({ query, variables }),
+  });
+  if (!r.ok) throw new Error(r.status + " epic graphql");
+  const d = await r.json();
+  const out = [];
+  for (const el of d.data.Catalog.searchStore.elements) {
+    const tp = el.price?.totalPrice; if (!tp || !(tp.originalPrice > tp.discountPrice)) continue;
+    const div = 10 ** (tp.currencyInfo?.decimals ?? 2);
+    const slug = el.offerMappings?.[0]?.pageSlug || el.productSlug || el.urlSlug;
+    const desc = short(strip(el.description));
+    out.push({
+      n: el.title, s: "epic", o: tp.originalPrice / div, p: tp.discountPrice / div, cur: tp.currencyCode || "TRY",
+      c: cats(el.title + " " + desc), d: desc, e: "",
+      u: slug ? `https://store.epicgames.com/tr/p/${slug.replace(/\/home$/, "")}` : "https://store.epicgames.com/tr/",
+    });
+  }
+  return out;
+}
+
+// İngilizce -> Türkçe çeviri (anahtarsız, ücretsiz servisler; olmazsa null)
+async function tr(text) {
+  try {
+    const d = await getJson("https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=tr&dt=t&q=" + encodeURIComponent(text));
+    const t = d[0].map((x) => x[0]).join("");
+    if (t) return t;
+  } catch {}
+  try {
+    const d = await getJson("https://api.mymemory.translated.net/get?q=" + encodeURIComponent(text) + "&langpair=en|tr");
+    const t = d.responseData?.translatedText;
+    if (t && !/MYMEMORY|QUERY LENGTH/i.test(t)) return t;
+  } catch {}
+  return null;
+}
+
+// Discord bildirimi (DISCORD_WEBHOOK tanımlıysa, sadece YENİ şeyler varsa)
+async function notify(games, newsList, prev) {
+  const hook = process.env.DISCORD_WEBHOOK;
+  if (!hook) return console.log("DISCORD_WEBHOOK yok, bildirim atlandı.");
+  const seen = new Set((prev.games || []).map((g) => g.s + "|" + g.n));
+  const seenNews = new Set((prev.news || []).map((n) => n.u));
+  const fresh = games.filter((g) => !seen.has(g.s + "|" + g.n));
+  const freshNews = newsList.filter((n) => !seenNews.has(n.u)).slice(0, 3);
+  if (!fresh.length && !freshNews.length) return console.log("Yeni bir şey yok, bildirim atlandı.");
+  const money = (v, c) => v.toLocaleString("tr-TR", { style: "currency", currency: c || "TRY", maximumFractionDigits: v < 100 ? 2 : 0 });
+  const ic = (g) => (g.s === "steam" ? "🟦 Steam" : "⬛ Epic");
+  const free = fresh.filter((g) => g.p === 0);
+  const sale = fresh.filter((g) => g.p > 0).sort((a, b) => a.p - b.p).slice(0, 8);
+  let msg = "🎮 **Yeni oyun fırsatları**\n";
+  if (free.length) msg += "\n🆓 **Ücretsiz**\n" + free.map((g) => `${ic(g)} · [${g.n}](<${g.u}>) ${g.e ? "· " + g.e : ""}`).join("\n") + "\n";
+  if (sale.length) msg += "\n💸 **İndirimde**\n" + sale.map((g) => `${ic(g)} · [${g.n}](<${g.u}>) · ${money(g.p, g.cur)} (-%${Math.round((1 - g.p / g.o) * 100)})`).join("\n") + "\n";
+  if (freshNews.length) msg += "\n📰 **Haberler**\n" + freshNews.map((n) => `[${n.t}](<${n.u}>)`).join("\n") + "\n";
+  msg += `\n🔗 ${SITE}`;
+  const r = await fetch(hook, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ content: msg.slice(0, 1900) }) });
+  console.log("Discord yanıtı:", r.status);
+}
+
+let prev = {};
+try { prev = JSON.parse(readFileSync("games.json", "utf8")); } catch {}
+
 const games = [];
-for (const fn of [epic, steam]) { try { games.push(...(await fn())); } catch (e) { console.error(fn.name, "hata:", e.message); } }
+for (const fn of [epic, epicSale, steam]) {
+  try {
+    const items = await fn();
+    for (const it of items) if (!games.some((g) => g.s === it.s && g.n === it.n)) games.push(it);
+  } catch (e) { console.error(fn.name, "hata:", e.message); }
+}
 if (!games.length) { console.error("Hiç veri alınamadı, games.json değiştirilmedi."); process.exit(1); }
-const newsList = await news();
+
+const cache = new Map((prev.news || []).filter((n) => n.o).map((n) => [n.u, n]));
+const newsList = [];
+for (const n of await news()) {
+  const c = cache.get(n.u);
+  if (c) { newsList.push(c); continue; }
+  const t = await tr(n.t);
+  newsList.push(t ? { ...n, t, o: n.t } : n);
+  await sleep(300);
+}
+
 writeFileSync("games.json", JSON.stringify({ updated: new Date().toISOString(), games, news: newsList }, null, 1));
 console.log(games.length + " oyun, " + newsList.length + " haber yazıldı.");
+try { await notify(games, newsList, prev); } catch (e) { console.error("Discord hatası:", e.message); }

@@ -97,9 +97,9 @@ h="";CATS.forEach(function(c){h+='<span class="chip '+(F.cats[c]?"on":"")+'" dat
 function renderNews(){
 var h="";NEWS.forEach(function(n){
 var dt=n.d?new Date(n.d).toLocaleDateString("tr-TR",{day:"numeric",month:"long"}):"";
-h+='<a class="g" href="'+n.u+'" target="_blank" rel="noopener" style="color:inherit;text-decoration:none"><div class="l"><div class="t" style="font-size:15px">'+n.t+'</div><div class="tags"><span class="tag">'+n.s+'</span>'+(dt?'<span class="tag">'+dt+'</span>':'')+'</div></div></a>'});
+h+='<a class="g" href="'+n.u+'" target="_blank" rel="noopener" style="color:inherit;text-decoration:none"><div class="l"><div class="t" style="font-size:15px">'+n.t+'</div>'+(n.o?'<div class="d">'+n.o+'</div>':'')+'<div class="tags"><span class="tag">'+n.s+'</span>'+(dt?'<span class="tag">'+dt+'</span>':'')+'</div></div></a>'});
 $("list").className="";$("list").innerHTML=h||'<div class="empty">Henüz haber yok. Bir sonraki güncellemeyi bekle.</div>';
-$("foot").textContent=NEWS.length+" haber · Kaynaklar İngilizce · Güncelleme: "+UPDATED}
+$("foot").textContent=NEWS.length+" haber · Başlıklar otomatik çevrilir · Güncelleme: "+UPDATED}
 function render(){
 if(TAB=="news"){renderNews();return}
 var any=Object.keys(F.stores).filter(function(k){return F.stores[k]}),ac=Object.keys(F.cats).filter(function(k){return F.cats[k]});
