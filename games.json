@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:09:06.055Z",
+ "updated": "2026-12-02T21:14:10.231Z",
  "games": [
   {
    "n": "Firestone – Idle Clicker Online RPG",
@@ -58,6 +58,21 @@
    "u": "https://store.steampowered.com/app/1174180"
   },
   {
+   "n": "Cyberpunk 2077",
+   "s": "steam",
+   "o": 2287.2,
+   "p": 685.8,
+   "cur": "TRY",
+   "pu": 13.49,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Cyberpunk 2077, karanlık bir gelecekte güç, gösteriş ve vücut modifikasyonu çılgınlığına kapılmış Night City kümekentinde geçen bir açık dünya aksiyon macera…",
+   "e": "Bitiş: 11.12.2026",
+   "u": "https://store.steampowered.com/app/1091500"
+  },
+  {
    "n": "Grand Theft Auto V Enhanced",
    "s": "steam",
    "o": 2287.2,
@@ -74,19 +89,16 @@
    "u": "https://store.steampowered.com/app/3240220"
   },
   {
-   "n": "Cyberpunk 2077",
+   "n": "Warhammer 40,000: Dawn of War IV Commander Edition",
    "s": "steam",
-   "o": 2287.2,
-   "p": 685.8,
+   "o": 3431.06,
+   "p": 3087.9,
    "cur": "TRY",
-   "pu": 13.49,
-   "c": [
-    "aksiyon",
-    "macera"
-   ],
-   "d": "Cyberpunk 2077, karanlık bir gelecekte güç, gösteriş ve vücut modifikasyonu çılgınlığına kapılmış Night City kümekentinde geçen bir açık dünya aksiyon macera…",
-   "e": "Bitiş: 11.12.2026",
-   "u": "https://store.steampowered.com/app/1091500"
+   "pu": 60.74,
+   "c": [],
+   "d": "",
+   "e": "Bitiş: 03.12.2026",
+   "u": "https://store.steampowered.com/app/1624417"
   },
   {
    "n": "007 First Light",
@@ -118,18 +130,6 @@
    "d": "Derin strateji oynanışıyla ünlü GZS serisinin köklerine dön. Seride yeni Adeptus Mechanicus da dâhil olmak üzere dört benzersiz Warhammer 40,000 fraksiyonunu…",
    "e": "Bitiş: 03.12.2026",
    "u": "https://store.steampowered.com/app/2272360"
-  },
-  {
-   "n": "Warhammer 40,000: Dawn of War IV Commander Edition",
-   "s": "steam",
-   "o": 3431.06,
-   "p": 3087.9,
-   "cur": "TRY",
-   "pu": 60.74,
-   "c": [],
-   "d": "",
-   "e": "Bitiş: 03.12.2026",
-   "u": "https://store.steampowered.com/app/1624417"
   },
   {
    "n": "It Takes Two",
@@ -178,19 +178,19 @@
    "u": "https://store.steampowered.com/app/2483190"
   },
   {
-   "n": "Battlefield™ 1",
+   "n": "Cyberpunk 2077: Phantom Liberty",
    "s": "steam",
-   "o": 2033.01,
-   "p": 101.17,
+   "o": 1143.35,
+   "p": 685.8,
    "cur": "TRY",
-   "pu": 1.99,
+   "pu": 13.49,
    "c": [
-    "hikaye",
-    "aksiyon"
+    "aksiyon",
+    "macera"
    ],
-   "d": "Büyük Battlefield topluluğuna katılarak destansı çok oyunculu takım çatışmalarıyla veya Savaş Hikayeleri harekat moduyla topyekün savaşın doğuşunu deneyimleyin.",
-   "e": "Bitiş: 03.12.2026",
-   "u": "https://store.steampowered.com/app/1238840"
+   "d": "Açık dünya aksiyon macera RYO Cyberpunk 2077 Phantom Liberty genişlemesinde casusluk-gerilim deneyimi yaşayın. Siber güçlendirmeli paralı asker V ile sadakatin…",
+   "e": "Bitiş: 11.12.2026",
+   "u": "https://store.steampowered.com/app/2138330"
   },
   {
    "n": "Dressmaker",
@@ -924,6 +924,27 @@
  ],
  "news": [
   {
+   "t": "Bungie nihayet Marathon'un kaçış moduna güvenli bölgeler ekliyor, ancak yalnızca Rook oynuyorsanız",
+   "u": "https://www.pcgamer.com/games/fps/bungie-finally-adds-safe-pockets-to-marathons-extraction-mode-but-only-if-you-play-rook/",
+   "s": "PC Gamer",
+   "d": "2026-12-02T20:30:15.000Z",
+   "o": "Bungie finally adds safe pockets to Marathon's extraction mode, but only if you play Rook"
+  },
+  {
+   "t": "Rockstar'ın \"kutulu oyun\" stratejisine rağmen GTA 6, The Legend of Zelda: Tears of the Kingdom'dan bu yana ABD'de en çok satan fiziksel oyun lansmanı oldu.",
+   "u": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
+   "s": "Eurogamer",
+   "d": "2026-12-02T20:26:20.000Z",
+   "o": "Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom"
+  },
+  {
+   "t": "Aralık ayında çıkacak rahatlatıcı oyunlar az sayıda olsa da zaten sevdiğim oyunlar için birkaç DLC var.",
+   "u": "https://www.pcgamer.com/games/new-cozy-games-december-2026/",
+   "s": "PC Gamer",
+   "d": "2026-12-02T20:19:40.000Z",
+   "o": "The cozy game launches in December are sparse but there are several DLCs for games I already love"
+  },
+  {
    "t": "EA, ilk kez duyurulmasından dört yıl sonra yarın nihayet Marvel's Iron Man'i \"gerçekten\" bize gösterecek.",
    "u": "https://www.eurogamer.net/ea-first-look-marvels-iron-man",
    "s": "Eurogamer",
@@ -994,20 +1015,6 @@
    "o": "Call of Duty: Modern Warfare 4 has added a PvE option to DMZ, but it'll have fewer incentives than its PvP counterpart"
   },
   {
-   "t": "Thief: The Dark Project Remastered incelemesi: Yeniden yapımlarda yeni bir standart ve bu klasikin hak ettiği şey",
-   "u": "https://www.pcgamer.com/games/third-person-shooter/thief-the-dark-project-remastered-review/",
-   "s": "PC Gamer",
-   "d": "2026-12-02T16:28:38.000Z",
-   "o": "Thief: The Dark Project Remastered review: A new standard for remasters, and what this classic deserved"
-  },
-  {
-   "t": "SteelSeries Sensei Pro incelemesi",
-   "u": "https://www.pcgamer.com/hardware/gaming-mice/steelseries-sensei-pro-review/",
-   "s": "PC Gamer",
-   "d": "2026-12-02T16:20:55.000Z",
-   "o": "SteelSeries Sensei Pro review"
-  },
-  {
    "t": "Valve, Şubat ayı Steam Next Fest'ini iptal ederken Itch.io bu boşluğu doldurmak için harekete geçti ve kendi Şubat ayı oyun festivalini duyurdu.",
    "u": "https://www.eurogamer.net/itch-festival-steam-next-fest-cancelled",
    "s": "Eurogamer",
@@ -1020,13 +1027,6 @@
    "s": "Eurogamer",
    "d": "2026-12-02T15:58:30.000Z",
    "o": "A year after its ban from Steam and Epic, controversial farmyard horror Horses is back with an Anniversary Edition"
-  },
-  {
-   "t": "30 saat oynadıktan sonra Switch 2 oyuncularının Monster Hunter Wilds'ın en iyi sürümünü oynayacağını düşünüyorum",
-   "u": "https://www.eurogamer.net/monster-hunter-wilds-switch-2-impressions",
-   "s": "Eurogamer",
-   "d": "2026-12-02T15:04:00.000Z",
-   "o": "30 hours in, I think Switch 2 players are getting the best version of Monster Hunter Wilds"
   },
   {
    "t": "Itch.io, \"Yeni oyunlar, demolar ve daha fazlası festivali\"ne ev sahipliği yapıyor ve sıkıcı adına rağmen bu festival, Steam Next Fest'e harika bir alternatif gibi görünüyor.",
