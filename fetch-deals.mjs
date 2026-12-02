@@ -15,6 +15,8 @@ const RULES = {
   macera: /macera|adventure/i,
   bulmaca: /bulmaca|puzzle/i,
   korku: /korku|horror/i,
+  simülasyon: /simülasyon|simulation|simulator|simülatör/i,
+  strateji: /strateji|strategy/i,
 };
 function cats(text, catIds = []) {
   const c = [];
@@ -118,20 +120,24 @@ async function steamMore() {
     else { if (!RATE) continue; pu = p; p = Math.round(p * RATE * 100) / 100; o = Math.round(o * RATE * 100) / 100; }
     out.push({ id, n, s: "steam", o, p, cur: "TRY", pu, c: [], d: "", e: "", u: `https://store.steampowered.com/app/${id}` });
   }
-  for (const g of out.slice(0, 40)) {
-    try {
-      const a = await getJson(`https://store.steampowered.com/api/appdetails?appids=${g.id}&cc=tr&l=turkish`);
-      const info = a[g.id]?.data;
-      if (info) {
-        g.d = short(strip(info.short_description));
-        g.c = cats(g.d + " " + (info.genres || []).map((x) => x.description).join(" "), (info.categories || []).map((k) => k.id));
-      }
-    } catch {}
+  for (const g of out) {
+    for (let t = 0; t < 2 && !g.d; t++) {
+      try {
+        const a = await getJson(`https://store.steampowered.com/api/appdetails?appids=${g.id}&cc=tr&l=turkish`);
+        const info = a[g.id]?.data;
+        if (info) {
+          g.d = short(strip(info.short_description));
+          g.c = cats(g.d + " " + (info.genres || []).map((x) => x.description).join(" "), (info.categories || []).map((k) => k.id));
+        }
+      } catch {}
+      if (!g.d) await sleep(4000);
+    }
     await sleep(1500);
   }
   return out.map(({ id, ...rest }) => rest);
 }
 
+const isEn = (t) => t && !/[çğıöşüÇĞİÖŞÜ]/.test(t) && /\b(the|and|of|to|with|your|you|is|are|in|for)\b/i.test(t);
 const SITE = "https://tugrulturkoglu35.github.io/oyun-firsatlari/";
 
 // Epic indirimleri (resmi olmayan GraphQL; engellenirse atlanır)
@@ -208,6 +214,18 @@ for (const fn of [epic, epicSale, steam, steamMore]) {
   } catch (e) { console.error(fn.name, "hata:", e.message); }
 }
 if (!games.length) { console.error("Hiç veri alınamadı, games.json değiştirilmedi."); process.exit(1); }
+
+const prevMap = new Map((prev.games || []).map((g) => [g.s + "|" + g.n, g]));
+for (const g of games) {
+  const pg = prevMap.get(g.s + "|" + g.n);
+  if ((!g.d || isEn(g.d)) && pg?.d && !isEn(pg.d)) { g.d = pg.d; if (!g.c.length) g.c = pg.c || []; }
+  else if (isEn(g.d)) {
+    const t = await tr(g.d);
+    if (t) { g.d = short(t, 200); if (!g.c.length) g.c = cats(g.d); }
+    await sleep(300);
+  }
+  if (!g.c.length) g.c = cats(g.n + " " + g.d);
+}
 
 const cache = new Map((prev.news || []).filter((n) => n.o).map((n) => [n.u, n]));
 const newsList = [];
