@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Oyun Fırsatları</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0f1115">
+<link rel="apple-touch-icon" href="icon-192.png">
 <style>
 :root{color-scheme:dark;--bg:#0f1115;--card:#181b22;--line:#262b36;--tx:#e8eaf0;--mut:#8b93a5;--ac:#4f8cff;--ok:#3ddc84;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
@@ -138,6 +141,7 @@ $("sCmp").onchange=function(e){S.cmp=e.target.checked;sv();render()};
 $("sDesc").onchange=function(e){S.desc=e.target.checked;sv();render()};
 $("sw").onclick=function(e){var c=e.target.dataset.c;if(c){S.ac=c;sv();apply();[].forEach.call($("sw").children,function(i){i.classList.toggle("on",i.dataset.c==c)})}};
 $("rst").onclick=function(){F={q:"",stores:{},cats:{},free:false,mx:1500};$("q").value="";$("onlyFree").checked=false;$("mx").value=1500;$("mxv").textContent="Hepsi";chips();render()}}
+try{if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js")}catch(e){}
 fetch('games.json?'+Date.now()).then(function(r){return r.json()}).then(function(d){GAMES=d.games;NEWS=d.news||[];UPDATED=new Date(d.updated).toLocaleDateString('tr-TR');init()}).catch(function(){init();$('list').innerHTML='<div class="empty">games.json yüklenemedi. Dosyayı sunucuya koyduğundan emin ol.</div>'});
 </script>
 </body>
