@@ -57,6 +57,8 @@ input[type=range]{accent-color:var(--ac)}
 .m.me{margin-left:auto;text-align:right}.m.me .b{background:var(--ac);color:#fff}
 .cf{display:flex;gap:8px;margin-top:8px}.cf input{flex:1;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
 .cn{color:#ff6b81;font-size:13px;min-height:18px;margin-top:6px}.ch{display:flex;justify-content:space-between;align-items:center;color:var(--mut);font-size:12.5px;margin-bottom:8px;gap:8px}
+.adm{color:#f5c542!important}.m.gold .b{box-shadow:0 0 0 1px #f5c54299}
+.mx{background:none;border:0;color:var(--mut);cursor:pointer;font-size:12px;margin-left:6px;padding:0}
 </style>
 </head>
 <body>
@@ -106,53 +108,72 @@ function chips(){
 var h="";["steam","epic"].forEach(function(s){h+='<span class="chip '+(F.stores[s]?"on":"")+'" data-s="'+s+'">'+(s=="steam"?"Steam":"Epic")+'</span>'});$("stores").innerHTML=h;
 h="";CATS.forEach(function(c){h+='<span class="chip '+(F.cats[c]?"on":"")+'" data-c="'+c+'">'+c+'</span>'});$("cats").innerHTML=h}
 var CFG={url:"https://nmahcemfzmsyueyzhpzb.supabase.co",key:"sb_publishable_tsAkNt-guB6z5Xb1aoP9iA_tOroJXVg"}; // Supabase Project URL ve anahtar buraya
-var CH={msgs:[],last:0,timer:null,nick:"",uid:"",first:true};
-var ERR={KUFUR:"Mesajında yasak bir kelime var.",LINK:"Link paylaşmak yasak.",HIZLI:"Çok hızlı yazıyorsun, biraz bekle.",BAN:"Sohbetten engellendin.",NICK:"Takma adın uygun değil, başka bir ad seç."};
+var CH={msgs:[],sig:null,timer:null,nick:"",uid:"",first:true,admin:""};
+var ERR={KUFUR:"Mesajında yasak bir kelime var.",LINK:"Link paylaşmak yasak.",HIZLI:"Çok hızlı yazıyorsun, biraz bekle.",BAN:"Sohbetten engellendin.",NICK:"Bu takma ad kullanılamaz. Sadece harf, rakam, boşluk, _ . - kullan.",KILIT:"Çok fazla yanlış deneme. 10 dakika sonra tekrar dene.",HATA:"Mesaj gönderilemedi."};
 function lsGet(k){try{return localStorage.getItem(k)}catch(e){return null}}
 function lsSet(k,v){try{localStorage.setItem(k,v)}catch(e){}}
-function chatInit(){CH.uid=lsGet("oyun-uid");if(!CH.uid){CH.uid=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():String(Math.random()).slice(2)+Date.now();lsSet("oyun-uid",CH.uid)}CH.nick=lsGet("oyun-nick")||""}
+function chatInit(){CH.uid=lsGet("oyun-uid");if(!CH.uid){CH.uid=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():String(Math.random()).slice(2)+Date.now();lsSet("oyun-uid",CH.uid)}CH.nick=lsGet("oyun-nick")||"";CH.admin=lsGet("oyun-admin")||""}
 function api(path,opt){opt=opt||{};var h={apikey:CFG.key,"Content-Type":"application/json"};if(CFG.key.indexOf("eyJ")==0)h.Authorization="Bearer "+CFG.key;opt.headers=Object.assign(h,opt.headers||{});return fetch(CFG.url+"/rest/v1/"+path,opt)}
+function rpc(name,args){return api("rpc/"+name,{method:"POST",body:JSON.stringify(args)}).then(function(r){return r.json().then(function(d){return{ok:r.ok,d:d}})})}
 function stopPoll(){if(CH.timer){clearInterval(CH.timer);CH.timer=null}}
+function adminOut(msg){CH.admin="";lsSet("oyun-admin","");renderChat();if(msg&&$("ce"))$("ce").textContent=msg}
 function poll(){
-var f="messages?select=id,uid,nick,body,created_at";
-var q=CH.last?f+"&id=gt."+CH.last+"&order=id.asc&limit=100":f+"&order=id.desc&limit=60";
-api(q).then(function(r){return r.json()}).then(function(d){
-if(!Array.isArray(d))return;if(!CH.last)d.reverse();
-if(d.length){CH.msgs=CH.msgs.concat(d).slice(-100);CH.last=CH.msgs[CH.msgs.length-1].id}
-paintMsgs()}).catch(function(){})}
+api("messages?select=id,uid,nick,body,is_admin,created_at&order=id.desc&limit=60").then(function(r){return r.json()}).then(function(d){
+if(!Array.isArray(d))return;d.reverse();
+var sig=d.map(function(x){return x.id}).join(",");
+if(sig!==CH.sig){CH.sig=sig;CH.msgs=d;paintMsgs()}}).catch(function(){})}
+function act(name,args,after){rpc(name,args).then(function(x){if(x.d==="ADMINFAIL"){adminOut("Yönetici oturumu geçersiz, tekrar giriş yap.");return}after&&after()})}
 function paintMsgs(){
 var box=$("cm");if(!box)return;
 var near=box.scrollHeight-box.scrollTop-box.clientHeight<80;
 box.textContent="";
 if(!CH.msgs.length){var e=document.createElement("div");e.className="empty";e.textContent="Henüz mesaj yok. İlk yazan sen ol!";box.appendChild(e)}
 CH.msgs.forEach(function(m){
-var d=document.createElement("div");d.className="m"+(m.uid===CH.uid?" me":"");
+var d=document.createElement("div");d.className="m"+(m.uid===CH.uid?" me":"")+(m.is_admin?" gold":"");
 var h=document.createElement("div"),b=document.createElement("b"),sm=document.createElement("small");
-b.textContent=m.nick;sm.textContent=new Date(m.created_at).toLocaleTimeString("tr-TR",{hour:"2-digit",minute:"2-digit"});h.appendChild(b);h.appendChild(sm);
+b.textContent=(m.is_admin?"👑 ":"")+m.nick;if(m.is_admin)b.className="adm";
+sm.textContent=new Date(m.created_at).toLocaleTimeString("tr-TR",{hour:"2-digit",minute:"2-digit"});h.appendChild(b);h.appendChild(sm);
+if(CH.admin){
+var x=document.createElement("button");x.className="mx";x.textContent="✕";x.title="Mesajı sil";x.onclick=function(){act("admin_delete",{p:CH.admin,p_id:m.id},poll)};h.appendChild(x);
+if(!m.is_admin){var bn=document.createElement("button");bn.className="mx";bn.textContent="🚫";bn.title="Kullanıcıyı engelle";bn.onclick=function(){if(confirm("Bu kullanıcı engellensin ve mesajları silinsin mi?"))act("admin_ban",{p:CH.admin,p_uid:m.uid},poll)};h.appendChild(bn)}}
 var t=document.createElement("div");t.className="b";t.textContent=m.body;d.appendChild(h);d.appendChild(t);box.appendChild(d)});
 if(near||CH.first){box.scrollTop=box.scrollHeight;CH.first=false}}
 function send(){
 var i=$("ci"),v=i.value.trim();if(!v)return;
 $("ce").textContent="";$("cs").disabled=true;
-api("messages",{method:"POST",headers:{Prefer:"return=minimal"},body:JSON.stringify({uid:CH.uid,nick:CH.nick,body:v})}).then(function(r){
-if(r.ok){i.value="";poll();return}
-return r.json().then(function(d){var m=(d&&d.message)||"";
-if(m.indexOf("NICK")>=0){CH.nick="";lsSet("oyun-nick","");renderChat();if($("ne"))$("ne").textContent=ERR.NICK;return}
-$("ce").textContent=ERR[m]||"Mesaj gönderilemedi."})
+rpc("send_message",{p_uid:CH.uid,p_nick:CH.admin?"TuruX":CH.nick,p_body:v,p_pass:CH.admin||null}).then(function(x){
+if(x.ok&&x.d==="OK"){i.value="";poll();return}
+if(x.ok&&x.d==="ADMINFAIL"){adminOut("Yönetici oturumu geçersiz, tekrar giriş yap.");return}
+var m=(x.d&&x.d.message)||"";
+if(m==="NICK"){CH.nick="";lsSet("oyun-nick","");renderChat();if($("ne"))$("ne").textContent=ERR.NICK;return}
+$("ce").textContent=ERR[m]||ERR.HATA
 }).catch(function(){if($("ce"))$("ce").textContent="Bağlantı hatası."}).then(function(){var b=$("cs");if(b)b.disabled=false})}
 function renderChat(){
 stopPoll();var L=$("list");L.className="";
 $("foot").textContent="Mesajlar herkese açıktır · Küfür ve link yasak";
 if(!CFG.url||!CFG.key){L.innerHTML='<div class="empty">Sohbet henüz kurulmadı.</div>';return}
-if(!CH.nick){
-L.innerHTML='<div class="empty" style="padding:20px 0"><div style="margin-bottom:10px">Sohbete girmek için bir takma ad seç</div><div class="cf" style="max-width:320px;margin:8px auto 0"><input id="ni" maxlength="20" placeholder="Takma ad"><button class="ib" id="nb">Gir</button></div><div class="cn" id="ne"></div></div>';
+if(!CH.nick&&!CH.admin){
+L.innerHTML='<div class="empty" style="padding:20px 0"><div style="margin-bottom:10px">Sohbete girmek için bir takma ad seç</div><div class="cf" style="max-width:320px;margin:8px auto 0"><input id="ni" maxlength="20" placeholder="Takma ad"><button class="ib" id="nb">Gir</button></div><div class="cn" id="ne"></div><div style="margin-top:14px"><button class="ib" id="al" title="Yönetici girişi">🔑</button></div></div>';
 var go=function(){var v=$("ni").value.trim();if(v.length<2){$("ne").textContent="En az 2 karakter yaz.";return}CH.nick=v;lsSet("oyun-nick",v);renderChat()};
-$("nb").onclick=go;$("ni").onkeydown=function(e){if(e.key=="Enter")go()};return}
-L.innerHTML='<div class="ch"><span>Takma ad: <b id="nk"></b></span><button class="ib" id="nc">Değiştir</button></div><div id="cm" class="cm"></div><div class="cf"><input id="ci" maxlength="200" placeholder="Mesaj yaz…"><button class="ib" id="cs">Gönder</button></div><div class="cn" id="ce"></div>';
+$("nb").onclick=go;$("ni").onkeydown=function(e){if(e.key=="Enter")go()};$("al").onclick=adminLogin;return}
+var head=CH.admin
+?'<span>👑 <b class="adm">TuruX</b> (yönetici)</span><span><button class="ib" id="ac">Sohbeti temizle</button> <button class="ib" id="ao">Çıkış</button></span>'
+:'<span>Takma ad: <b id="nk"></b></span><span><button class="ib" id="nc">Değiştir</button> <button class="ib" id="al" title="Yönetici girişi">🔑</button></span>';
+L.innerHTML='<div class="ch">'+head+'</div><div id="cm" class="cm"></div><div class="cf"><input id="ci" maxlength="200" placeholder="Mesaj yaz…"><button class="ib" id="cs">Gönder</button></div><div class="cn" id="ce"></div>';
+if(CH.admin){
+$("ao").onclick=function(){adminOut()};
+$("ac").onclick=function(){if(confirm("Tüm sohbet silinsin mi? Bu geri alınamaz."))act("admin_clear",{p:CH.admin},function(){CH.sig=null;poll()})};
+}else{
 $("nk").textContent=CH.nick;
 $("nc").onclick=function(){CH.nick="";lsSet("oyun-nick","");renderChat()};
+$("al").onclick=adminLogin}
 $("cs").onclick=send;$("ci").onkeydown=function(e){if(e.key=="Enter")send()};
-CH.first=true;paintMsgs();poll();CH.timer=setInterval(poll,4000)}
+CH.first=true;CH.sig=null;paintMsgs();poll();CH.timer=setInterval(poll,4000)}
+function adminLogin(){
+var p=prompt("Yönetici parolası:");if(!p)return;
+rpc("admin_login",{p:p}).then(function(x){
+if(x.ok&&x.d===true){CH.admin=p;lsSet("oyun-admin",p);renderChat()}
+else{var m=(x.d&&x.d.message)||"";var t=ERR[m]||"Parola yanlış.";if($("ce"))$("ce").textContent=t;else if($("ne"))$("ne").textContent=t}})}
 function renderNews(){
 var h="";NEWS.forEach(function(n){
 var dt=n.d?new Date(n.d).toLocaleDateString("tr-TR",{day:"numeric",month:"long"}):"";
