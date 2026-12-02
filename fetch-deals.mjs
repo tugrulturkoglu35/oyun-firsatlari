@@ -138,7 +138,7 @@ async function steamMore() {
 }
 
 const isEn = (t) => t && !/[çğıöşüÇĞİÖŞÜ]/.test(t) && /\b(the|and|of|to|with|your|you|is|are|in|for)\b/i.test(t);
-const SITE = "https://tugrulturkoglu35.github.io/oyun-firsatlari/";
+const SITE = "https://turrux.github.io/oyun-firsatlari/";
 
 // Epic indirimleri (resmi olmayan GraphQL; engellenirse atlanır)
 async function epicSale() {

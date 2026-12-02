@@ -50,13 +50,19 @@ input[type=range]{accent-color:var(--ac)}
 .set select{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:5px 8px}
 .sw{display:flex;gap:8px}.sw i{width:24px;height:24px;border-radius:50%;cursor:pointer;border:2px solid transparent}.sw i.on{border-color:#fff}
 .foot{color:var(--mut);font-size:12px;text-align:center;margin:18px 0}
+.cm{height:55vh;overflow-y:auto;padding:8px 10px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.m{margin:8px 0;max-width:85%}.m b{font-size:12.5px;color:var(--ac)}.m small{color:var(--mut);font-size:11px;margin-left:6px}
+.m .b{background:#222735;padding:6px 11px;border-radius:12px;overflow-wrap:anywhere;margin-top:2px;display:inline-block;text-align:left}
+.m.me{margin-left:auto;text-align:right}.m.me .b{background:var(--ac);color:#fff}
+.cf{display:flex;gap:8px;margin-top:8px}.cf input{flex:1;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.cn{color:#ff6b81;font-size:13px;min-height:18px;margin-top:6px}.ch{display:flex;justify-content:space-between;align-items:center;color:var(--mut);font-size:12.5px;margin-bottom:8px;gap:8px}
 </style>
 </head>
 <body>
 <div class="wrap" id="app">
 <header><h1>🎮 Oyun Fırsatları</h1><button class="ib" id="openS">⚙ Ayarlar</button></header>
 <div class="sub" id="sub"></div>
-<div class="chips" id="tabs"><span class="chip on" data-t="deals">İndirimler</span><span class="chip" data-t="news">Haberler</span></div>
+<div class="chips" id="tabs"><span class="chip on" data-t="deals">İndirimler</span><span class="chip" data-t="news">Haberler</span><span class="chip" data-t="chat">Sohbet</span></div>
 <div id="filters"><div class="bar"><input type="search" id="q" placeholder="Oyun ara…"></div>
 <div class="chips" id="stores"></div>
 <div class="chips" id="cats"></div>
@@ -98,6 +104,54 @@ $("sub").textContent="Liste her gün 03:00’te yenilenir · Sonraki yenilenme: 
 function chips(){
 var h="";["steam","epic"].forEach(function(s){h+='<span class="chip '+(F.stores[s]?"on":"")+'" data-s="'+s+'">'+(s=="steam"?"Steam":"Epic")+'</span>'});$("stores").innerHTML=h;
 h="";CATS.forEach(function(c){h+='<span class="chip '+(F.cats[c]?"on":"")+'" data-c="'+c+'">'+c+'</span>'});$("cats").innerHTML=h}
+var CFG={url:"https://nmahcemfzmsyueyzhpzb.supabase.co",key:"sb_publishable_tsAkNt-guB6z5Xb1aoP9iA_tOroJXVg"}; // Supabase Project URL ve anahtar buraya
+var CH={msgs:[],last:0,timer:null,nick:"",uid:"",first:true};
+var ERR={KUFUR:"Mesajında yasak bir kelime var.",LINK:"Link paylaşmak yasak.",HIZLI:"Çok hızlı yazıyorsun, biraz bekle.",BAN:"Sohbetten engellendin.",NICK:"Takma adın uygun değil, başka bir ad seç."};
+function lsGet(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function lsSet(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function chatInit(){CH.uid=lsGet("oyun-uid");if(!CH.uid){CH.uid=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():String(Math.random()).slice(2)+Date.now();lsSet("oyun-uid",CH.uid)}CH.nick=lsGet("oyun-nick")||""}
+function api(path,opt){opt=opt||{};var h={apikey:CFG.key,"Content-Type":"application/json"};if(CFG.key.indexOf("eyJ")==0)h.Authorization="Bearer "+CFG.key;opt.headers=Object.assign(h,opt.headers||{});return fetch(CFG.url+"/rest/v1/"+path,opt)}
+function stopPoll(){if(CH.timer){clearInterval(CH.timer);CH.timer=null}}
+function poll(){
+var f="messages?select=id,uid,nick,body,created_at";
+var q=CH.last?f+"&id=gt."+CH.last+"&order=id.asc&limit=100":f+"&order=id.desc&limit=60";
+api(q).then(function(r){return r.json()}).then(function(d){
+if(!Array.isArray(d))return;if(!CH.last)d.reverse();
+if(d.length){CH.msgs=CH.msgs.concat(d).slice(-100);CH.last=CH.msgs[CH.msgs.length-1].id}
+paintMsgs()}).catch(function(){})}
+function paintMsgs(){
+var box=$("cm");if(!box)return;
+var near=box.scrollHeight-box.scrollTop-box.clientHeight<80;
+box.textContent="";
+if(!CH.msgs.length){var e=document.createElement("div");e.className="empty";e.textContent="Henüz mesaj yok. İlk yazan sen ol!";box.appendChild(e)}
+CH.msgs.forEach(function(m){
+var d=document.createElement("div");d.className="m"+(m.uid===CH.uid?" me":"");
+var h=document.createElement("div"),b=document.createElement("b"),sm=document.createElement("small");
+b.textContent=m.nick;sm.textContent=new Date(m.created_at).toLocaleTimeString("tr-TR",{hour:"2-digit",minute:"2-digit"});h.appendChild(b);h.appendChild(sm);
+var t=document.createElement("div");t.className="b";t.textContent=m.body;d.appendChild(h);d.appendChild(t);box.appendChild(d)});
+if(near||CH.first){box.scrollTop=box.scrollHeight;CH.first=false}}
+function send(){
+var i=$("ci"),v=i.value.trim();if(!v)return;
+$("ce").textContent="";$("cs").disabled=true;
+api("messages",{method:"POST",headers:{Prefer:"return=minimal"},body:JSON.stringify({uid:CH.uid,nick:CH.nick,body:v})}).then(function(r){
+if(r.ok){i.value="";poll();return}
+return r.json().then(function(d){var m=(d&&d.message)||"";
+if(m.indexOf("NICK")>=0){CH.nick="";lsSet("oyun-nick","");renderChat();if($("ne"))$("ne").textContent=ERR.NICK;return}
+$("ce").textContent=ERR[m]||"Mesaj gönderilemedi."})
+}).catch(function(){if($("ce"))$("ce").textContent="Bağlantı hatası."}).then(function(){var b=$("cs");if(b)b.disabled=false})}
+function renderChat(){
+stopPoll();var L=$("list");L.className="";
+$("foot").textContent="Mesajlar herkese açıktır · Küfür ve link yasak";
+if(!CFG.url||!CFG.key){L.innerHTML='<div class="empty">Sohbet henüz kurulmadı.</div>';return}
+if(!CH.nick){
+L.innerHTML='<div class="empty" style="padding:20px 0"><div style="margin-bottom:10px">Sohbete girmek için bir takma ad seç</div><div class="cf" style="max-width:320px;margin:8px auto 0"><input id="ni" maxlength="20" placeholder="Takma ad"><button class="ib" id="nb">Gir</button></div><div class="cn" id="ne"></div></div>';
+var go=function(){var v=$("ni").value.trim();if(v.length<2){$("ne").textContent="En az 2 karakter yaz.";return}CH.nick=v;lsSet("oyun-nick",v);renderChat()};
+$("nb").onclick=go;$("ni").onkeydown=function(e){if(e.key=="Enter")go()};return}
+L.innerHTML='<div class="ch"><span>Takma ad: <b id="nk"></b></span><button class="ib" id="nc">Değiştir</button></div><div id="cm" class="cm"></div><div class="cf"><input id="ci" maxlength="200" placeholder="Mesaj yaz…"><button class="ib" id="cs">Gönder</button></div><div class="cn" id="ce"></div>';
+$("nk").textContent=CH.nick;
+$("nc").onclick=function(){CH.nick="";lsSet("oyun-nick","");renderChat()};
+$("cs").onclick=send;$("ci").onkeydown=function(e){if(e.key=="Enter")send()};
+CH.first=true;paintMsgs();poll();CH.timer=setInterval(poll,4000)}
 function renderNews(){
 var h="";NEWS.forEach(function(n){
 var dt=n.d?new Date(n.d).toLocaleDateString("tr-TR",{day:"numeric",month:"long"}):"";
@@ -105,6 +159,8 @@ h+='<a class="g" href="'+n.u+'" target="_blank" rel="noopener" style="color:inhe
 $("list").className="";$("list").innerHTML=h||'<div class="empty">Henüz haber yok. Bir sonraki güncellemeyi bekle.</div>';
 $("foot").textContent=NEWS.length+" haber · Başlıklar otomatik çevrilir · Güncelleme: "+UPDATED}
 function render(){
+if(TAB!="chat")stopPoll();
+if(TAB=="chat"){if(!$("cm"))renderChat();return}
 if(TAB=="news"){renderNews();return}
 var any=Object.keys(F.stores).filter(function(k){return F.stores[k]}),ac=Object.keys(F.cats).filter(function(k){return F.cats[k]});
 var L=GAMES.filter(function(g){
@@ -125,7 +181,7 @@ $("list").innerHTML=h||'<div class="empty">Bu filtrelere uyan oyun yok.</div>';
 $("list").className=S.cmp?"compact":"";
 $("foot").textContent=(total>L.length?L.length+" / "+total:total)+" oyun · Veri güncellemesi: "+UPDATED+" · Fiyatlar TL"}
 function apply(){document.documentElement.style.setProperty("--ac",S.ac)}
-function init(){ld();apply();
+function init(){ld();chatInit();apply();
 $("sSort").value=S.sort;$("sLim").value=S.limit;$("sCmp").checked=S.cmp;$("sDesc").checked=S.desc;
 $("sw").innerHTML=COLORS.map(function(c){return '<i data-c="'+c+'" style="background:'+c+'" class="'+(c==S.ac?"on":"")+'"></i>'}).join("");
 chips();sub();render();setInterval(sub,6e4);
