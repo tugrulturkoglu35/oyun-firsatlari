@@ -70,6 +70,7 @@ input[type=range]{accent-color:var(--ac)}
 <div class="pn" id="pn"><div class="sheet">
 <h2>Ayarlar</h2>
 <div class="set"><span>Sıralama</span><select id="sSort"><option value="asc">Ucuzdan pahalıya</option><option value="desc">Pahalıdan ucuza</option><option value="disc">İndirim oranı</option></select></div>
+<div class="set"><span>Listede gösterilecek oyun</span><select id="sLim"><option value="10">10</option><option value="25">25</option><option value="50">50</option><option value="100">100</option><option value="0">Hepsi</option></select></div>
 <div class="set"><span>Kompakt görünüm</span><input type="checkbox" id="sCmp"></div>
 <div class="set"><span>Açıklamaları göster</span><input type="checkbox" id="sDesc"></div>
 <div class="set"><span>Vurgu rengi</span><div class="sw" id="sw"></div></div>
@@ -83,7 +84,7 @@ var GAMES=[],NEWS=[],TAB="deals";
 function tl(v,cur){return v.toLocaleString("tr-TR",{style:"currency",currency:cur||"TRY",maximumFractionDigits:v<100?2:0})}
 var CATS=["coop","hikaye","hayatta kalma","aksiyon","rpg","macera","bulmaca","korku"];
 var COLORS=["#4f8cff","#a06bff","#ff6b81","#3ddc84","#f0a030"];
-var S={sort:"asc",cmp:false,desc:true,ac:COLORS[0]};
+var S={limit:25,sort:"asc",cmp:false,desc:true,ac:COLORS[0]};
 var F={q:"",stores:{},cats:{},free:false,mx:1500};
 function ld(){try{var x=localStorage.getItem("oyun-set");if(x)S=Object.assign(S,JSON.parse(x))}catch(e){}}
 function sv(){try{localStorage.setItem("oyun-set",JSON.stringify(S))}catch(e){}}
@@ -113,6 +114,7 @@ if(F.free&&g.p>0)return false;
 if(F.mx<1500&&g.p>F.mx)return false;
 if(F.q&&g.n.toLowerCase().indexOf(F.q.toLowerCase())<0)return false;return true});
 L.sort(function(a,b){var da=a.o?1-a.p/a.o:0,db=b.o?1-b.p/b.o:0;return S.sort=="asc"?a.p-b.p:S.sort=="desc"?b.p-a.p:db-da});
+var total=L.length;if(S.limit)L=L.slice(0,S.limit);
 var h="";L.forEach(function(g){
 var pr=g.p===0?'<span class="free">ÜCRETSİZ</span>'+(g.o>0?'<div class="old" style="margin-top:4px">'+tl(g.o,g.cur)+'</div>':''):'<div class="off">-'+Math.round((1-g.p/g.o)*100)+'%</div><div><span class="old">'+tl(g.o,g.cur)+'</span> <span class="new">'+tl(g.p,g.cur)+'</span></div>'+(g.pu!=null?'<div class="end">≈ $'+g.pu.toFixed(2)+'</div>':'');
 h+='<div class="g"><div class="l"><div class="t">'+LG[g.s]+'<span>'+g.n+'</span></div>'+
@@ -121,10 +123,10 @@ h+='<div class="g"><div class="l"><div class="t">'+LG[g.s]+'<span>'+g.n+'</span>
 '<div class="p">'+pr+'<div class="end">'+(g.e||"")+'</div></div></div>'});
 $("list").innerHTML=h||'<div class="empty">Bu filtrelere uyan oyun yok.</div>';
 $("list").className=S.cmp?"compact":"";
-$("foot").textContent=L.length+" oyun · Veri güncellemesi: "+UPDATED+" · Fiyatlar TL"}
+$("foot").textContent=(total>L.length?L.length+" / "+total:total)+" oyun · Veri güncellemesi: "+UPDATED+" · Fiyatlar TL"}
 function apply(){document.documentElement.style.setProperty("--ac",S.ac)}
 function init(){ld();apply();
-$("sSort").value=S.sort;$("sCmp").checked=S.cmp;$("sDesc").checked=S.desc;
+$("sSort").value=S.sort;$("sLim").value=S.limit;$("sCmp").checked=S.cmp;$("sDesc").checked=S.desc;
 $("sw").innerHTML=COLORS.map(function(c){return '<i data-c="'+c+'" style="background:'+c+'" class="'+(c==S.ac?"on":"")+'"></i>'}).join("");
 chips();sub();render();setInterval(sub,6e4);
 $("tabs").onclick=function(e){var t=e.target.dataset.t;if(!t)return;TAB=t;[].forEach.call($("tabs").children,function(i){i.classList.toggle("on",i.dataset.t==t)});$("filters").style.display=t=="deals"?"":"none";render()};
@@ -136,6 +138,7 @@ $("mx").oninput=function(e){F.mx=+e.target.value;$("mxv").textContent=F.mx>=1500
 $("openS").onclick=function(){$("pn").classList.add("show")};
 $("cl").onclick=function(){$("pn").classList.remove("show")};
 $("pn").onclick=function(e){if(e.target.id=="pn")$("pn").classList.remove("show")};
+$("sLim").onchange=function(e){S.limit=+e.target.value;sv();render()};
 $("sSort").onchange=function(e){S.sort=e.target.value;sv();render()};
 $("sCmp").onchange=function(e){S.cmp=e.target.checked;sv();render()};
 $("sDesc").onchange=function(e){S.desc=e.target.checked;sv();render()};

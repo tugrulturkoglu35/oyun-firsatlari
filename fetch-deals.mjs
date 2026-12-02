@@ -100,6 +100,38 @@ async function news() {
   return out.sort((a, b) => (b.d || "").localeCompare(a.d || "")).slice(0, 20);
 }
 
+// Steam: yorum puanına göre sıralı daha fazla indirim (resmi olmayan arama sayfası)
+async function steamMore() {
+  const RATE = await usdTry();
+  const r = await fetch("https://store.steampowered.com/search/results/?query&start=0&count=50&sort_by=Reviews_DESC&specials=1&category1=998&cc=tr&l=turkish&infinite=1", H);
+  if (!r.ok) throw new Error(r.status + " steam search");
+  const html = (await r.json()).results_html || "";
+  const out = [];
+  for (const b of html.split('<a href="').slice(1)) {
+    const id = b.match(/data-ds-appid="(\d+)"/)?.[1];
+    const n = dec(b.match(/<span class="title">([^<]*)/)?.[1] || "");
+    const m = b.match(/data-price-final="(\d+)"[^>]*data-discount="(\d+)"/);
+    if (!id || !n || !m) continue;
+    const pct = +m[2]; if (!pct || pct >= 100) continue;
+    let p = +m[1] / 100, o = p / (1 - pct / 100), pu;
+    if (/TL|₺/.test(b)) { o = Math.round(o * 100) / 100; }
+    else { if (!RATE) continue; pu = p; p = Math.round(p * RATE * 100) / 100; o = Math.round(o * RATE * 100) / 100; }
+    out.push({ id, n, s: "steam", o, p, cur: "TRY", pu, c: [], d: "", e: "", u: `https://store.steampowered.com/app/${id}` });
+  }
+  for (const g of out.slice(0, 40)) {
+    try {
+      const a = await getJson(`https://store.steampowered.com/api/appdetails?appids=${g.id}&cc=tr&l=turkish`);
+      const info = a[g.id]?.data;
+      if (info) {
+        g.d = short(strip(info.short_description));
+        g.c = cats(g.d + " " + (info.genres || []).map((x) => x.description).join(" "), (info.categories || []).map((k) => k.id));
+      }
+    } catch {}
+    await sleep(1500);
+  }
+  return out.map(({ id, ...rest }) => rest);
+}
+
 const SITE = "https://tugrulturkoglu35.github.io/oyun-firsatlari/";
 
 // Epic indirimleri (resmi olmayan GraphQL; engellenirse atlanır)
@@ -169,7 +201,7 @@ let prev = {};
 try { prev = JSON.parse(readFileSync("games.json", "utf8")); } catch {}
 
 const games = [];
-for (const fn of [epic, epicSale, steam]) {
+for (const fn of [epic, epicSale, steam, steamMore]) {
   try {
     const items = await fn();
     for (const it of items) if (!games.some((g) => g.s === it.s && g.n === it.n)) games.push(it);
