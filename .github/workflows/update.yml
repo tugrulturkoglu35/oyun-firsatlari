@@ -1,8 +1,8 @@
 name: Fırsatları güncelle
 on:
   schedule:
-    - cron: "0 0 * * *"
-    - cron: "30 15 * * 4"
+    - cron: "0 0 * * *"    # Her gün 03:00 (Türkiye saati)
+    - cron: "30 15 * * 4"  # Perşembe 18:30 (Epic yeni ücretsizler)
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,6 +15,8 @@ jobs:
         with:
           node-version: 20
       - run: node fetch-deals.mjs
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
       - run: |
           git config user.name "deals-bot"
           git config user.email "deals-bot@users.noreply.github.com"
