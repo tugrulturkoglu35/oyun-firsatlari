@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T00:48:13.148Z",
+ "updated": "2026-12-02T00:57:48.706Z",
  "games": [
   {
    "n": "Firestone – Idle Clicker Online RPG",
@@ -132,21 +132,6 @@
    "u": "https://store.steampowered.com/app/2272360"
   },
   {
-   "n": "007 First Light",
-   "s": "steam",
-   "o": 2033.01,
-   "p": 1016.25,
-   "cur": "TRY",
-   "pu": 19.99,
-   "c": [
-    "aksiyon",
-    "macera"
-   ],
-   "d": "Kod adını kazan. 007 First Light, IO Interactive tarafından geliştirilmiş heyecan dolu bir casusluk aksiyon-macera oyunudur. MI6 eğitim programına yeni…",
-   "e": "Bitiş: 07.12.2026",
-   "u": "https://store.steampowered.com/app/3768760"
-  },
-  {
    "n": "FINAL FANTASY VII REBIRTH",
    "s": "steam",
    "o": 2033.01,
@@ -160,6 +145,21 @@
    "d": "The Unknown Journey Continues... After escaping the city of Midgar, Cloud and his friends set out on a journey across the planet. New adventures await in a…",
    "e": "Bitiş: 02.12.2026",
    "u": "https://store.steampowered.com/app/2909400"
+  },
+  {
+   "n": "007 First Light",
+   "s": "steam",
+   "o": 2033.01,
+   "p": 1016.25,
+   "cur": "TRY",
+   "pu": 19.99,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Kod adını kazan. 007 First Light, IO Interactive tarafından geliştirilmiş heyecan dolu bir casusluk aksiyon-macera oyunudur. MI6 eğitim programına yeni…",
+   "e": "Bitiş: 07.12.2026",
+   "u": "https://store.steampowered.com/app/3768760"
   },
   {
    "n": "Cyberpunk 2077: Phantom Liberty",
@@ -189,6 +189,116 @@
    "d": "Gerçek dünyadan 550’nin üzerinde araç ile Japonya’nın nefes kesici manzaralarını keşfet ve Forza Horizon’ın şimdiye kadarki en büyük açık dünya sürüş…",
    "e": "Bitiş: 03.12.2026",
    "u": "https://store.steampowered.com/app/2483190"
+  }
+ ],
+ "news": [
+  {
+   "t": "GTA 6 Legendary Animals: How to find the unique buck",
+   "u": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-buck/",
+   "s": "PC Gamer",
+   "d": "2026-12-02T00:19:07.000Z"
+  },
+  {
+   "t": "GTA 6 Legendary Animals: How to find the unique black bear",
+   "u": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-black-bear/",
+   "s": "PC Gamer",
+   "d": "2026-12-02T00:14:18.000Z"
+  },
+  {
+   "t": "Lufia I & II The Sinistrals Saga is a package of one ok-seeming and one ahead-of-its-time-sounding classic SNES RPGs that's coming out next April",
+   "u": "https://www.rockpapershotgun.com/lufia-i-ii-the-sinistrals-saga-is-a-package-of-one-ok-seeming-and-one-ahead-of-its-time-sounding-classic-snes-rpgs-thats-coming-out-next-april",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-01T22:58:10.000Z"
+  },
+  {
+   "t": "All the RPS Supporter rewards for November 2026: Tortured princes, warring states, and the rise of the Bird Guy",
+   "u": "https://www.rockpapershotgun.com/all-the-rps-supporter-rewards-for-november-2026-tortured-princes-warring-states-and-the-rise-of-the-bird-man",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-01T22:42:10.000Z"
+  },
+  {
+   "t": "Arrowhead are trying out a new type of \"Essential\" Warbond in Helldivers 2 that isn't as essential as its name suggests, but it is cheaper than normal at least",
+   "u": "https://www.rockpapershotgun.com/arrowhead-are-trying-out-a-new-type-of-essential-warbond-in-helldivers-2-that-isnt-as-essential-as-its-name-suggests-but-it-is-cheaper-than-normal-at-least",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-01T21:25:40.000Z"
+  },
+  {
+   "t": "MindsEye studio reportedly sues YouTuber for nearly $200 million over sabotage allegations",
+   "u": "https://www.pcgamer.com/games/action/mindseye-studio-reportedly-sues-youtuber-for-nearly-usd200-million-over-sabotage-allegations/",
+   "s": "PC Gamer",
+   "d": "2026-12-01T21:05:39.000Z"
+  },
+  {
+   "t": "'We are getting more deranged': Caves of Qud's upcoming DLC is letting its devs get even weirder",
+   "u": "https://www.pcgamer.com/games/roguelike/we-are-getting-more-deranged-caves-of-quds-upcoming-dlc-is-letting-its-devs-get-even-weirder/",
+   "s": "PC Gamer",
+   "d": "2026-12-01T19:01:52.000Z"
+  },
+  {
+   "t": "\"Human developers should be at the forefront of software development\": The engine behind Undertale, GameMaker, is introducing guidelines for AI contributions",
+   "u": "https://www.rockpapershotgun.com/human-developers-should-be-at-the-forefront-of-software-development-the-engine-behind-undertale-gamemaker-is-introducing-guidelines-for-ai-contributions",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-01T19:00:00.000Z"
+  },
+  {
+   "t": "Solve murderous crimes from one perspective and plot them in another in KILLUMINATE, an ominous-looking visual novel from the devs behind Fata Morgana",
+   "u": "https://www.rockpapershotgun.com/solve-murderous-crimes-from-one-perspective-and-plot-them-in-another-in-killuminate-an-ominous-looking-visual-novel-from-the-devs-behind-fata-morgana",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-01T18:30:00.000Z"
+  },
+  {
+   "t": "How to get Tar Graphene in Subnautica 2",
+   "u": "https://www.pcgamer.com/games/survival-crafting/subnautica-2-tar-graphene-location/",
+   "s": "PC Gamer",
+   "d": "2026-12-01T18:25:32.000Z"
+  },
+  {
+   "t": "How to get the Tadpole Depth Module MK.2 in Subnautica 2",
+   "u": "https://www.pcgamer.com/games/survival-crafting/subnautica-2-tadpole-depth-module-mk-2-location/",
+   "s": "PC Gamer",
+   "d": "2026-12-01T18:25:28.000Z"
+  },
+  {
+   "t": "Arkane aren't out of the woods yet, and Ubisoft seemingly won't be the buyer, but a report suggests Xbox are closing in on a new deal for the Dishonored studio",
+   "u": "https://www.rockpapershotgun.com/arkane-arent-out-of-the-woods-yet-and-ubisoft-seemingly-wont-be-the-buyer-but-a-report-suggests-xbox-are-closing-in-on-a-new-deal-for-the-dishonred-studio",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-01T17:55:40.000Z"
+  },
+  {
+   "t": "Monster Hunter Wilds' expansion, Ascendance, isn't just adding new stuff: it's also addressing one of my main complaints about the base game",
+   "u": "https://www.eurogamer.net/monster-hunter-wilds-ascendance-saturation-filter-changes",
+   "s": "Eurogamer",
+   "d": "2026-12-01T16:22:10.000Z"
+  },
+  {
+   "t": "61% of Steam users reckon Valve has a \"monopoly\", but most don't really care because the user experience is so good",
+   "u": "https://www.eurogamer.net/steam-monopoly-player-survey-platform-features",
+   "s": "Eurogamer",
+   "d": "2026-12-01T16:14:40.000Z"
+  },
+  {
+   "t": "Just hours after Rockstar patched out a first-person glitch in GTA 6, intrepid players have found another one",
+   "u": "https://www.eurogamer.net/gta-6-first-person-glitch-take-two",
+   "s": "Eurogamer",
+   "d": "2026-12-01T15:18:20.000Z"
+  },
+  {
+   "t": "GTA 6 reportedly captured 40% of all playtime across PS5 and Xbox Series X/S during its launch week",
+   "u": "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s",
+   "s": "Eurogamer",
+   "d": "2026-12-01T13:37:20.000Z"
+  },
+  {
+   "t": "Virtue and a Sledgehammer review",
+   "u": "https://www.eurogamer.net/virtue-and-a-sledgehammer-review",
+   "s": "Eurogamer",
+   "d": "2026-12-01T12:45:50.000Z"
+  },
+  {
+   "t": "Warhammer 40,000: Dawn of War 4's advance access is so popular, it's already the RTS series' biggest Steam launch in history",
+   "u": "https://www.eurogamer.net/warhammer-40000-dawn-of-war-4-steam-launch-biggest",
+   "s": "Eurogamer",
+   "d": "2026-12-01T11:56:50.000Z"
   }
  ]
 }
