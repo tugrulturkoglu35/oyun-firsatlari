@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Oyun Fırsatları</title>
+<style>
+:root{color-scheme:dark;--bg:#0f1115;--card:#181b22;--line:#262b36;--tx:#e8eaf0;--mut:#8b93a5;--ac:#4f8cff;--ok:#3ddc84;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+header{display:flex;align-items:center;justify-content:space-between;gap:8px}
+h1{font-size:22px;margin:0}
+.sub{color:var(--mut);font-size:13px;margin:4px 0 14px}
+button,select,input{font:inherit;color:var(--tx)}
+.ib{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;cursor:pointer}
+.ib:hover{border-color:var(--ac)}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.bar input[type=search]{flex:1;min-width:140px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 12px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:5px 12px;cursor:pointer;font-size:13px;color:var(--mut)}
+.chip.on{background:var(--ac);border-color:var(--ac);color:#fff}
+.row{display:flex;gap:14px;flex-wrap:wrap;align-items:center;color:var(--mut);font-size:13px;margin-bottom:14px}
+.row label{display:flex;gap:6px;align-items:center;cursor:pointer}
+.g{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px;display:flex;gap:12px;align-items:flex-start}
+.g .l{flex:1;min-width:0}
+.t{display:flex;align-items:center;gap:8px;font-weight:600;font-size:16px}
+.t svg{flex:none}
+.d{color:var(--mut);font-size:13.5px;margin-top:4px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.tag{font-size:11.5px;background:#222735;border-radius:6px;padding:2px 7px;color:var(--mut)}
+.tag.s{background:#3a2f12;color:#f0c24b}
+.p{text-align:right;flex:none}
+.free{background:var(--ok);color:#06210f;font-weight:700;border-radius:8px;padding:3px 10px;display:inline-block}
+.off{background:#1f3d2b;color:var(--ok);font-weight:700;border-radius:6px;padding:2px 7px;font-size:13px;display:inline-block}
+.old{color:var(--mut);text-decoration:line-through;font-size:12.5px}
+.new{font-weight:700;font-size:17px}
+.end{font-size:11.5px;color:var(--mut);margin-top:3px}
+.compact .d,.compact .tags{display:none}.compact .g{padding:8px 12px}
+.empty{text-align:center;color:var(--mut);padding:40px 0}
+.pn{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;align-items:flex-end;justify-content:center;z-index:20}
+.pn.show{display:flex}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px 18px 0 0;width:100%;max-width:520px;padding:18px;padding-bottom:calc(18px + env(safe-area-inset-bottom,0px))}
+.sheet h2{margin:0 0 12px;font-size:18px}
+.set{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.set select{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:5px 8px}
+.sw{display:flex;gap:8px}.sw i{width:24px;height:24px;border-radius:50%;cursor:pointer;border:2px solid transparent}.sw i.on{border-color:#fff}
+.foot{color:var(--mut);font-size:12px;text-align:center;margin:18px 0}
+</style>
+</head>
+<body>
+<div class="wrap" id="app">
+<header><h1>🎮 Oyun Fırsatları</h1><button class="ib" id="openS">⚙ Ayarlar</button></header>
+<div class="sub" id="sub"></div>
+<div class="bar"><input type="search" id="q" placeholder="Oyun ara…"></div>
+<div class="chips" id="stores"></div>
+<div class="chips" id="cats"></div>
+<div class="row">
+<label><input type="checkbox" id="onlyFree"> Sadece ücretsiz</label>
+<label>Maks. fiyat <input type="range" id="mx" min="0" max="1500" step="25" value="1500"> <b id="mxv">Hepsi</b></label>
+</div>
+<div id="list"></div>
+<div class="foot" id="foot"></div>
+</div>
+<div class="pn" id="pn"><div class="sheet">
+<h2>Ayarlar</h2>
+<div class="set"><span>Sıralama</span><select id="sSort"><option value="asc">Ucuzdan pahalıya</option><option value="desc">Pahalıdan ucuza</option><option value="disc">İndirim oranı</option></select></div>
+<div class="set"><span>Kompakt görünüm</span><input type="checkbox" id="sCmp"></div>
+<div class="set"><span>Açıklamaları göster</span><input type="checkbox" id="sDesc"></div>
+<div class="set"><span>Vurgu rengi</span><div class="sw" id="sw"></div></div>
+<div class="set"><span>Filtreleri sıfırla</span><button class="ib" id="rst">Sıfırla</button></div>
+<div class="set" style="border:0"><button class="ib" id="cl" style="width:100%">Kapat</button></div>
+</div></div>
+<script>
+// ---- VERİ: her çarşamba 03:00 sonrası yenilenir (güncelleme tarihi aşağıda) ----
+var UPDATED="";
+var GAMES=[];
+function tl(v){return v.toLocaleString("tr-TR",{style:"currency",currency:"TRY",maximumFractionDigits:v<100?2:0})}
+var CATS=["coop","hikaye","hayatta kalma","aksiyon","rpg","macera","bulmaca","korku"];
+var COLORS=["#4f8cff","#a06bff","#ff6b81","#3ddc84","#f0a030"];
+var S={sort:"asc",cmp:false,desc:true,ac:COLORS[0]};
+var F={q:"",stores:{},cats:{},free:false,mx:1500};
+function ld(){try{var x=localStorage.getItem("oyun-set");if(x)S=Object.assign(S,JSON.parse(x))}catch(e){}}
+function sv(){try{localStorage.setItem("oyun-set",JSON.stringify(S))}catch(e){}}
+var $=function(i){return document.getElementById(i)};
+var LG={
+steam:'<svg width="20" height="20" viewBox="0 0 24 24" aria-label="Steam"><circle cx="12" cy="12" r="12" fill="#1b2838"/><circle cx="14.6" cy="9.2" r="3.1" fill="none" stroke="#fff" stroke-width="1.6"/><circle cx="8.6" cy="15.6" r="2.1" fill="none" stroke="#fff" stroke-width="1.6"/><path d="M10.5 14.6l2.4-3.4" stroke="#fff" stroke-width="1.6"/></svg>',
+epic:'<svg width="20" height="20" viewBox="0 0 24 24" aria-label="Epic Games"><rect width="24" height="24" rx="5" fill="#2a2a2a"/><path d="M7 5h10v2H9.2v3.6h6.3v2H9.2V17H17v2H7z" fill="#fff"/></svg>'};
+function nextWed(){var d=new Date();var x=new Date(d);x.setHours(3,0,0,0);var add=(3-d.getDay()+7)%7;x.setDate(d.getDate()+add);if(x<=d)x.setDate(x.getDate()+7);return x}
+function sub(){var n=nextWed();var ms=n-new Date();var dd=Math.floor(ms/864e5),hh=Math.floor(ms%864e5/36e5);
+$("sub").textContent="Liste her Çarşamba 03:00’te yenilenir · Sonraki yenilenme: "+dd+" gün "+hh+" saat sonra"}
+function chips(){
+var h="";["steam","epic"].forEach(function(s){h+='<span class="chip '+(F.stores[s]?"on":"")+'" data-s="'+s+'">'+(s=="steam"?"Steam":"Epic")+'</span>'});$("stores").innerHTML=h;
+h="";CATS.forEach(function(c){h+='<span class="chip '+(F.cats[c]?"on":"")+'" data-c="'+c+'">'+c+'</span>'});$("cats").innerHTML=h}
+function render(){
+var any=Object.keys(F.stores).filter(function(k){return F.stores[k]}),ac=Object.keys(F.cats).filter(function(k){return F.cats[k]});
+var L=GAMES.filter(function(g){
+if(any.length&&any.indexOf(g.s)<0)return false;
+if(ac.length&&!ac.every(function(c){return g.c.indexOf(c)>=0}))return false;
+if(F.free&&g.p>0)return false;
+if(F.mx<1500&&g.p>F.mx)return false;
+if(F.q&&g.n.toLowerCase().indexOf(F.q.toLowerCase())<0)return false;return true});
+L.sort(function(a,b){var da=1-a.p/a.o,db=1-b.p/b.o;return S.sort=="asc"?a.p-b.p:S.sort=="desc"?b.p-a.p:db-da});
+var h="";L.forEach(function(g){
+var pr=g.p===0?'<span class="free">ÜCRETSİZ</span>':'<div class="off">-'+Math.round((1-g.p/g.o)*100)+'%</div><div><span class="old">$'+g.o.toFixed(2)+'</span> <span class="new">$'+g.p.toFixed(2)+'</span></div>';
+if(g.p===0)pr+='<div class="old" style="margin-top:4px">$'+g.o.toFixed(2)+'</div>';
+h+='<div class="g"><div class="l"><div class="t">'+LG[g.s]+'<span>'+g.n+'</span></div>'+
+(S.desc?'<div class="d">'+g.d+'</div>':'')+
+'<div class="tags">'+g.c.map(function(c){return '<span class="tag">'+c+'</span>'}).join("")+''+'</div></div>'+
+'<div class="p">'+pr+'<div class="end">'+(g.e||"")+'</div></div></div>'});
+$("list").innerHTML=h||'<div class="empty">Bu filtrelere uyan oyun yok.</div>';
+$("list").className=S.cmp?"compact":"";
+$("foot").textContent=L.length+" oyun · Veri güncellemesi: "+UPDATED+" · Fiyatlar TL"}
+function apply(){document.documentElement.style.setProperty("--ac",S.ac)}
+function init(){ld();apply();
+$("sSort").value=S.sort;$("sCmp").checked=S.cmp;$("sDesc").checked=S.desc;
+$("sw").innerHTML=COLORS.map(function(c){return '<i data-c="'+c+'" style="background:'+c+'" class="'+(c==S.ac?"on":"")+'"></i>'}).join("");
+chips();sub();render();setInterval(sub,6e4);
+$("q").oninput=function(e){F.q=e.target.value;render()};
+$("stores").onclick=function(e){var s=e.target.dataset.s;if(s){F.stores[s]=!F.stores[s];chips();render()}};
+$("cats").onclick=function(e){var c=e.target.dataset.c;if(c){F.cats[c]=!F.cats[c];chips();render()}};
+$("onlyFree").onchange=function(e){F.free=e.target.checked;render()};
+$("mx").oninput=function(e){F.mx=+e.target.value;$("mxv").textContent=F.mx>=1500?"Hepsi":"≤ ₺"+F.mx;render()};
+$("openS").onclick=function(){$("pn").classList.add("show")};
+$("cl").onclick=function(){$("pn").classList.remove("show")};
+$("pn").onclick=function(e){if(e.target.id=="pn")$("pn").classList.remove("show")};
+$("sSort").onchange=function(e){S.sort=e.target.value;sv();render()};
+$("sCmp").onchange=function(e){S.cmp=e.target.checked;sv();render()};
+$("sDesc").onchange=function(e){S.desc=e.target.checked;sv();render()};
+$("sw").onclick=function(e){var c=e.target.dataset.c;if(c){S.ac=c;sv();apply();[].forEach.call($("sw").children,function(i){i.classList.toggle("on",i.dataset.c==c)})}};
+$("rst").onclick=function(){F={q:"",stores:{},cats:{},free:false,mx:1500};$("q").value="";$("onlyFree").checked=false;$("mx").value=1500;$("mxv").textContent="Hepsi";chips();render()}}
+fetch('games.json?'+Date.now()).then(function(r){return r.json()}).then(function(d){GAMES=d.games;UPDATED=new Date(d.updated).toLocaleDateString('tr-TR');init()}).catch(function(){init();$('list').innerHTML='<div class="empty">games.json yüklenemedi. Dosyayı sunucuya koyduğundan emin ol.</div>'});
+</script>
+</body>
+</html>
