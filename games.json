@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:14:10.231Z",
+ "updated": "2026-12-02T21:47:16.132Z",
  "games": [
   {
    "n": "Firestone – Idle Clicker Online RPG",
@@ -89,16 +89,20 @@
    "u": "https://store.steampowered.com/app/3240220"
   },
   {
-   "n": "Warhammer 40,000: Dawn of War IV Commander Edition",
+   "n": "Warhammer 40,000: Dawn of War IV",
    "s": "steam",
-   "o": 3431.06,
-   "p": 3087.9,
+   "o": 2287.2,
+   "p": 2058.43,
    "cur": "TRY",
-   "pu": 60.74,
-   "c": [],
-   "d": "",
+   "pu": 40.49,
+   "c": [
+    "coop",
+    "aksiyon",
+    "strateji"
+   ],
+   "d": "Derin strateji oynanışıyla ünlü GZS serisinin köklerine dön. Seride yeni Adeptus Mechanicus da dâhil olmak üzere dört benzersiz Warhammer 40,000 fraksiyonunu…",
    "e": "Bitiş: 03.12.2026",
-   "u": "https://store.steampowered.com/app/1624417"
+   "u": "https://store.steampowered.com/app/2272360"
   },
   {
    "n": "007 First Light",
@@ -116,22 +120,6 @@
    "u": "https://store.steampowered.com/app/3768760"
   },
   {
-   "n": "Warhammer 40,000: Dawn of War IV",
-   "s": "steam",
-   "o": 2287.2,
-   "p": 2058.43,
-   "cur": "TRY",
-   "pu": 40.49,
-   "c": [
-    "coop",
-    "aksiyon",
-    "strateji"
-   ],
-   "d": "Derin strateji oynanışıyla ünlü GZS serisinin köklerine dön. Seride yeni Adeptus Mechanicus da dâhil olmak üzere dört benzersiz Warhammer 40,000 fraksiyonunu…",
-   "e": "Bitiş: 03.12.2026",
-   "u": "https://store.steampowered.com/app/2272360"
-  },
-  {
    "n": "It Takes Two",
    "s": "steam",
    "o": 2033.01,
@@ -146,6 +134,18 @@
    "d": "It Takes Two’da hayatınızın en çılgın yolculuğuna çıkın. Friend’s Pass* ile bir arkadaşınızı ücretsiz oynamaya davet edin, neşeli ve karışık çeşitli oynanış…",
    "e": "Bitiş: 03.12.2026",
    "u": "https://store.steampowered.com/app/1426210"
+  },
+  {
+   "n": "Warhammer 40,000: Dawn of War IV Commander Edition",
+   "s": "steam",
+   "o": 3431.06,
+   "p": 3087.9,
+   "cur": "TRY",
+   "pu": 60.74,
+   "c": [],
+   "d": "",
+   "e": "Bitiş: 03.12.2026",
+   "u": "https://store.steampowered.com/app/1624417"
   },
   {
    "n": "ARC Raiders",
@@ -178,19 +178,21 @@
    "u": "https://store.steampowered.com/app/2483190"
   },
   {
-   "n": "Cyberpunk 2077: Phantom Liberty",
+   "n": "Forza Horizon 5",
    "s": "steam",
-   "o": 1143.35,
-   "p": 685.8,
+   "o": 1666.47,
+   "p": 666.49,
    "cur": "TRY",
-   "pu": 13.49,
+   "pu": 13.11,
    "c": [
+    "coop",
     "aksiyon",
-    "macera"
+    "macera",
+    "simülasyon"
    ],
-   "d": "Açık dünya aksiyon macera RYO Cyberpunk 2077 Phantom Liberty genişlemesinde casusluk-gerilim deneyimi yaşayın. Siber güçlendirmeli paralı asker V ile sadakatin…",
-   "e": "Bitiş: 11.12.2026",
-   "u": "https://store.steampowered.com/app/2138330"
+   "d": "Dünyanın en harika araçlarında sınırsız ve eğlenceli sürüş aksiyonuyla Meksika'nın canlı açık dünya manzaralarını keşfedin.",
+   "e": "Bitiş: 03.12.2026",
+   "u": "https://store.steampowered.com/app/1551360"
   },
   {
    "n": "Dressmaker",
@@ -924,6 +926,13 @@
  ],
  "news": [
   {
+   "t": "Rockstar'ın kurucu ortağı Dan Houser'ın yeni GTA benzeri oyunu \"tam ölçekli geliştirme aşamasında\"",
+   "u": "https://www.pcgamer.com/games/action/rockstar-co-founder-dan-housers-new-gta-like-game-is-in-full-scale-development/",
+   "s": "PC Gamer",
+   "d": "2026-12-02T21:13:12.000Z",
+   "o": "Rockstar co-founder Dan Houser's new GTA-like game is 'in full-scale development'"
+  },
+  {
    "t": "Bungie nihayet Marathon'un kaçış moduna güvenli bölgeler ekliyor, ancak yalnızca Rook oynuyorsanız",
    "u": "https://www.pcgamer.com/games/fps/bungie-finally-adds-safe-pockets-to-marathons-extraction-mode-but-only-if-you-play-rook/",
    "s": "PC Gamer",
@@ -1006,13 +1015,6 @@
    "s": "Rock Paper Shotgun",
    "d": "2026-12-02T17:00:10.000Z",
    "o": "\"Our studio is now facing more than $80k in debt\": Food Devils devs detail consequences of Steam's approval backlog delaying its launch"
-  },
-  {
-   "t": "Call of Duty: Modern Warfare 4, DMZ'ye PvE seçeneği ekledi ancak bu seçenekte PvP'ye kıyasla daha az teşvik olacak.",
-   "u": "https://www.pcgamer.com/games/call-of-duty/call-of-duty-modern-warfare-4-has-added-a-pve-option-to-dmz-but-itll-have-fewer-incentives-than-its-pvp-counterpart/",
-   "s": "PC Gamer",
-   "d": "2026-12-02T16:38:23.000Z",
-   "o": "Call of Duty: Modern Warfare 4 has added a PvE option to DMZ, but it'll have fewer incentives than its PvP counterpart"
   },
   {
    "t": "Valve, Şubat ayı Steam Next Fest'ini iptal ederken Itch.io bu boşluğu doldurmak için harekete geçti ve kendi Şubat ayı oyun festivalini duyurdu.",
