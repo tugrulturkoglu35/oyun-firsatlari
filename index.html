@@ -15,6 +15,7 @@ h1{font-size:22px;margin:0}
 button,select,input{font:inherit;color:var(--tx)}
 .ib{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;cursor:pointer}
 .ib:hover{border-color:var(--ac)}
+input[type=range]{accent-color:var(--ac)}
 .bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
 .bar input[type=search]{flex:1;min-width:140px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 12px}
 .chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
@@ -75,7 +76,7 @@ button,select,input{font:inherit;color:var(--tx)}
 // ---- VERİ: her çarşamba 03:00 sonrası yenilenir (güncelleme tarihi aşağıda) ----
 var UPDATED="";
 var GAMES=[];
-function tl(v){return v.toLocaleString("tr-TR",{style:"currency",currency:"TRY",maximumFractionDigits:v<100?2:0})}
+function tl(v,cur){return v.toLocaleString("tr-TR",{style:"currency",currency:cur||"TRY",maximumFractionDigits:v<100?2:0})}
 var CATS=["coop","hikaye","hayatta kalma","aksiyon","rpg","macera","bulmaca","korku"];
 var COLORS=["#4f8cff","#a06bff","#ff6b81","#3ddc84","#f0a030"];
 var S={sort:"asc",cmp:false,desc:true,ac:COLORS[0]};
@@ -100,10 +101,9 @@ if(ac.length&&!ac.every(function(c){return g.c.indexOf(c)>=0}))return false;
 if(F.free&&g.p>0)return false;
 if(F.mx<1500&&g.p>F.mx)return false;
 if(F.q&&g.n.toLowerCase().indexOf(F.q.toLowerCase())<0)return false;return true});
-L.sort(function(a,b){var da=1-a.p/a.o,db=1-b.p/b.o;return S.sort=="asc"?a.p-b.p:S.sort=="desc"?b.p-a.p:db-da});
+L.sort(function(a,b){var da=a.o?1-a.p/a.o:0,db=b.o?1-b.p/b.o:0;return S.sort=="asc"?a.p-b.p:S.sort=="desc"?b.p-a.p:db-da});
 var h="";L.forEach(function(g){
-var pr=g.p===0?'<span class="free">ÜCRETSİZ</span>':'<div class="off">-'+Math.round((1-g.p/g.o)*100)+'%</div><div><span class="old">$'+g.o.toFixed(2)+'</span> <span class="new">$'+g.p.toFixed(2)+'</span></div>';
-if(g.p===0)pr+='<div class="old" style="margin-top:4px">$'+g.o.toFixed(2)+'</div>';
+var pr=g.p===0?'<span class="free">ÜCRETSİZ</span>'+(g.o>0?'<div class="old" style="margin-top:4px">'+tl(g.o,g.cur)+'</div>':''):'<div class="off">-'+Math.round((1-g.p/g.o)*100)+'%</div><div><span class="old">'+tl(g.o,g.cur)+'</span> <span class="new">'+tl(g.p,g.cur)+'</span></div>'+(g.pu!=null?'<div class="end">≈ $'+g.pu.toFixed(2)+'</div>':'');
 h+='<div class="g"><div class="l"><div class="t">'+LG[g.s]+'<span>'+g.n+'</span></div>'+
 (S.desc?'<div class="d">'+g.d+'</div>':'')+
 '<div class="tags">'+g.c.map(function(c){return '<span class="tag">'+c+'</span>'}).join("")+''+'</div></div>'+

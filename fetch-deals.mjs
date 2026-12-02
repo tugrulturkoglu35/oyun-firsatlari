@@ -23,7 +23,13 @@ function cats(text, catIds = []) {
   return c;
 }
 
+async function usdTry() {
+  try { const d = await getJson("https://open.er-api.com/v6/latest/USD"); return d.rates.TRY; } catch { return null; }
+}
+
 async function steam() {
+  const RATE = await usdTry();
+  console.log("USD/TRY kuru:", RATE);
   const d = await getJson("https://store.steampowered.com/api/featuredcategories?cc=tr&l=turkish");
   const items = (d.specials?.items || []).filter((x) => x.discount_percent > 0 || x.final_price === 0);
   const out = [];
@@ -38,8 +44,10 @@ async function steam() {
         c = cats(text, (info.categories || []).map((k) => k.id));
       }
     } catch {}
+    let o = x.original_price / 100, p = x.final_price / 100, cur = x.currency || "USD", pu;
+    if (cur === "USD" && RATE) { pu = p; o = Math.round(o * RATE * 100) / 100; p = Math.round(p * RATE * 100) / 100; cur = "TRY"; }
     out.push({
-      n: x.name, s: "steam", o: x.original_price / 100, p: x.final_price / 100, c, d: desc,
+      n: x.name, s: "steam", o, p, cur, pu, c, d: desc,
       e: x.discount_expiration ? "Bitiş: " + new Date(x.discount_expiration * 1000).toLocaleDateString("tr-TR") : "",
       u: `https://store.steampowered.com/app/${x.id}`,
     });
@@ -58,7 +66,7 @@ async function epic() {
     const slug = el.offerMappings?.[0]?.pageSlug || el.productSlug || el.urlSlug;
     const desc = short(strip(el.description));
     out.push({
-      n: el.title, s: "epic", o: tp.originalPrice / div, p: tp.discountPrice / div,
+      n: el.title, s: "epic", o: tp.originalPrice / div, p: tp.discountPrice / div, cur: tp.currencyCode || "TRY",
       c: cats(el.title + " " + desc), d: desc,
       e: "Bitiş: " + new Date(offer.endDate).toLocaleDateString("tr-TR"),
       u: slug ? `https://store.epicgames.com/tr/p/${slug}` : "https://store.epicgames.com/tr/free-games",
