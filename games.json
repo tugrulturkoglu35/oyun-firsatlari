@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-02T00:38:04.731Z",
+ "updated": "2026-12-02T00:48:13.148Z",
  "games": [
   {
    "n": "Firestone – Idle Clicker Online RPG",
    "s": "epic",
    "o": 0,
    "p": 0,
+   "cur": "TRY",
    "c": [
     "rpg"
    ],
@@ -18,6 +19,7 @@
    "s": "epic",
    "o": 115,
    "p": 0,
+   "cur": "TRY",
    "c": [
     "coop"
    ],
@@ -30,6 +32,7 @@
    "s": "epic",
    "o": 234,
    "p": 163.8,
+   "cur": "TRY",
    "c": [
     "bulmaca"
    ],
@@ -40,8 +43,10 @@
   {
    "n": "Red Dead Redemption 2",
    "s": "steam",
-   "o": 59.99,
-   "p": 14.99,
+   "o": 3049.77,
+   "p": 762.06,
+   "cur": "TRY",
+   "pu": 14.99,
    "c": [
     "coop",
     "hayatta kalma",
@@ -55,8 +60,10 @@
   {
    "n": "Cyberpunk 2077",
    "s": "steam",
-   "o": 44.99,
-   "p": 13.49,
+   "o": 2287.2,
+   "p": 685.8,
+   "cur": "TRY",
+   "pu": 13.49,
    "c": [
     "aksiyon",
     "macera"
@@ -68,8 +75,10 @@
   {
    "n": "Grand Theft Auto V Enhanced",
    "s": "steam",
-   "o": 44.99,
-   "p": 19.79,
+   "o": 2287.2,
+   "p": 1006.08,
+   "cur": "TRY",
+   "pu": 19.79,
    "c": [
     "coop",
     "aksiyon",
@@ -82,8 +91,10 @@
   {
    "n": "Warhammer 40,000: Dawn of War IV Commander Edition",
    "s": "steam",
-   "o": 67.49,
-   "p": 60.74,
+   "o": 3431.06,
+   "p": 3087.9,
+   "cur": "TRY",
+   "pu": 60.74,
    "c": [],
    "d": "",
    "e": "Bitiş: 03.12.2026",
@@ -92,8 +103,10 @@
   {
    "n": "It Takes Two",
    "s": "steam",
-   "o": 39.99,
-   "p": 7.99,
+   "o": 2033.01,
+   "p": 406.2,
+   "cur": "TRY",
+   "pu": 7.99,
    "c": [
     "coop",
     "aksiyon",
@@ -106,8 +119,10 @@
   {
    "n": "Warhammer 40,000: Dawn of War IV",
    "s": "steam",
-   "o": 44.99,
-   "p": 40.49,
+   "o": 2287.2,
+   "p": 2058.43,
+   "cur": "TRY",
+   "pu": 40.49,
    "c": [
     "coop",
     "aksiyon"
@@ -119,8 +134,10 @@
   {
    "n": "007 First Light",
    "s": "steam",
-   "o": 39.99,
-   "p": 19.99,
+   "o": 2033.01,
+   "p": 1016.25,
+   "cur": "TRY",
+   "pu": 19.99,
    "c": [
     "aksiyon",
     "macera"
@@ -132,8 +149,10 @@
   {
    "n": "FINAL FANTASY VII REBIRTH",
    "s": "steam",
-   "o": 39.99,
-   "p": 5.99,
+   "o": 2033.01,
+   "p": 304.52,
+   "cur": "TRY",
+   "pu": 5.99,
    "c": [
     "aksiyon",
     "macera"
@@ -145,8 +164,10 @@
   {
    "n": "Cyberpunk 2077: Phantom Liberty",
    "s": "steam",
-   "o": 22.49,
-   "p": 13.49,
+   "o": 1143.35,
+   "p": 685.8,
+   "cur": "TRY",
+   "pu": 13.49,
    "c": [
     "aksiyon",
     "macera"
@@ -158,8 +179,10 @@
   {
    "n": "Forza Horizon 6",
    "s": "steam",
-   "o": 48.99,
-   "p": 36.74,
+   "o": 2490.55,
+   "p": 1867.79,
+   "cur": "TRY",
+   "pu": 36.74,
    "c": [
     "coop"
    ],
