@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T01:17:00.513Z",
+ "updated": "2026-12-02T01:55:16.837Z",
  "games": [
   {
    "n": "Firestone – Idle Clicker Online RPG",
@@ -147,21 +147,6 @@
    "u": "https://store.steampowered.com/app/3768760"
   },
   {
-   "n": "FINAL FANTASY VII REBIRTH",
-   "s": "steam",
-   "o": 2033.01,
-   "p": 304.52,
-   "cur": "TRY",
-   "pu": 5.99,
-   "c": [
-    "aksiyon",
-    "macera"
-   ],
-   "d": "The Unknown Journey Continues... After escaping the city of Midgar, Cloud and his friends set out on a journey across the planet. New adventures await in a…",
-   "e": "Bitiş: 02.12.2026",
-   "u": "https://store.steampowered.com/app/2909400"
-  },
-  {
    "n": "Cyberpunk 2077: Phantom Liberty",
    "s": "steam",
    "o": 1143.35,
@@ -175,6 +160,21 @@
    "d": "Açık dünya aksiyon macera RYO Cyberpunk 2077 Phantom Liberty genişlemesinde casusluk-gerilim deneyimi yaşayın. Siber güçlendirmeli paralı asker V ile sadakatin…",
    "e": "Bitiş: 11.12.2026",
    "u": "https://store.steampowered.com/app/2138330"
+  },
+  {
+   "n": "FINAL FANTASY VII REBIRTH",
+   "s": "steam",
+   "o": 2033.01,
+   "p": 304.52,
+   "cur": "TRY",
+   "pu": 5.99,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "The Unknown Journey Continues... After escaping the city of Midgar, Cloud and his friends set out on a journey across the planet. New adventures await in a…",
+   "e": "Bitiş: 02.12.2026",
+   "u": "https://store.steampowered.com/app/2909400"
   },
   {
    "n": "Warhammer 40,000: Space Marine 2",
@@ -191,6 +191,691 @@
    "d": "Bir Uzay Deniz Piyadesinin insanüstü yeteneğini ve vahşiliğini ete kemiğe büründür. Ölümcül yetenekler ve yıkıcı silahlarla Tiranit sürülerinin kökünü kazı.…",
    "e": "Bitiş: 04.12.2026",
    "u": "https://store.steampowered.com/app/2183900"
+  },
+  {
+   "n": "Dressmaker",
+   "s": "steam",
+   "o": 434.66,
+   "p": 347.73,
+   "cur": "TRY",
+   "pu": 6.84,
+   "c": [],
+   "d": "Dressmaker olma zamanı! Kumaşını seç, kalıp parçalarını kes ve hepsini özenle dik! Gerçek terzilikten ilham alan bu rahatlatıcı zanaat oyununda hayalindeki…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/4019220"
+  },
+  {
+   "n": "Mesmalie",
+   "s": "steam",
+   "o": 294.22,
+   "p": 235.38,
+   "cur": "TRY",
+   "pu": 4.63,
+   "c": [
+    "macera"
+   ],
+   "d": "MESMALIE is an occult adventure game. A magickal incident in your personal life brings you to a small witches' coven in the middle of nowhere. Here, you'll…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/3534790"
+  },
+  {
+   "n": "Chicken Hill",
+   "s": "steam",
+   "o": 100.57,
+   "p": 46.26,
+   "cur": "TRY",
+   "pu": 0.91,
+   "c": [
+    "macera"
+   ],
+   "d": "Find 250 Genjouin of various species and hundreds of items for brother KUN. Rescue your frustrated and devastated brother KUN in the KUN space. We are the most…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1422650"
+  },
+  {
+   "n": "Tall Trails",
+   "s": "steam",
+   "o": 294.13,
+   "p": 205.89,
+   "cur": "TRY",
+   "pu": 4.05,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "A chill exploration game where EVERYTHING goes in the boot! You're Alp, a lil' golem on a quest to find his purpose. Run, climb, and use items as fuel in your…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2393760"
+  },
+  {
+   "n": "The Henry Stickmin Collection",
+   "s": "steam",
+   "o": 354.6,
+   "p": 141.84,
+   "cur": "TRY",
+   "pu": 2.79,
+   "c": [
+    "macera"
+   ],
+   "d": "A choose-your-own-path where failing is more fun than succeeding.",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1089980"
+  },
+  {
+   "n": "Crime Scene Cleaner",
+   "s": "steam",
+   "o": 660.17,
+   "p": 462.12,
+   "cur": "TRY",
+   "pu": 9.09,
+   "c": [
+    "aksiyon"
+   ],
+   "d": "Mafyaya bulaştığınızda sonsuza dek mafyanın bir parçası olursunuz. Mafya en azından iyi bir maaş öder ve sizin tek yapmanız gereken mafyanın kirli işlerini…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1040200"
+  },
+  {
+   "n": "Chants of Sennaar",
+   "s": "steam",
+   "o": 710.72,
+   "p": 355.36,
+   "cur": "TRY",
+   "pu": 6.99,
+   "c": [
+    "macera",
+    "bulmaca"
+   ],
+   "d": "In this award-winning puzzle adventure game, play as the Traveler on a quest to reunite the Peoples of the Tower. Observe, listen, and decipher ancient…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1931770"
+  },
+  {
+   "n": "Neon White",
+   "s": "steam",
+   "o": 608.79,
+   "p": 243.51,
+   "cur": "TRY",
+   "pu": 4.79,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Neon White, Cennetin kapılarının ötesinde geçen çok yüksek tempolu bir birinci şahıs aksiyon platform oyunudur.",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1533420"
+  },
+  {
+   "n": "Chill with You : Lo-Fi Story",
+   "s": "steam",
+   "o": 334.75,
+   "p": 217.59,
+   "cur": "TRY",
+   "pu": 4.28,
+   "c": [
+    "hikaye",
+    "macera"
+   ],
+   "d": "&quot;Chill with You : Lo-Fi Story&quot; is a sound novel game where you work alongside Satone, a girl who loves writing stories. Customize lo-fi music,…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/3548580"
+  },
+  {
+   "n": "Berry Bury Berry",
+   "s": "steam",
+   "o": 227.92,
+   "p": 136.75,
+   "cur": "TRY",
+   "pu": 2.69,
+   "c": [
+    "macera"
+   ],
+   "d": "A juicy first-person incremental game about growing berries and tossing them down an ominous hole. Earn money and upgrades. Make new friends with sentient…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/3370870"
+  },
+  {
+   "n": "Lost in Play",
+   "s": "steam",
+   "o": 241.48,
+   "p": 48.3,
+   "cur": "TRY",
+   "pu": 0.95,
+   "c": [
+    "macera"
+   ],
+   "d": "Bir erkek ve kız kardeş, rüya manzaraları keşfederken ve büyülü yaratıklarla arkadaş olurken onlarla bir maceraya çık. Hayal güçlerinde kaybolan Toto ve Gal,…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1328840"
+  },
+  {
+   "n": "WITCH ON THE HOLY NIGHT",
+   "s": "steam",
+   "o": 1371.61,
+   "p": 685.8,
+   "cur": "TRY",
+   "pu": 13.49,
+   "c": [
+    "hikaye",
+    "macera"
+   ],
+   "d": "Klasik bir TYPE-MOON görsel romanı formunda canlı renkler ve zengin sesler ile anlatılan bir hikaye.",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2052410"
+  },
+  {
+   "n": "eden*",
+   "s": "steam",
+   "o": 532.78,
+   "p": 266.39,
+   "cur": "TRY",
+   "pu": 5.24,
+   "c": [
+    "hikaye",
+    "macera"
+   ],
+   "d": "A tale of the planet's final love story told using the full force of minori's critically acclaimed illustrative style, engaging musical compositions, and the…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/315810"
+  },
+  {
+   "n": "CATO: Buttered Cat",
+   "s": "steam",
+   "o": 319.43,
+   "p": 191.66,
+   "cur": "TRY",
+   "pu": 3.77,
+   "c": [
+    "coop",
+    "macera",
+    "bulmaca"
+   ],
+   "d": "Puzzle platformer where you control both the cat and the toast, based on the famous &quot;Buttered Cat Paradox&quot;. The game features 200+ levels, 70+ skins,…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1999520"
+  },
+  {
+   "n": "Flock Around",
+   "s": "steam",
+   "o": 151.79,
+   "p": 106.25,
+   "cur": "TRY",
+   "pu": 2.09,
+   "c": [
+    "coop"
+   ],
+   "d": "Flock Around is a multiplayer bird watching game. Explore a nature sanctuary with friends, snap pictures of birds, and fill out the guide book!",
+   "e": "",
+   "u": "https://store.steampowered.com/app/3618030"
+  },
+  {
+   "n": "Birdwatching Notebook",
+   "s": "steam",
+   "o": 319.38,
+   "p": 271.47,
+   "cur": "TRY",
+   "pu": 5.34,
+   "c": [
+    "coop"
+   ],
+   "d": "Turn your desktop into your very own birdwatching spot, and await the arrival of new avian friends! Enjoy a cozy idle game — place a tiny postcard on the…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/4111370"
+  },
+  {
+   "n": "Squeakross: Home Squeak Home",
+   "s": "steam",
+   "o": 406.03,
+   "p": 304.52,
+   "cur": "TRY",
+   "pu": 5.99,
+   "c": [
+    "bulmaca"
+   ],
+   "d": "In Squeakross: Home Squeak Home, solve and transform 800+ puzzles into furniture to decorate the perfect home for your rodent friend. Collect hundreds of…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2871440"
+  },
+  {
+   "n": "Am I Nima",
+   "s": "steam",
+   "o": 558.65,
+   "p": 502.79,
+   "cur": "TRY",
+   "pu": 9.89,
+   "c": [
+    "macera",
+    "korku"
+   ],
+   "d": "Am I Nima is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/3224600"
+  },
+  {
+   "n": "Woodo",
+   "s": "steam",
+   "o": 761.72,
+   "p": 457.03,
+   "cur": "TRY",
+   "pu": 8.99,
+   "c": [
+    "hikaye"
+   ],
+   "d": "Woodo, dokunabileceğin 3D boyama kitabını andırıyor. Elle hazırlanmış ahşap diyoramalarla anlatılan rahatlatıcı bir masal gibi. Baskı yok. Sadece çocuk olmayı…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2572040"
+  },
+  {
+   "n": "Pronoun Palace",
+   "s": "steam",
+   "o": 558.58,
+   "p": 446.87,
+   "cur": "TRY",
+   "pu": 8.79,
+   "c": [],
+   "d": "Pronoun Palace is a word-spelling roguelike set in a dystopian future where the government has taken your pronouns. Use spells to manipulate letter tiles,…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/3618850"
+  },
+  {
+   "n": "Wagotabi: A Japanese Journey",
+   "s": "steam",
+   "o": 294.13,
+   "p": 205.89,
+   "cur": "TRY",
+   "pu": 4.05,
+   "c": [
+    "rpg"
+   ],
+   "d": "Wagotabi is an educational RPG teaching Japanese from the ground up. Immerse yourself in the language through interactive dialogues, quest-solving, and…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2701720"
+  },
+  {
+   "n": "Great God Grove",
+   "s": "steam",
+   "o": 634.46,
+   "p": 317.23,
+   "cur": "TRY",
+   "pu": 6.24,
+   "c": [
+    "macera",
+    "bulmaca"
+   ],
+   "d": "THE WORLD IS ENDING AND THE GODS ARE SQUABBLING! Suck up and launch dialogue in a world of puzzles, puppets, and weird gods… or THE RIFT WILL CONSUME US ALL!",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2840190"
+  },
+  {
+   "n": "Travellin Cats in Bali",
+   "s": "steam",
+   "o": 45.65,
+   "p": 22.37,
+   "cur": "TRY",
+   "pu": 0.44,
+   "c": [],
+   "d": "Bali’de saklanan 100 sevimli kediyi bul! Bu el çizimi, sevimli gizli nesne oyunu, viral “gizli kedi” oyununun orijinal yaratıcısı Travellin Cats tarafından…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2356500"
+  },
+  {
+   "n": "Snail Simulator",
+   "s": "steam",
+   "o": 151.79,
+   "p": 106.25,
+   "cur": "TRY",
+   "pu": 2.09,
+   "c": [
+    "coop",
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Have you ever wanted to be a snail? Now you can be! Explore the vast Snearth with snail friends! Join monthly Snail Parties! MMOS (Massive Multiplayer Online…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1500740"
+  },
+  {
+   "n": "Little Big Adventure 2",
+   "s": "steam",
+   "o": 252.5,
+   "p": 75.75,
+   "cur": "TRY",
+   "pu": 1.49,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Twinsen's Little Big Adventure 2 Classic is a retro action-adventure game originally released in 1997. After saving the world from the evilish Doctor Funfrock,…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/398000"
+  },
+  {
+   "n": "Mumiş: Sıcacık Bir Kış",
+   "s": "steam",
+   "o": 481.94,
+   "p": 361.46,
+   "cur": "TRY",
+   "pu": 7.11,
+   "c": [
+    "macera"
+   ],
+   "d": "Mumrik: Mumi Vadisi'nin Melodisi'nin yaratıcıları, Tove Jansson'ın çok sevilen Mumiş öykülerinden ilham alarak yürekleri ısıtacak yepyeni bir maceraya hayat…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/3256150"
+  },
+  {
+   "n": "Moss II VR",
+   "s": "steam",
+   "o": 1015.74,
+   "p": 507.87,
+   "cur": "TRY",
+   "pu": 9.99,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Quill is back—and she’s being hunted. To stand a chance, Quill will need a true partner by her side—and we hope that partner is you. Moss: Book II is an…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2059670"
+  },
+  {
+   "n": "Chinese Street Food Legend",
+   "s": "steam",
+   "o": 136.63,
+   "p": 109.3,
+   "cur": "TRY",
+   "pu": 2.15,
+   "c": [],
+   "d": "A heartfelt game where you run a night market stall, cooking kaolengmian (grilled cold noodles). Customers come and go, stopping by to chat and share bits of…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/3584920"
+  },
+  {
+   "n": "Capote",
+   "s": "steam",
+   "o": 182.29,
+   "p": 127.6,
+   "cur": "TRY",
+   "pu": 2.51,
+   "c": [
+    "coop"
+   ],
+   "d": "Play cards and pool with your friends or meet new opponents in a dive bar where every match is a new challenge! Test your strategy in 4 game modes: Capote,…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/3345950"
+  },
+  {
+   "n": "Witch Cabin Cleanup",
+   "s": "steam",
+   "o": 228.14,
+   "p": 182.51,
+   "cur": "TRY",
+   "pu": 3.59,
+   "c": [],
+   "d": "Witch's Cabin Cleanup, dağınık bir cadı kulübesinde 5.313 tuhaf eşyayı tasnif ettiğiniz sıcacık bir düzenleme simülatörüdür. Sakin ve atmosferik bir ortamda…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/4991240"
+  },
+  {
+   "n": "Bit Buddy",
+   "s": "steam",
+   "o": 76.26,
+   "p": 56.43,
+   "cur": "TRY",
+   "pu": 1.11,
+   "c": [
+    "coop"
+   ],
+   "d": "Bit Buddy klavye, fare ve hatta sesine gerçek zamanlı tepki verir. Bilgisayarını kullanırken dekorasyonlar topla, masaüstünü özelleştir, Steam Atölyesi'nde…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/3874950"
+  },
+  {
+   "n": "Mushroom Nook",
+   "s": "steam",
+   "o": 151.87,
+   "p": 119.98,
+   "cur": "TRY",
+   "pu": 2.36,
+   "c": [],
+   "d": "Bilgisayarınız sevimli, tuhaf ve hatta benzersiz yeteneklere sahip mantarlarla dolmaya başladı! Onları toplayın, büyütün, çeşitli nesnelerle süsleyin ve…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/4211860"
+  },
+  {
+   "n": "Bloons TD 6",
+   "s": "steam",
+   "o": 393.99,
+   "p": 78.8,
+   "cur": "TRY",
+   "pu": 1.55,
+   "c": [
+    "coop"
+   ],
+   "d": "Müthiş Başarılı Atıcı Savunması Oyunu",
+   "e": "",
+   "u": "https://store.steampowered.com/app/960090"
+  },
+  {
+   "n": "RimWorld",
+   "s": "steam",
+   "o": 914.45,
+   "p": 731.56,
+   "cur": "TRY",
+   "pu": 14.39,
+   "c": [
+    "hikaye"
+   ],
+   "d": "A sci-fi colony sim driven by an intelligent AI storyteller. Generates stories by simulating psychology, ecology, gunplay, melee combat, climate, biomes,…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/294100"
+  },
+  {
+   "n": "Dispatch",
+   "s": "steam",
+   "o": 761.93,
+   "p": 609.55,
+   "cur": "TRY",
+   "pu": 11.99,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Dispatch; süperkahramanların iş hayatını konu alan, her seçimin fark yarattığı bir komedi. Kural tanımaz kahramanlardan oluşan bir ekibi yönet, şehirdeki acil…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2592160"
+  },
+  {
+   "n": "Stray",
+   "s": "steam",
+   "o": 710.72,
+   "p": 355.36,
+   "cur": "TRY",
+   "pu": 6.99,
+   "c": [
+    "macera"
+   ],
+   "d": "Ailesinden kopmuş, yalnız ve kaybolmuş bir sokak kedisi, unutulmuş bir siber şehirden kurtulmak ve eve giden yolu bulmak için antik bir gizemi çözmek zorunda.",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1332010"
+  },
+  {
+   "n": "Totally Accurate Battle Simulator",
+   "s": "steam",
+   "o": 456.05,
+   "p": 155.06,
+   "cur": "TRY",
+   "pu": 3.05,
+   "c": [],
+   "d": "Be the leader of wobblers from ancient lands, spooky places, and fantasy worlds. Watch them fight in simulations made with the wobbliest physics system ever…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/508440"
+  },
+  {
+   "n": "Celeste",
+   "s": "steam",
+   "o": 481.94,
+   "p": 120.49,
+   "cur": "TRY",
+   "pu": 2.37,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "TowerFall’un yaratıcıları tarafından üretilmiş bu süper ötesi platform oyununda Madeline’in Celeste Dağı’nın zirvesine yaptığı yolculuğunda içindeki…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/504230"
+  },
+  {
+   "n": "Split Fiction",
+   "s": "steam",
+   "o": 2541.05,
+   "p": 1524.63,
+   "cur": "TRY",
+   "pu": 29.99,
+   "c": [
+    "coop",
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Sınırları zorlayan heyecan dolu eşli aksiyon macera oyunu Split Fiction'ın birçok dünyasının derinliklerine inerken akıllara durgunluk veren anları benimseyin.",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2001120"
+  },
+  {
+   "n": "South Park™: The Stick of Truth™",
+   "s": "steam",
+   "o": 1218.08,
+   "p": 304.52,
+   "cur": "TRY",
+   "pu": 5.99,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "From the perilous battlefields of the fourth-grade playground, a young hero will rise, destined to be South Park’s savior. From the creators of South Park,…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/213670"
+  },
+  {
+   "n": "BattleBlock Theater®",
+   "s": "steam",
+   "o": 405.01,
+   "p": 121.5,
+   "cur": "TRY",
+   "pu": 2.39,
+   "c": [],
+   "d": "",
+   "e": "",
+   "u": "https://store.steampowered.com/app/238460"
+  },
+  {
+   "n": "Doki Doki Literature Club Plus!",
+   "s": "steam",
+   "o": 570.84,
+   "p": 399.59,
+   "cur": "TRY",
+   "pu": 7.86,
+   "c": [],
+   "d": "",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1388880"
+  },
+  {
+   "n": "Just Shapes & Beats",
+   "s": "steam",
+   "o": 456.69,
+   "p": 274.02,
+   "cur": "TRY",
+   "pu": 5.39,
+   "c": [],
+   "d": "",
+   "e": "",
+   "u": "https://store.steampowered.com/app/531510"
+  },
+  {
+   "n": "Gorogoa",
+   "s": "steam",
+   "o": 420.94,
+   "p": 105.23,
+   "cur": "TRY",
+   "pu": 2.07,
+   "c": [],
+   "d": "",
+   "e": "",
+   "u": "https://store.steampowered.com/app/557600"
+  },
+  {
+   "n": "Placid Plastic Duck Simulator",
+   "s": "steam",
+   "o": 85.41,
+   "p": 42.7,
+   "cur": "TRY",
+   "pu": 0.84,
+   "c": [],
+   "d": "",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1999360"
+  },
+  {
+   "n": "Stronghold Crusader HD (2012)",
+   "s": "steam",
+   "o": 292.32,
+   "p": 58.46,
+   "cur": "TRY",
+   "pu": 1.15,
+   "c": [],
+   "d": "",
+   "e": "",
+   "u": "https://store.steampowered.com/app/40970"
+  },
+  {
+   "n": "Dead as Disco",
+   "s": "steam",
+   "o": 634.84,
+   "p": 507.87,
+   "cur": "TRY",
+   "pu": 9.99,
+   "c": [],
+   "d": "",
+   "e": "",
+   "u": "https://store.steampowered.com/app/3404260"
+  },
+  {
+   "n": "Spirit City: Lofi Sessions",
+   "s": "steam",
+   "o": 340.61,
+   "p": 136.25,
+   "cur": "TRY",
+   "pu": 2.68,
+   "c": [],
+   "d": "",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2113850"
+  },
+  {
+   "n": "Webbed",
+   "s": "steam",
+   "o": 294.01,
+   "p": 176.41,
+   "cur": "TRY",
+   "pu": 3.47,
+   "c": [],
+   "d": "",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1390350"
+  },
+  {
+   "n": "Peggle Deluxe",
+   "s": "steam",
+   "o": 251.65,
+   "p": 50.33,
+   "cur": "TRY",
+   "pu": 0.99,
+   "c": [],
+   "d": "",
+   "e": "",
+   "u": "https://store.steampowered.com/app/3480"
   }
  ],
  "news": [
