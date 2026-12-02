@@ -1,0 +1,23 @@
+name: Fırsatları güncelle
+on:
+  schedule:
+    - cron: "0 0 * * 3"
+    - cron: "30 15 * * 4"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node fetch-deals.mjs
+      - run: |
+          git config user.name "deals-bot"
+          git config user.email "deals-bot@users.noreply.github.com"
+          git add games.json
+          git commit -m "Fırsatlar güncellendi" || exit 0
+          git push
