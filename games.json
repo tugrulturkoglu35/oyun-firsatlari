@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:47:16.132Z",
+ "updated": "2026-12-03T02:01:41.904Z",
  "games": [
   {
    "n": "Firestone – Idle Clicker Online RPG",
@@ -43,8 +43,8 @@
   {
    "n": "Red Dead Redemption 2",
    "s": "steam",
-   "o": 3049.77,
-   "p": 762.06,
+   "o": 3053.23,
+   "p": 762.93,
    "cur": "TRY",
    "pu": 14.99,
    "c": [
@@ -60,8 +60,8 @@
   {
    "n": "Cyberpunk 2077",
    "s": "steam",
-   "o": 2287.2,
-   "p": 685.8,
+   "o": 2289.79,
+   "p": 686.58,
    "cur": "TRY",
    "pu": 13.49,
    "c": [
@@ -75,8 +75,8 @@
   {
    "n": "Grand Theft Auto V Enhanced",
    "s": "steam",
-   "o": 2287.2,
-   "p": 1006.08,
+   "o": 2289.79,
+   "p": 1007.22,
    "cur": "TRY",
    "pu": 19.79,
    "c": [
@@ -91,8 +91,8 @@
   {
    "n": "Warhammer 40,000: Dawn of War IV",
    "s": "steam",
-   "o": 2287.2,
-   "p": 2058.43,
+   "o": 2289.79,
+   "p": 2060.76,
    "cur": "TRY",
    "pu": 40.49,
    "c": [
@@ -105,25 +105,10 @@
    "u": "https://store.steampowered.com/app/2272360"
   },
   {
-   "n": "007 First Light",
-   "s": "steam",
-   "o": 2033.01,
-   "p": 1016.25,
-   "cur": "TRY",
-   "pu": 19.99,
-   "c": [
-    "aksiyon",
-    "macera"
-   ],
-   "d": "Kod adını kazan. 007 First Light, IO Interactive tarafından geliştirilmiş heyecan dolu bir casusluk aksiyon-macera oyunudur. MI6 eğitim programına yeni…",
-   "e": "Bitiş: 07.12.2026",
-   "u": "https://store.steampowered.com/app/3768760"
-  },
-  {
    "n": "It Takes Two",
    "s": "steam",
-   "o": 2033.01,
-   "p": 406.2,
+   "o": 2035.32,
+   "p": 406.66,
    "cur": "TRY",
    "pu": 7.99,
    "c": [
@@ -138,8 +123,8 @@
   {
    "n": "Warhammer 40,000: Dawn of War IV Commander Edition",
    "s": "steam",
-   "o": 3431.06,
-   "p": 3087.9,
+   "o": 3434.95,
+   "p": 3091.4,
    "cur": "TRY",
    "pu": 60.74,
    "c": [],
@@ -148,10 +133,25 @@
    "u": "https://store.steampowered.com/app/1624417"
   },
   {
+   "n": "007 First Light",
+   "s": "steam",
+   "o": 2035.32,
+   "p": 1017.4,
+   "cur": "TRY",
+   "pu": 19.99,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Kod adını kazan. 007 First Light, IO Interactive tarafından geliştirilmiş heyecan dolu bir casusluk aksiyon-macera oyunudur. MI6 eğitim programına yeni…",
+   "e": "Bitiş: 07.12.2026",
+   "u": "https://store.steampowered.com/app/3768760"
+  },
+  {
    "n": "ARC Raiders",
    "s": "steam",
-   "o": 2033.01,
-   "p": 1016.25,
+   "o": 2035.32,
+   "p": 1017.4,
    "cur": "TRY",
    "pu": 19.99,
    "c": [
@@ -165,8 +165,8 @@
   {
    "n": "Forza Horizon 6",
    "s": "steam",
-   "o": 2490.55,
-   "p": 1867.79,
+   "o": 2493.38,
+   "p": 1869.91,
    "cur": "TRY",
    "pu": 36.74,
    "c": [
@@ -178,27 +178,26 @@
    "u": "https://store.steampowered.com/app/2483190"
   },
   {
-   "n": "Forza Horizon 5",
+   "n": "Warhammer 40,000: Space Marine 2",
    "s": "steam",
-   "o": 1666.47,
-   "p": 666.49,
+   "o": 2035.32,
+   "p": 508.45,
    "cur": "TRY",
-   "pu": 13.11,
+   "pu": 9.99,
    "c": [
     "coop",
     "aksiyon",
-    "macera",
-    "simülasyon"
+    "macera"
    ],
-   "d": "Dünyanın en harika araçlarında sınırsız ve eğlenceli sürüş aksiyonuyla Meksika'nın canlı açık dünya manzaralarını keşfedin.",
-   "e": "Bitiş: 03.12.2026",
-   "u": "https://store.steampowered.com/app/1551360"
+   "d": "Bir Uzay Deniz Piyadesinin insanüstü yeteneğini ve vahşiliğini ete kemiğe büründür. Ölümcül yetenekler ve yıkıcı silahlarla Tiranit sürülerinin kökünü kazı.…",
+   "e": "Bitiş: 04.12.2026",
+   "u": "https://store.steampowered.com/app/2183900"
   },
   {
    "n": "Dressmaker",
    "s": "steam",
-   "o": 434.66,
-   "p": 347.73,
+   "o": 435.16,
+   "p": 348.13,
    "cur": "TRY",
    "pu": 6.84,
    "c": [
@@ -211,8 +210,8 @@
   {
    "n": "A Castle Full of Cats",
    "s": "steam",
-   "o": 122.01,
-   "p": 48.8,
+   "o": 122.15,
+   "p": 48.86,
    "cur": "TRY",
    "pu": 0.96,
    "c": [
@@ -225,8 +224,8 @@
   {
    "n": "A Tower Full of Cats",
    "s": "steam",
-   "o": 177.93,
-   "p": 88.97,
+   "o": 178.13,
+   "p": 89.07,
    "cur": "TRY",
    "pu": 1.75,
    "c": [
@@ -239,8 +238,8 @@
   {
    "n": "Mesmalie",
    "s": "steam",
-   "o": 294.22,
-   "p": 235.38,
+   "o": 294.56,
+   "p": 235.65,
    "cur": "TRY",
    "pu": 4.63,
    "c": [
@@ -253,8 +252,8 @@
   {
    "n": "Chicken Hill",
    "s": "steam",
-   "o": 100.57,
-   "p": 46.26,
+   "o": 100.68,
+   "p": 46.32,
    "cur": "TRY",
    "pu": 0.91,
    "c": [
@@ -267,8 +266,8 @@
   {
    "n": "Tall Trails",
    "s": "steam",
-   "o": 294.13,
-   "p": 205.89,
+   "o": 294.47,
+   "p": 206.13,
    "cur": "TRY",
    "pu": 4.05,
    "c": [
@@ -282,8 +281,8 @@
   {
    "n": "The Henry Stickmin Collection",
    "s": "steam",
-   "o": 354.6,
-   "p": 141.84,
+   "o": 355,
+   "p": 142,
    "cur": "TRY",
    "pu": 2.79,
    "c": [
@@ -296,8 +295,8 @@
   {
    "n": "Crime Scene Cleaner",
    "s": "steam",
-   "o": 660.17,
-   "p": 462.12,
+   "o": 660.92,
+   "p": 462.64,
    "cur": "TRY",
    "pu": 9.09,
    "c": [
@@ -311,8 +310,8 @@
   {
    "n": "Chants of Sennaar",
    "s": "steam",
-   "o": 710.72,
-   "p": 355.36,
+   "o": 711.52,
+   "p": 355.76,
    "cur": "TRY",
    "pu": 6.99,
    "c": [
@@ -326,8 +325,8 @@
   {
    "n": "Neon White",
    "s": "steam",
-   "o": 608.79,
-   "p": 243.51,
+   "o": 609.48,
+   "p": 243.79,
    "cur": "TRY",
    "pu": 4.79,
    "c": [
@@ -341,8 +340,8 @@
   {
    "n": "Chill with You : Lo-Fi Story",
    "s": "steam",
-   "o": 334.75,
-   "p": 217.59,
+   "o": 335.13,
+   "p": 217.83,
    "cur": "TRY",
    "pu": 4.28,
    "c": [
@@ -356,8 +355,8 @@
   {
    "n": "Berry Bury Berry",
    "s": "steam",
-   "o": 227.92,
-   "p": 136.75,
+   "o": 228.18,
+   "p": 136.91,
    "cur": "TRY",
    "pu": 2.69,
    "c": [
@@ -370,8 +369,8 @@
   {
    "n": "Lost in Play",
    "s": "steam",
-   "o": 241.48,
-   "p": 48.3,
+   "o": 241.75,
+   "p": 48.35,
    "cur": "TRY",
    "pu": 0.95,
    "c": [
@@ -384,8 +383,8 @@
   {
    "n": "WITCH ON THE HOLY NIGHT",
    "s": "steam",
-   "o": 1371.61,
-   "p": 685.8,
+   "o": 1373.16,
+   "p": 686.58,
    "cur": "TRY",
    "pu": 13.49,
    "c": [
@@ -399,8 +398,8 @@
   {
    "n": "A Building Full of Cats",
    "s": "steam",
-   "o": 96.59,
-   "p": 28.98,
+   "o": 96.7,
+   "p": 29.01,
    "cur": "TRY",
    "pu": 0.57,
    "c": [],
@@ -411,8 +410,8 @@
   {
    "n": "eden*",
    "s": "steam",
-   "o": 532.78,
-   "p": 266.39,
+   "o": 533.39,
+   "p": 266.69,
    "cur": "TRY",
    "pu": 5.24,
    "c": [
@@ -426,8 +425,8 @@
   {
    "n": "CATO: Buttered Cat",
    "s": "steam",
-   "o": 319.43,
-   "p": 191.66,
+   "o": 319.79,
+   "p": 191.88,
    "cur": "TRY",
    "pu": 3.77,
    "c": [
@@ -442,8 +441,8 @@
   {
    "n": "Flock Around",
    "s": "steam",
-   "o": 151.79,
-   "p": 106.25,
+   "o": 151.96,
+   "p": 106.37,
    "cur": "TRY",
    "pu": 2.09,
    "c": [
@@ -456,8 +455,8 @@
   {
    "n": "Birdwatching Notebook",
    "s": "steam",
-   "o": 319.38,
-   "p": 271.47,
+   "o": 319.74,
+   "p": 271.78,
    "cur": "TRY",
    "pu": 5.34,
    "c": [
@@ -470,8 +469,8 @@
   {
    "n": "Squeakross: Home Squeak Home",
    "s": "steam",
-   "o": 406.03,
-   "p": 304.52,
+   "o": 406.49,
+   "p": 304.86,
    "cur": "TRY",
    "pu": 5.99,
    "c": [
@@ -484,8 +483,8 @@
   {
    "n": "Am I Nima",
    "s": "steam",
-   "o": 558.65,
-   "p": 502.79,
+   "o": 559.29,
+   "p": 503.36,
    "cur": "TRY",
    "pu": 9.89,
    "c": [
@@ -499,8 +498,8 @@
   {
    "n": "Woodo",
    "s": "steam",
-   "o": 761.72,
-   "p": 457.03,
+   "o": 762.59,
+   "p": 457.55,
    "cur": "TRY",
    "pu": 8.99,
    "c": [
@@ -513,8 +512,8 @@
   {
    "n": "Pronoun Palace",
    "s": "steam",
-   "o": 558.58,
-   "p": 446.87,
+   "o": 559.22,
+   "p": 447.37,
    "cur": "TRY",
    "pu": 8.79,
    "c": [],
@@ -525,8 +524,8 @@
   {
    "n": "Sudocats",
    "s": "steam",
-   "o": 61.01,
-   "p": 24.4,
+   "o": 61.07,
+   "p": 24.43,
    "cur": "TRY",
    "pu": 0.48,
    "c": [],
@@ -537,8 +536,8 @@
   {
    "n": "Wagotabi: A Japanese Journey",
    "s": "steam",
-   "o": 294.13,
-   "p": 205.89,
+   "o": 294.47,
+   "p": 206.13,
    "cur": "TRY",
    "pu": 4.05,
    "c": [
@@ -552,8 +551,8 @@
   {
    "n": "Sorry We're Closed",
    "s": "steam",
-   "o": 609.33,
-   "p": 426.53,
+   "o": 610.02,
+   "p": 427.01,
    "cur": "TRY",
    "pu": 8.39,
    "c": [
@@ -570,8 +569,8 @@
   {
    "n": "Great God Grove",
    "s": "steam",
-   "o": 634.46,
-   "p": 317.23,
+   "o": 635.18,
+   "p": 317.59,
    "cur": "TRY",
    "pu": 6.24,
    "c": [
@@ -585,8 +584,8 @@
   {
    "n": "Travellin Cats in Bali",
    "s": "steam",
-   "o": 45.65,
-   "p": 22.37,
+   "o": 45.7,
+   "p": 22.39,
    "cur": "TRY",
    "pu": 0.44,
    "c": [],
@@ -597,8 +596,8 @@
   {
    "n": "Snail Simulator",
    "s": "steam",
-   "o": 151.79,
-   "p": 106.25,
+   "o": 151.96,
+   "p": 106.37,
    "cur": "TRY",
    "pu": 2.09,
    "c": [
@@ -614,8 +613,8 @@
   {
    "n": "Zodiacats",
    "s": "steam",
-   "o": 61.01,
-   "p": 24.4,
+   "o": 61.07,
+   "p": 24.43,
    "cur": "TRY",
    "pu": 0.48,
    "c": [],
@@ -626,8 +625,8 @@
   {
    "n": "隐藏真探",
    "s": "steam",
-   "o": 711.05,
-   "p": 533.29,
+   "o": 711.86,
+   "p": 533.9,
    "cur": "TRY",
    "pu": 10.49,
    "c": [
@@ -641,8 +640,8 @@
   {
    "n": "Little Big Adventure 2",
    "s": "steam",
-   "o": 252.5,
-   "p": 75.75,
+   "o": 252.78,
+   "p": 75.83,
    "cur": "TRY",
    "pu": 1.49,
    "c": [
@@ -656,8 +655,8 @@
   {
    "n": "Mumiş: Sıcacık Bir Kış",
    "s": "steam",
-   "o": 481.94,
-   "p": 361.46,
+   "o": 482.49,
+   "p": 361.87,
    "cur": "TRY",
    "pu": 7.11,
    "c": [
@@ -670,8 +669,8 @@
   {
    "n": "Moss II VR",
    "s": "steam",
-   "o": 1015.74,
-   "p": 507.87,
+   "o": 1016.89,
+   "p": 508.45,
    "cur": "TRY",
    "pu": 9.99,
    "c": [
@@ -685,8 +684,8 @@
   {
    "n": "Capote",
    "s": "steam",
-   "o": 182.29,
-   "p": 127.6,
+   "o": 182.5,
+   "p": 127.75,
    "cur": "TRY",
    "pu": 2.51,
    "c": [
@@ -701,8 +700,8 @@
   {
    "n": "毛绒天使疗愈人生",
    "s": "steam",
-   "o": 100.95,
-   "p": 70.66,
+   "o": 101.06,
+   "p": 70.74,
    "cur": "TRY",
    "pu": 1.39,
    "c": [
@@ -715,8 +714,8 @@
   {
    "n": "Witch Cabin Cleanup",
    "s": "steam",
-   "o": 228.14,
-   "p": 182.51,
+   "o": 228.39,
+   "p": 182.72,
    "cur": "TRY",
    "pu": 3.59,
    "c": [
@@ -729,8 +728,8 @@
   {
    "n": "Bit Buddy",
    "s": "steam",
-   "o": 76.26,
-   "p": 56.43,
+   "o": 76.34,
+   "p": 56.49,
    "cur": "TRY",
    "pu": 1.11,
    "c": [
@@ -743,8 +742,8 @@
   {
    "n": "Mushroom Nook",
    "s": "steam",
-   "o": 151.87,
-   "p": 119.98,
+   "o": 152.04,
+   "p": 120.11,
    "cur": "TRY",
    "pu": 2.36,
    "c": [
@@ -757,8 +756,8 @@
   {
    "n": "Bloons TD 6",
    "s": "steam",
-   "o": 393.99,
-   "p": 78.8,
+   "o": 394.44,
+   "p": 78.89,
    "cur": "TRY",
    "pu": 1.55,
    "c": [
@@ -772,8 +771,8 @@
   {
    "n": "RimWorld",
    "s": "steam",
-   "o": 914.45,
-   "p": 731.56,
+   "o": 915.49,
+   "p": 732.39,
    "cur": "TRY",
    "pu": 14.39,
    "c": [
@@ -788,8 +787,8 @@
   {
    "n": "Dispatch",
    "s": "steam",
-   "o": 761.93,
-   "p": 609.55,
+   "o": 762.8,
+   "p": 610.24,
    "cur": "TRY",
    "pu": 11.99,
    "c": [
@@ -804,8 +803,8 @@
   {
    "n": "Stray",
    "s": "steam",
-   "o": 710.72,
-   "p": 355.36,
+   "o": 711.52,
+   "p": 355.76,
    "cur": "TRY",
    "pu": 6.99,
    "c": [
@@ -818,8 +817,8 @@
   {
    "n": "Totally Accurate Battle Simulator",
    "s": "steam",
-   "o": 456.05,
-   "p": 155.06,
+   "o": 456.56,
+   "p": 155.23,
    "cur": "TRY",
    "pu": 3.05,
    "c": [
@@ -833,8 +832,8 @@
   {
    "n": "Celeste",
    "s": "steam",
-   "o": 481.94,
-   "p": 120.49,
+   "o": 482.49,
+   "p": 120.62,
    "cur": "TRY",
    "pu": 2.37,
    "c": [
@@ -848,8 +847,8 @@
   {
    "n": "Split Fiction",
    "s": "steam",
-   "o": 2541.05,
-   "p": 1524.63,
+   "o": 2543.93,
+   "p": 1526.36,
    "cur": "TRY",
    "pu": 29.99,
    "c": [
@@ -864,8 +863,8 @@
   {
    "n": "BattleBlock Theater®",
    "s": "steam",
-   "o": 405.01,
-   "p": 121.5,
+   "o": 405.47,
+   "p": 121.64,
    "cur": "TRY",
    "pu": 2.39,
    "c": [
@@ -880,8 +879,8 @@
   {
    "n": "Doki Doki Literature Club Plus!",
    "s": "steam",
-   "o": 570.84,
-   "p": 399.59,
+   "o": 571.49,
+   "p": 400.04,
    "cur": "TRY",
    "pu": 7.86,
    "c": [
@@ -895,8 +894,8 @@
   {
    "n": "Just Shapes & Beats",
    "s": "steam",
-   "o": 456.69,
-   "p": 274.02,
+   "o": 457.21,
+   "p": 274.33,
    "cur": "TRY",
    "pu": 5.39,
    "c": [
@@ -910,8 +909,8 @@
   {
    "n": "Gorogoa",
    "s": "steam",
-   "o": 420.94,
-   "p": 105.23,
+   "o": 421.42,
+   "p": 105.35,
    "cur": "TRY",
    "pu": 2.07,
    "c": [
@@ -925,6 +924,27 @@
   }
  ],
  "news": [
+  {
+   "t": "Sendikayı reddeden Rockstar çalışanları koşullardan memnun olduklarını, bazı sendika mesajlarından ise hayal kırıklığına uğradıklarını söylüyor",
+   "u": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-employees-who-rejected-union-say-theyre-happy-with-conditions-disappointed-by-some-union-messaging/",
+   "s": "PC Gamer",
+   "d": "2026-12-03T01:06:17.000Z",
+   "o": "Rockstar employees who rejected union say they're happy with conditions, disappointed by some union messaging"
+  },
+  {
+   "t": "GameStop, uzun süredir yayınlanan dergi tarafından toplanan 14.889 adet video oyunu hatırası, donanım ve oyun içeren bir \"Game Informer Vault\"u açık artırmayla satıyor ve eski çalışanlar bundan memnun değil: \"Bağışlayın. Ya da biz bağışlayabilelim diye bize geri verin.\"",
+   "u": "https://www.pcgamer.com/gaming-industry/gamestop-is-auctioning-off-a-game-informer-vault-with-14-889-items-of-videogame-memorabilia-hardware-and-games-collected-by-the-long-running-magazine-and-former-staff-arent-happy-donate-it-or-give-it-back-to-us-so-we-can/",
+   "s": "PC Gamer",
+   "d": "2026-12-03T00:59:41.000Z",
+   "o": "GameStop is auctioning off a 'Game Informer Vault' with 14,889 items of videogame memorabilia, hardware, and games collected by the long-running magazine and former staff aren't happy: 'Donate it. Or give it back to us so we can'"
+  },
+  {
+   "t": "PC Gamer Yılbaşı Hediye Rehberi: Bu yılbaşı sezonunda kazanmanıza yardımcı olacak fikirler",
+   "u": "https://www.pcgamer.com/hardware/the-ultimate-pc-gamer-gift-guide-gift-ideas-to-help-you-win-this-holiday-season/",
+   "s": "PC Gamer",
+   "d": "2026-12-02T21:50:56.000Z",
+   "o": "The PC Gamer Holiday Gift Guide: Ideas to help you win this holiday season"
+  },
   {
    "t": "Rockstar'ın kurucu ortağı Dan Houser'ın yeni GTA benzeri oyunu \"tam ölçekli geliştirme aşamasında\"",
    "u": "https://www.pcgamer.com/games/action/rockstar-co-founder-dan-housers-new-gta-like-game-is-in-full-scale-development/",
@@ -961,13 +981,6 @@
    "o": "EA is finally giving us a proper look at Marvel's Iron Man tomorrow, \"for real,\" four years after it was first announced"
   },
   {
-   "t": "Twitch CEO'su Dan Clancy görevinden ayrılıyor",
-   "u": "https://www.pcgamer.com/hardware/streaming/twitch-ceo-dan-clancy-is-stepping-down/",
-   "s": "PC Gamer",
-   "d": "2026-12-02T19:02:09.000Z",
-   "o": "Twitch CEO Dan Clancy is stepping down"
-  },
-  {
    "t": "State of Decay 3, Xbox'tan ayrıldıktan sonra yeni bir yayıncı buldu ve gelecek mart ayında PC'de erken erişime girecek",
    "u": "https://www.eurogamer.net/state-of-decay-3-new-publisher-early-access",
    "s": "Eurogamer",
@@ -989,25 +1002,11 @@
    "o": "Thief: The Dark Project Remastered is an elaborate stealth revival, but what makes it essential is the new Tarnished Mirror campaign"
   },
   {
-   "t": "Bu metni okuyabiliyorsanız yapay zekâ değilsiniz demektir.",
-   "u": "https://www.pcgamer.com/hardware/if-you-can-read-this-text-you-arent-an-ai/",
-   "s": "PC Gamer",
-   "d": "2026-12-02T17:22:11.000Z",
-   "o": "If you can read this text, you aren’t an AI"
-  },
-  {
    "t": "Take-Two'nun \"sızdırılmış konsol ikili dosyaları\" konusundaki endişelerini gerekçe göstererek GitHub'da telif hakkı baskını başlatmasının ardından 11 gayriresmî GTA 6 PC portlama girişimi ortadan kaldırıldı",
    "u": "https://www.rockpapershotgun.com/11-unofficial-gta-6-pc-porting-efforts-taken-off-the-streets-after-take-two-launch-copyright-raid-on-github-citing-fears-about-leaked-console-binaries",
    "s": "Rock Paper Shotgun",
    "d": "2026-12-02T17:21:50.000Z",
    "o": "11 unofficial GTA 6 PC porting efforts taken off the streets after Take-Two launch copyright raid on GitHub, citing fears about \"leaked console binaries\""
-  },
-  {
-   "t": "Xbox'ın Arkane için bir alıcı bulduğu ve böylece Blade'i tamamlamasına olanak tanıdığı bildiriliyor",
-   "u": "https://www.pcgamer.com/games/sim/xbox-has-reportedly-found-a-buyer-for-arkane-allowing-it-to-finish-blade/",
-   "s": "PC Gamer",
-   "d": "2026-12-02T17:15:16.000Z",
-   "o": "Xbox has reportedly found a buyer for Arkane, allowing it to finish Blade"
   },
   {
    "t": "\"Stüdyomuz şu anda 80 bin doların üzerinde borçla karşı karşıya\": Food Devils geliştiricileri, Steam'in onay birikiminin oyunun lansmanını geciktirmesinin sonuçlarını anlattı",
