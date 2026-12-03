@@ -1,31 +1,16 @@
 {
- "updated": "2026-12-03T02:01:41.904Z",
+ "updated": "2026-12-03T17:29:34.530Z",
  "games": [
   {
-   "n": "Firestone – Idle Clicker Online RPG",
+   "n": "Strange Antiquities",
    "s": "epic",
-   "o": 0,
+   "o": 249,
    "p": 0,
    "cur": "TRY",
-   "c": [
-    "rpg"
-   ],
-   "d": "*Firestone: Online Idle RPG* çok oyunculu bir fantezi oyunudur. Kahramanları🧙‍♂️ toplayın, donanımlarını ve becerilerini yükseltin ve onları AFK savaşlarına…",
-   "e": "Bitiş: 03.12.2026",
-   "u": "https://store.epicgames.com/tr/p/firestone-online-idle-rpg-bfd04b"
-  },
-  {
-   "n": "Bread and Fred",
-   "s": "epic",
-   "o": 115,
-   "p": 0,
-   "cur": "TRY",
-   "c": [
-    "coop"
-   ],
-   "d": "Bu yeni iş birliği gerektiren macerada iki sevimli penguen olan Bread ve Fred'in karlı zirvenin tepesine ulaşmalarına yardımcı olmak için en iyi arkadaşını yanına al. Zıplamalarınızı zamanlayın,…",
-   "e": "Bitiş: 03.12.2026",
-   "u": "https://store.epicgames.com/tr/p/bread-and-fred-1db362"
+   "c": [],
+   "d": "Strange Antiquities, Undermere'de geçen bir oyundur. Bu oyunda gizemli eserleri keşfeder ve karanlık sırları çözersiniz. Acemi bir mucize ustası olarak şunları tespit edeceksiniz…",
+   "e": "Bitiş: 10.12.2026",
+   "u": "https://store.epicgames.com/tr/p/strange-antiquities-e37660"
   },
   {
    "n": "TerraScape",
@@ -58,21 +43,6 @@
    "u": "https://store.steampowered.com/app/1174180"
   },
   {
-   "n": "Cyberpunk 2077",
-   "s": "steam",
-   "o": 2289.79,
-   "p": 686.58,
-   "cur": "TRY",
-   "pu": 13.49,
-   "c": [
-    "aksiyon",
-    "macera"
-   ],
-   "d": "Cyberpunk 2077, karanlık bir gelecekte güç, gösteriş ve vücut modifikasyonu çılgınlığına kapılmış Night City kümekentinde geçen bir açık dünya aksiyon macera…",
-   "e": "Bitiş: 11.12.2026",
-   "u": "https://store.steampowered.com/app/1091500"
-  },
-  {
    "n": "Grand Theft Auto V Enhanced",
    "s": "steam",
    "o": 2289.79,
@@ -87,22 +57,6 @@
    "d": "Eğlence dünyasının gişe rekortmenleri Grand Theft Auto V ve Grand Theft Auto Online'ı deneyimleyin. Şimdi yeni nesil için geliştirildi: Çarpıcı görseller, daha hızlı yükleme...",
    "e": "Bitiş: 07.12.2026",
    "u": "https://store.steampowered.com/app/3240220"
-  },
-  {
-   "n": "Warhammer 40,000: Dawn of War IV",
-   "s": "steam",
-   "o": 2289.79,
-   "p": 2060.76,
-   "cur": "TRY",
-   "pu": 40.49,
-   "c": [
-    "coop",
-    "aksiyon",
-    "strateji"
-   ],
-   "d": "Derin strateji oynanışıyla ünlü GZS serisinin köklerine dön. Seride yeni Adeptus Mechanicus da dâhil olmak üzere dört benzersiz Warhammer 40,000 fraksiyonunu…",
-   "e": "Bitiş: 03.12.2026",
-   "u": "https://store.steampowered.com/app/2272360"
   },
   {
    "n": "It Takes Two",
@@ -121,16 +75,35 @@
    "u": "https://store.steampowered.com/app/1426210"
   },
   {
-   "n": "Warhammer 40,000: Dawn of War IV Commander Edition",
+   "n": "HUNGER",
    "s": "steam",
-   "o": 3434.95,
-   "p": 3091.4,
+   "o": 913.58,
+   "p": 821.96,
    "cur": "TRY",
-   "pu": 60.74,
-   "c": [],
-   "d": "",
-   "e": "Bitiş: 03.12.2026",
-   "u": "https://store.steampowered.com/app/1624417"
+   "pu": 16.15,
+   "c": [
+    "coop",
+    "aksiyon",
+    "korku"
+   ],
+   "d": "HUNGER, RYO ögeleri barındıran, PvPvE birinci şahıs korku extraction shooter ve slasher oyunudur. Bacterium sonrasını yaşayan Napolyon dönemi Avrupası'nda…",
+   "e": "Bitiş: 17.12.2026",
+   "u": "https://store.steampowered.com/app/1752080"
+  },
+  {
+   "n": "Cyberpunk 2077",
+   "s": "steam",
+   "o": 2289.79,
+   "p": 686.58,
+   "cur": "TRY",
+   "pu": 13.49,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Cyberpunk 2077, karanlık bir gelecekte güç, gösteriş ve vücut modifikasyonu çılgınlığına kapılmış Night City kümekentinde geçen bir açık dünya aksiyon macera…",
+   "e": "Bitiş: 11.12.2026",
+   "u": "https://store.steampowered.com/app/1091500"
   },
   {
    "n": "007 First Light",
@@ -148,21 +121,6 @@
    "u": "https://store.steampowered.com/app/3768760"
   },
   {
-   "n": "ARC Raiders",
-   "s": "steam",
-   "o": 2035.32,
-   "p": 1017.4,
-   "cur": "TRY",
-   "pu": 19.99,
-   "c": [
-    "coop",
-    "aksiyon"
-   ],
-   "d": "ARC Raiders, ARC olarak bilinen gizemli ve makineleşmiş bir tehdit tarafından harap edilen ölümcül bir gelecekteki dünyada geçen çok oyunculu bir yağmalama…",
-   "e": "Bitiş: 03.12.2026",
-   "u": "https://store.steampowered.com/app/1808500"
-  },
-  {
    "n": "Forza Horizon 6",
    "s": "steam",
    "o": 2493.38,
@@ -176,6 +134,38 @@
    "d": "Gerçek dünyadan 550’nin üzerinde araç ile Japonya’nın nefes kesici manzaralarını keşfet ve Forza Horizon’ın şimdiye kadarki en büyük açık dünya sürüş…",
    "e": "Bitiş: 03.12.2026",
    "u": "https://store.steampowered.com/app/2483190"
+  },
+  {
+   "n": "Forza Horizon 5",
+   "s": "steam",
+   "o": 1668.36,
+   "p": 667.24,
+   "cur": "TRY",
+   "pu": 13.11,
+   "c": [
+    "coop",
+    "aksiyon",
+    "macera",
+    "simülasyon"
+   ],
+   "d": "Dünyanın en harika araçlarında sınırsız ve eğlenceli sürüş aksiyonuyla Meksika'nın canlı açık dünya manzaralarını keşfedin.",
+   "e": "Bitiş: 03.12.2026",
+   "u": "https://store.steampowered.com/app/1551360"
+  },
+  {
+   "n": "Battlefield™ 1",
+   "s": "steam",
+   "o": 2035.32,
+   "p": 101.28,
+   "cur": "TRY",
+   "pu": 1.99,
+   "c": [
+    "hikaye",
+    "aksiyon"
+   ],
+   "d": "Büyük Battlefield topluluğuna katılarak destansı çok oyunculu takım çatışmalarıyla veya Savaş Hikayeleri harekat moduyla topyekün savaşın doğuşunu deneyimleyin.",
+   "e": "Bitiş: 03.12.2026",
+   "u": "https://store.steampowered.com/app/1238840"
   },
   {
    "n": "Warhammer 40,000: Space Marine 2",
@@ -323,21 +313,6 @@
    "u": "https://store.steampowered.com/app/1931770"
   },
   {
-   "n": "Neon White",
-   "s": "steam",
-   "o": 609.48,
-   "p": 243.79,
-   "cur": "TRY",
-   "pu": 4.79,
-   "c": [
-    "aksiyon",
-    "macera"
-   ],
-   "d": "Neon White, Cennetin kapılarının ötesinde geçen çok yüksek tempolu bir birinci şahıs aksiyon platform oyunudur.",
-   "e": "",
-   "u": "https://store.steampowered.com/app/1533420"
-  },
-  {
    "n": "Chill with You : Lo-Fi Story",
    "s": "steam",
    "o": 335.13,
@@ -381,21 +356,6 @@
    "u": "https://store.steampowered.com/app/1328840"
   },
   {
-   "n": "WITCH ON THE HOLY NIGHT",
-   "s": "steam",
-   "o": 1373.16,
-   "p": 686.58,
-   "cur": "TRY",
-   "pu": 13.49,
-   "c": [
-    "hikaye",
-    "macera"
-   ],
-   "d": "Klasik bir TYPE-MOON görsel romanı formunda canlı renkler ve zengin sesler ile anlatılan bir hikaye.",
-   "e": "",
-   "u": "https://store.steampowered.com/app/2052410"
-  },
-  {
    "n": "A Building Full of Cats",
    "s": "steam",
    "o": 96.7,
@@ -406,21 +366,6 @@
    "d": "Kedilerle Dolu Bina, binadaki tüm kedileri evcilleştirmeniz gereken bir gizli nesne oyunudur. Hiçbir kediyi geride bırakmayın!",
    "e": "",
    "u": "https://store.steampowered.com/app/1969080"
-  },
-  {
-   "n": "eden*",
-   "s": "steam",
-   "o": 533.39,
-   "p": 266.69,
-   "cur": "TRY",
-   "pu": 5.24,
-   "c": [
-    "hikaye",
-    "macera"
-   ],
-   "d": "minori'nin eleştirmenler tarafından beğenilen çizim tarzının tüm gücü, ilgi çekici müzik kompozisyonları ve...",
-   "e": "",
-   "u": "https://store.steampowered.com/app/315810"
   },
   {
    "n": "CATO: Buttered Cat",
@@ -467,20 +412,6 @@
    "u": "https://store.steampowered.com/app/4111370"
   },
   {
-   "n": "Squeakross: Home Squeak Home",
-   "s": "steam",
-   "o": 406.49,
-   "p": 304.86,
-   "cur": "TRY",
-   "pu": 5.99,
-   "c": [
-    "bulmaca"
-   ],
-   "d": "Squeakross: Home Squeak Home'da 800'den fazla bulmacayı çözün ve kemirgen arkadaşınız için mükemmel evi dekore etmek üzere mobilyalara dönüştürün. Yüzlerce…",
-   "e": "",
-   "u": "https://store.steampowered.com/app/2871440"
-  },
-  {
    "n": "Am I Nima",
    "s": "steam",
    "o": 559.29,
@@ -494,6 +425,20 @@
    "d": "Am I Nima, annenizi gerçekten onun kızı olduğunuza ikna etmeniz gereken bir psikolojik korku oyunudur. Kelimeleri beyninizde bir araya getirin ve kullanın…",
    "e": "",
    "u": "https://store.steampowered.com/app/3224600"
+  },
+  {
+   "n": "Squeakross: Home Squeak Home",
+   "s": "steam",
+   "o": 406.49,
+   "p": 304.86,
+   "cur": "TRY",
+   "pu": 5.99,
+   "c": [
+    "bulmaca"
+   ],
+   "d": "Squeakross: Home Squeak Home'da 800'den fazla bulmacayı çözün ve kemirgen arkadaşınız için mükemmel evi dekore etmek üzere mobilyalara dönüştürün. Yüzlerce…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2871440"
   },
   {
    "n": "Woodo",
@@ -567,6 +512,21 @@
    "u": "https://store.steampowered.com/app/1796580"
   },
   {
+   "n": "隐藏真探",
+   "s": "steam",
+   "o": 711.86,
+   "p": 533.9,
+   "cur": "TRY",
+   "pu": 10.49,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Once, in Times of Chaos, Çin Cumhuriyeti döneminde geçen bir canlı çekim FMV casusluk oyunudur. \"Oak\" kod adlı bir ajanın rolünü üstlenecek ve...",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1647220"
+  },
+  {
    "n": "Great God Grove",
    "s": "steam",
    "o": 635.18,
@@ -623,19 +583,16 @@
    "u": "https://store.steampowered.com/app/1817000"
   },
   {
-   "n": "隐藏真探",
+   "n": "Travellin Cats in China",
    "s": "steam",
-   "o": 711.86,
-   "p": 533.9,
+   "o": 50.9,
+   "p": 24.94,
    "cur": "TRY",
-   "pu": 10.49,
-   "c": [
-    "aksiyon",
-    "macera"
-   ],
-   "d": "Once, in Times of Chaos, Çin Cumhuriyeti döneminde geçen bir canlı çekim FMV casusluk oyunudur. \"Oak\" kod adlı bir ajanın rolünü üstlenecek ve...",
+   "pu": 0.49,
+   "c": [],
+   "d": "Çin’in dört bir yanında saklanan 100 sevimli kediyi bul! Bu el çizimi, sevimli gizli nesne oyunu, viral “gizli kedi” oyununun orijinal yaratıcısı Travellin…",
    "e": "",
-   "u": "https://store.steampowered.com/app/1647220"
+   "u": "https://store.steampowered.com/app/2608040"
   },
   {
    "n": "Little Big Adventure 2",
@@ -712,20 +669,6 @@
    "u": "https://store.steampowered.com/app/2910460"
   },
   {
-   "n": "Witch Cabin Cleanup",
-   "s": "steam",
-   "o": 228.39,
-   "p": 182.72,
-   "cur": "TRY",
-   "pu": 3.59,
-   "c": [
-    "simülasyon"
-   ],
-   "d": "Witch's Cabin Cleanup, dağınık bir cadı kulübesinde 5.313 tuhaf eşyayı tasnif ettiğiniz sıcacık bir düzenleme simülatörüdür. Sakin ve atmosferik bir ortamda…",
-   "e": "",
-   "u": "https://store.steampowered.com/app/4991240"
-  },
-  {
    "n": "Bit Buddy",
    "s": "steam",
    "o": 76.34,
@@ -783,6 +726,20 @@
    "d": "A sci-fi colony sim driven by an intelligent AI storyteller. Generates stories by simulating psychology, ecology, gunplay, melee combat, climate, biomes,…",
    "e": "",
    "u": "https://store.steampowered.com/app/294100"
+  },
+  {
+   "n": "Slay the Spire",
+   "s": "steam",
+   "o": 584.28,
+   "p": 146.07,
+   "cur": "TRY",
+   "pu": 2.87,
+   "c": [
+    "strateji"
+   ],
+   "d": "Yapabileceğimiz en iyi tek kişilik deste yaratma oyununu oluşturmak için kart ve Roguelike türü oyunları birleştirdik. Benzersiz bir deste oluşturun, acayip…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/646570"
   },
   {
    "n": "Dispatch",
@@ -921,134 +878,164 @@
    "d": "Gorogoa hikayesi ve muhteşem çizimleri Jason Roberts tarafından hazırlanmış, gelişmiş bir bulmaca oyunudur.",
    "e": "",
    "u": "https://store.steampowered.com/app/557600"
+  },
+  {
+   "n": "Placid Plastic Duck Simulator",
+   "s": "steam",
+   "o": 85.5,
+   "p": 42.75,
+   "cur": "TRY",
+   "pu": 0.84,
+   "c": [
+    "coop",
+    "simülasyon"
+   ],
+   "d": "Nihai yüksek-teknolojili plastik ördek simülasyonu olan Placid Plastic Duck, size tehlikeli seviyelerde rahatlama getiriyor. Rahatlatıcı müzik, rüya gibi 3D…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1999360"
+  },
+  {
+   "n": "Stronghold Crusader HD (2012)",
+   "s": "steam",
+   "o": 292.65,
+   "p": 58.53,
+   "cur": "TRY",
+   "pu": 1.15,
+   "c": [
+    "simülasyon",
+    "strateji"
+   ],
+   "d": "Çok satan Stronghold’dan sonra merakla beklenen Stronghold Crusader HD zorlu yapay zeka rakiplerle, yeni birimlerle, 4 tarihi seferle ve 100’den fazla çarpışma…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/40970"
   }
  ],
  "news": [
   {
-   "t": "Sendikayı reddeden Rockstar çalışanları koşullardan memnun olduklarını, bazı sendika mesajlarından ise hayal kırıklığına uğradıklarını söylüyor",
-   "u": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-employees-who-rejected-union-say-theyre-happy-with-conditions-disappointed-by-some-union-messaging/",
-   "s": "PC Gamer",
-   "d": "2026-12-03T01:06:17.000Z",
-   "o": "Rockstar employees who rejected union say they're happy with conditions, disappointed by some union messaging"
-  },
-  {
-   "t": "GameStop, uzun süredir yayınlanan dergi tarafından toplanan 14.889 adet video oyunu hatırası, donanım ve oyun içeren bir \"Game Informer Vault\"u açık artırmayla satıyor ve eski çalışanlar bundan memnun değil: \"Bağışlayın. Ya da biz bağışlayabilelim diye bize geri verin.\"",
-   "u": "https://www.pcgamer.com/gaming-industry/gamestop-is-auctioning-off-a-game-informer-vault-with-14-889-items-of-videogame-memorabilia-hardware-and-games-collected-by-the-long-running-magazine-and-former-staff-arent-happy-donate-it-or-give-it-back-to-us-so-we-can/",
-   "s": "PC Gamer",
-   "d": "2026-12-03T00:59:41.000Z",
-   "o": "GameStop is auctioning off a 'Game Informer Vault' with 14,889 items of videogame memorabilia, hardware, and games collected by the long-running magazine and former staff aren't happy: 'Donate it. Or give it back to us so we can'"
-  },
-  {
-   "t": "PC Gamer Yılbaşı Hediye Rehberi: Bu yılbaşı sezonunda kazanmanıza yardımcı olacak fikirler",
-   "u": "https://www.pcgamer.com/hardware/the-ultimate-pc-gamer-gift-guide-gift-ideas-to-help-you-win-this-holiday-season/",
-   "s": "PC Gamer",
-   "d": "2026-12-02T21:50:56.000Z",
-   "o": "The PC Gamer Holiday Gift Guide: Ideas to help you win this holiday season"
-  },
-  {
-   "t": "Rockstar'ın kurucu ortağı Dan Houser'ın yeni GTA benzeri oyunu \"tam ölçekli geliştirme aşamasında\"",
-   "u": "https://www.pcgamer.com/games/action/rockstar-co-founder-dan-housers-new-gta-like-game-is-in-full-scale-development/",
-   "s": "PC Gamer",
-   "d": "2026-12-02T21:13:12.000Z",
-   "o": "Rockstar co-founder Dan Houser's new GTA-like game is 'in full-scale development'"
-  },
-  {
-   "t": "Bungie nihayet Marathon'un kaçış moduna güvenli bölgeler ekliyor, ancak yalnızca Rook oynuyorsanız",
-   "u": "https://www.pcgamer.com/games/fps/bungie-finally-adds-safe-pockets-to-marathons-extraction-mode-but-only-if-you-play-rook/",
-   "s": "PC Gamer",
-   "d": "2026-12-02T20:30:15.000Z",
-   "o": "Bungie finally adds safe pockets to Marathon's extraction mode, but only if you play Rook"
-  },
-  {
-   "t": "Rockstar'ın \"kutulu oyun\" stratejisine rağmen GTA 6, The Legend of Zelda: Tears of the Kingdom'dan bu yana ABD'de en çok satan fiziksel oyun lansmanı oldu.",
-   "u": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
+   "t": "CD Projekt Red, önümüzdeki hafta düzenlenecek The Game Awards'ta bir Witcher 4 gösterimi olacağını doğrulamış gibi görünüyor",
+   "u": "https://www.eurogamer.net/witcher-4-game-awards-cd-projekt-red",
    "s": "Eurogamer",
-   "d": "2026-12-02T20:26:20.000Z",
-   "o": "Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom"
+   "d": "2026-12-03T17:13:30.000Z",
+   "o": "CD Projekt Red seems to confirm a Witcher 4 showing at next week's The Game Awards"
   },
   {
-   "t": "Aralık ayında çıkacak rahatlatıcı oyunlar az sayıda olsa da zaten sevdiğim oyunlar için birkaç DLC var.",
-   "u": "https://www.pcgamer.com/games/new-cozy-games-december-2026/",
+   "t": "Activision'ın Halo'su, Call of Duty ve Epic'ten deneyimli isimlerin liderliğindeki yeni satın alınan Methodical Games tarafından geliştirilecek",
+   "u": "https://www.pcgamer.com/games/halo/activisions-halo-will-be-made-by-newly-acquired-methodical-games-led-by-call-of-duty-and-epic-vets/",
    "s": "PC Gamer",
-   "d": "2026-12-02T20:19:40.000Z",
-   "o": "The cozy game launches in December are sparse but there are several DLCs for games I already love"
+   "d": "2026-12-03T17:05:00.000Z",
+   "o": "Activision's Halo will be made by newly-acquired Methodical Games, led by Call of Duty and Epic vets"
   },
   {
-   "t": "EA, ilk kez duyurulmasından dört yıl sonra yarın nihayet Marvel's Iron Man'i \"gerçekten\" bize gösterecek.",
-   "u": "https://www.eurogamer.net/ea-first-look-marvels-iron-man",
+   "t": "Activision QA çalışanları sendikası, ilk sözleşmede garantili maaş artışları, zorunlu yoğun çalışma saatlerine ilişkin sınırlamalar ve \"tek taraflı yapay zekâ uygulamalarına yönelik koruyucu önlemler\"i güvence altına aldı",
+   "u": "https://www.rockpapershotgun.com/activision-qa-worker-union-secure-guaranteed-pay-rises-limits-on-mandatory-crunch-and-guardrails-on-unilateral-ai-implementations-in-first-contract",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-03T16:59:50.000Z",
+   "o": "Activision QA worker union secure guaranteed pay rises, limits on mandatory crunch and \"guardrails on unilateral AI implementations\" in first contract"
+  },
+  {
+   "t": "Steam geri adım atınca itch.io devreye giriyor ve Şubat ayında kendi oyun festivalini düzenleyeceğini duyuruyor",
+   "u": "https://www.pcgamer.com/software/platforms/itch-io-steps-up-after-steam-steps-back-announces-a-games-festival-of-its-own-coming-in-february/",
+   "s": "PC Gamer",
+   "d": "2026-12-03T16:55:13.000Z",
+   "o": "Itch.io steps up after Steam steps back, announces a games festival of its own coming in February"
+  },
+  {
+   "t": "\"Uç, savaş, yarat\" - EA Motive, \"kesin Iron Man deneyimini\" yaratmayı hedeflediği için Tony Stark'a tüm gücüyle odaklanıyor.",
+   "u": "https://www.eurogamer.net/definitive-iron-man-experience-marvel-motive-reveal",
    "s": "Eurogamer",
-   "d": "2026-12-02T19:09:20.000Z",
-   "o": "EA is finally giving us a proper look at Marvel's Iron Man tomorrow, \"for real,\" four years after it was first announced"
+   "d": "2026-12-03T16:01:20.000Z",
+   "o": "\"Flight, fight, forge\" - EA Motive is going all-in on Tony Stark as it aims to make \"the definitive Iron Man experience\""
   },
   {
-   "t": "State of Decay 3, Xbox'tan ayrıldıktan sonra yeni bir yayıncı buldu ve gelecek mart ayında PC'de erken erişime girecek",
-   "u": "https://www.eurogamer.net/state-of-decay-3-new-publisher-early-access",
+   "t": "Santa Ragione'nin Horses oyunu, Steam ve Epic mağazasından çıkarılmasından yaklaşık bir yıl sonra özel bir yıldönümü sürümüyle karşımıza çıkıyor",
+   "u": "https://www.rockpapershotgun.com/santa-ragiones-horses-gets-a-special-anniversary-edition-about-a-year-after-being-barred-from-steam-and-the-epic-store",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-03T16:00:00.000Z",
+   "o": "Santa Ragione's Horses gets a special anniversary edition about a year after being barred from Steam and the Epic store"
+  },
+  {
+   "t": "Build a Rocket Boy ile YouTuber arasında bu sabotaj iddialarıyla ilgili yasal mücadele sürerken MindsEye'ın oyunun sözde sabotajcılarıyla ilgili misyonu sessizce ortadan kalkıyor.",
+   "u": "https://www.rockpapershotgun.com/mindseye-mission-about-the-games-alleged-saboteurs-quietly-disappears-as-legal-battle-rages-between-build-a-rocket-boy-and-youtuber-over-those-sabotage-claims",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-03T15:31:20.000Z",
+   "o": "MindsEye mission about the game's alleged saboteurs quietly disappears, as legal battle rages between Build a Rocket Boy and YouTuber over those sabotage claims"
+  },
+  {
+   "t": "GTA 6'nın en iyi görevlerinden birinin iki tamamen farklı sonucu var ve kimse bunların neye bağlı olduğunu bilmiyor gibi görünüyor.",
+   "u": "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate",
    "s": "Eurogamer",
-   "d": "2026-12-02T17:52:30.000Z",
-   "o": "State of Decay 3 finds a new publisher after split from Xbox and enters PC early access next March"
+   "d": "2026-12-03T15:05:00.000Z",
+   "o": "One of GTA 6's best missions has two dramatically different outcomes, and nobody seems to know what causes them"
   },
   {
-   "t": "Rockstar'ın kurucu ortağı ve eski GTA baş yazarı Dan Houser, ilk oyunu henüz çıkmamış olmasına rağmen başka bir yeni AAA açık dünya oyunu duyurdu.",
-   "u": "https://www.eurogamer.net/rockstar-founder-dan-houser-new-open-world-game-absurdaverse",
+   "t": "GOG, büyük kutulu PC oyunlarınızın fotoğraflarını istiyor",
+   "u": "https://www.pcgamer.com/software/platforms/gog-wants-photos-of-your-big-box-pc-games/",
+   "s": "PC Gamer",
+   "d": "2026-12-03T14:53:55.000Z",
+   "o": "GOG wants photos of your big box PC games"
+  },
+  {
+   "t": "Nintendo neden oyunların dijital sürümlerini teşvik ediyor? Görünüşe göre kutulu sürümler çok daha \"az kârlı\" olduğu için",
+   "u": "https://www.eurogamer.net/nintendo-game-key-cards-profit-digital-kirby",
    "s": "Eurogamer",
-   "d": "2026-12-02T17:32:20.000Z",
-   "o": "Rockstar co-founder and former GTA lead writer Dan Houser announces another new triple-A open-world game, even though his first one still isn't out yet"
+   "d": "2026-12-03T14:45:00.000Z",
+   "o": "Why is Nintendo reportedly pushing for digital versions of games? Because boxed releases are far \"less profitable\", apparently"
   },
   {
-   "t": "Thief: The Dark Project Remastered, özenle hazırlanmış bir gizlilik oyunu yeniden canlandırmasıdır ancak onu vazgeçilmez kılan şey yeni Tarnished Mirror macerasıdır.",
-   "u": "https://www.rockpapershotgun.com/thief-the-dark-project-remastered-is-an-elaborate-stealth-revival-but-what-makes-it-essential-is-the-new-tarnished-mirror-campaign",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-02T17:27:10.000Z",
-   "o": "Thief: The Dark Project Remastered is an elaborate stealth revival, but what makes it essential is the new Tarnished Mirror campaign"
-  },
-  {
-   "t": "Take-Two'nun \"sızdırılmış konsol ikili dosyaları\" konusundaki endişelerini gerekçe göstererek GitHub'da telif hakkı baskını başlatmasının ardından 11 gayriresmî GTA 6 PC portlama girişimi ortadan kaldırıldı",
-   "u": "https://www.rockpapershotgun.com/11-unofficial-gta-6-pc-porting-efforts-taken-off-the-streets-after-take-two-launch-copyright-raid-on-github-citing-fears-about-leaked-console-binaries",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-02T17:21:50.000Z",
-   "o": "11 unofficial GTA 6 PC porting efforts taken off the streets after Take-Two launch copyright raid on GitHub, citing fears about \"leaked console binaries\""
-  },
-  {
-   "t": "\"Stüdyomuz şu anda 80 bin doların üzerinde borçla karşı karşıya\": Food Devils geliştiricileri, Steam'in onay birikiminin oyunun lansmanını geciktirmesinin sonuçlarını anlattı",
-   "u": "https://www.rockpapershotgun.com/our-studio-is-now-facing-more-than-80k-in-debt-food-devils-devs-detail-consequences-of-steams-approval-backlog-delaying-its-launch",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-02T17:00:10.000Z",
-   "o": "\"Our studio is now facing more than $80k in debt\": Food Devils devs detail consequences of Steam's approval backlog delaying its launch"
-  },
-  {
-   "t": "Valve, Şubat ayı Steam Next Fest'ini iptal ederken Itch.io bu boşluğu doldurmak için harekete geçti ve kendi Şubat ayı oyun festivalini duyurdu.",
-   "u": "https://www.eurogamer.net/itch-festival-steam-next-fest-cancelled",
+   "t": "Devam eden hukuki sorunlar sürerken Build a Rocket Boy, MindsEye'dan tartışmalı influencer avı görevini sessizce kaldırdı",
+   "u": "https://www.eurogamer.net/build-a-rocket-boy-mindseye-blacklisted-mission-cyberboi-lawsuit",
    "s": "Eurogamer",
-   "d": "2026-12-02T16:07:30.000Z",
-   "o": "As Valve cancels February Steam Next Fest, Itch.io rushes to plug the gap and announces a February games festival of its own"
+   "d": "2026-12-03T14:13:20.000Z",
+   "o": "Amid on-going legal troubles, Build a Rocket Boy quietly removes controversial influencer-hunting mission from MindsEye"
   },
   {
-   "t": "Steam ve Epic'ten yasaklanmasından bir yıl sonra, tartışmalı çiftlik korku oyunu Horses, Anniversary Edition ile geri dönüyor.",
-   "u": "https://www.eurogamer.net/horses-controversy-steam-epic-anniversary-edition",
+   "t": "Canlı Yayın: Jensen Huang şu anda ABD Kongresi'nde sorgulanıyor",
+   "u": "https://www.pcgamer.com/hardware/live/news/live-jensen-huangs-public-committee-hearing-is-today/",
+   "s": "PC Gamer",
+   "d": "2026-12-03T14:01:46.000Z",
+   "o": "Live: Jensen Huang is under question at US Congress right now"
+  },
+  {
+   "t": "\"Biraz bulanık\": Xboxalypse'ten kurtulan State of Decay 3 nihayet yeni bir yayıncıya ve erken erişim tarihine kavuştu",
+   "u": "https://www.rockpapershotgun.com/a-bit-of-a-blur-having-escaped-the-xboxalypse-state-of-decay-3-finally-has-a-new-publisher-and-an-early-access-date",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-03T12:30:00.000Z",
+   "o": "\"A bit of a blur\": having escaped the Xboxalypse, State of Decay 3 finally has a new publisher and an early access date"
+  },
+  {
+   "t": "Kısmen cesur bir samuray, kısmen çevik bir ninja olan Nioh 3, 2026'nın en keskin Soulslike oyunlarından biri.",
+   "u": "https://www.rockpapershotgun.com/part-spirited-samurai-part-nimble-ninja-nioh-3-is-one-of-2026s-sharpest-soulslikes",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-03T12:00:50.000Z",
+   "o": "Part spirited samurai, part nimble ninja, Nioh 3 is one of 2026's sharpest Soulslikes"
+  },
+  {
+   "t": "Vice City'de aşk ve yıkım: GTA 6'nın merkezindeki büyüleyici dinamik",
+   "u": "https://www.eurogamer.net/gta-6-love-and-destruction-captivating-dynamic-at-heart",
    "s": "Eurogamer",
-   "d": "2026-12-02T15:58:30.000Z",
-   "o": "A year after its ban from Steam and Epic, controversial farmyard horror Horses is back with an Anniversary Edition"
+   "d": "2026-12-03T11:58:00.000Z",
+   "o": "Love and destruction in Vice City: the captivating dynamic at the heart of GTA 6"
   },
   {
-   "t": "Itch.io, \"Yeni oyunlar, demolar ve daha fazlası festivali\"ne ev sahipliği yapıyor ve sıkıcı adına rağmen bu festival, Steam Next Fest'e harika bir alternatif gibi görünüyor.",
-   "u": "https://www.rockpapershotgun.com/itchio-are-hosting-a-new-games-demos-and-more-festival-and-despite-its-boring-name-it-sounds-like-it-could-be-a-grand-steam-next-fest-alternative",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-02T12:30:00.000Z",
-   "o": "Itch.io are hosting a \"New games, demos and more festival\" and despite its boring name, it sounds like it could be a grand Steam Next Fest alternative"
+   "t": "GTA 6 her zamanki gibi tartışmalı bir oyun. Ancak Rockstar'ın işleyecek yeni konular bulması gerekiyordu: \"Aşık insanları göstermek yapabileceğimiz en yıkıcı şey hâline geldi.\"",
+   "u": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-just-as-controversial-as-its-always-been-but-rockstar-had-to-find-new-subjects-to-mine-showing-people-in-love-became-the-most-subversive-thing-we-could-do/",
+   "s": "PC Gamer",
+   "d": "2026-12-03T11:57:51.000Z",
+   "o": "GTA 6 is just as controversial as it's always been, but Rockstar had to find new subjects to mine: 'Showing people in love became the most subversive thing we could do'"
   },
   {
-   "t": "Screamer 2026, beklenmedik bir yenileme ve sürpriz bir şekilde büyüleyici bir arcade yarış oyunu.",
-   "u": "https://www.rockpapershotgun.com/screamer-2026-is-an-unlikely-revamp-and-an-unexpectedly-captivating-arcade-racer",
+   "t": "GTA 6 ikramiyeleriyle ilgili endişelerin, Rockstar personelinin sendikanın tanınmasına karşı oy kullanmasında rol oynadığı bildiriliyor. Aynı şekilde IWGB'nin yetenekleri ve mesajlarıyla ilgili şüphelerin de rol oynadığı söyleniyor.",
+   "u": "https://www.rockpapershotgun.com/concern-over-gta-6-bonuses-reportedly-factored-into-rockstar-staff-voting-against-union-recognition-as-did-scepticism-over-the-iwgbs-abilities-and-messaging",
    "s": "Rock Paper Shotgun",
-   "d": "2026-12-02T12:00:20.000Z",
-   "o": "Screamer 2026 is an unlikely revamp, and an unexpectedly captivating arcade racer"
+   "d": "2026-12-03T11:27:30.000Z",
+   "o": "Concern over GTA 6 bonuses reportedly factored into Rockstar staff voting against union recognition, as did scepticism over the IWGB's abilities and messaging"
   },
   {
-   "t": "Başka bir yaramaz yapay zekâya, kendi görevleri ve tuhaflıklarıyla birlikte sahip olmak isterseniz diye Cyberpunk 2077 mod yapımcıları Edgerunners 2'deki Capri'yi V'nin meşgul beynine yerleştirdi",
-   "u": "https://www.rockpapershotgun.com/cyberpunk-2077-modders-jam-edgerunners-2s-capri-into-vs-busy-brain-in-case-you-fancy-another-misbehaving-construct-with-its-own-quests-and-quirks",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-02T11:22:40.000Z",
-   "o": "Cyberpunk 2077 modders jam Edgerunners 2's Capri into V's busy brain, in case you fancy another misbehaving construct with its own quests and quirks"
+   "t": "RTX 5070 şu anda en popüler ekran kartı, bu sefer gerçekten öyle.",
+   "u": "https://www.pcgamer.com/hardware/graphics-cards/the-rtx-5070-is-the-most-popular-graphics-card-right-now-for-really-reals-this-time/",
+   "s": "PC Gamer",
+   "d": "2026-12-03T11:02:43.000Z",
+   "o": "The RTX 5070 is the most popular graphics card right now, for really reals this time"
   }
  ]
 }
