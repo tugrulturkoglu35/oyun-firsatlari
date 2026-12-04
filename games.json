@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:37:44.594Z",
+ "updated": "2026-12-04T02:02:05.256Z",
  "games": [
   {
    "n": "Strange Antiquities",
@@ -128,6 +128,22 @@
    "u": "https://store.steampowered.com/app/3768760"
   },
   {
+   "n": "PRAGMATA",
+   "s": "steam",
+   "o": 2293.25,
+   "p": 1513.37,
+   "cur": "TRY",
+   "pu": 29.69,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Pragmata, Capcom'un benzersiz bir bilim kurgu aksiyon-macera oyunudur. Dünya'ya ulaşma arayışındaki başına buyruk bir yapay zekânın ele geçirdiği bir Ay…",
+   "x": 1797530400000,
+   "e": "Bitiş: 17.12.2026",
+   "u": "https://store.steampowered.com/app/3357650"
+  },
+  {
    "n": "Warhammer 40,000: Space Marine 2",
    "s": "steam",
    "o": 2038.39,
@@ -143,22 +159,6 @@
    "x": 1796407200000,
    "e": "Bitiş: 04.12.2026",
    "u": "https://store.steampowered.com/app/2183900"
-  },
-  {
-   "n": "PRAGMATA",
-   "s": "steam",
-   "o": 2293.25,
-   "p": 1513.37,
-   "cur": "TRY",
-   "pu": 29.69,
-   "c": [
-    "aksiyon",
-    "macera"
-   ],
-   "d": "Pragmata, Capcom'un benzersiz bir bilim kurgu aksiyon-macera oyunudur. Dünya'ya ulaşma arayışındaki başına buyruk bir yapay zekânın ele geçirdiği bir Ay…",
-   "x": 1797530400000,
-   "e": "Bitiş: 17.12.2026",
-   "u": "https://store.steampowered.com/app/3357650"
   },
   {
    "n": "Onimusha: Way of the Sword",
@@ -177,21 +177,20 @@
    "u": "https://store.steampowered.com/app/2638890"
   },
   {
-   "n": "Split Fiction",
+   "n": "Cyberpunk 2077: Phantom Liberty",
    "s": "steam",
-   "o": 2548.11,
-   "p": 1528.66,
+   "o": 1146.37,
+   "p": 687.62,
    "cur": "TRY",
-   "pu": 29.99,
+   "pu": 13.49,
    "c": [
-    "coop",
     "aksiyon",
     "macera"
    ],
-   "d": "Sınırları zorlayan heyecan dolu eşli aksiyon macera oyunu Split Fiction'ın birçok dünyasının derinliklerine inerken akıllara durgunluk veren anları benimseyin.",
-   "x": 1796666400000,
-   "e": "Bitiş: 07.12.2026",
-   "u": "https://store.steampowered.com/app/2001120"
+   "d": "Açık dünya aksiyon macera RYO Cyberpunk 2077 Phantom Liberty genişlemesinde casusluk-gerilim deneyimi yaşayın. Siber güçlendirmeli paralı asker V ile sadakatin…",
+   "x": 1796950800000,
+   "e": "Bitiş: 11.12.2026",
+   "u": "https://store.steampowered.com/app/2138330"
   },
   {
    "n": "Dressmaker",
@@ -288,7 +287,7 @@
    "c": [
     "bulmaca"
    ],
-   "d": "Learn a cryptic language of world-changing words and master their mind-bending effects. Embark on your charming puzzle-solving journey to help the LOK…",
+   "d": "Dünyayı değiştiren kelimelerden oluşan gizemli bir dili öğrenin ve akıllara durgunluk veren etkilerinde ustalaşın. LOK'a yardım etmek için büyüleyici bulmaca çözme yolculuğuna çıkın…",
    "e": "",
    "u": "https://store.steampowered.com/app/2207440"
   },
@@ -304,7 +303,7 @@
     "macera",
     "simülasyon"
    ],
-   "d": "Slime Rancher is the tale of Beatrix LeBeau, a plucky, young rancher who sets out for a life a thousand light years away from Earth on the ‘Far, Far Range’…",
+   "d": "Slime Rancher, Dünya'dan bin ışık yılı uzakta bulunan \"Far, Far Range\"de bir hayata atılan cesur, genç bir çiftçi olan Beatrix LeBeau'nun hikâyesidir…",
    "e": "",
    "u": "https://store.steampowered.com/app/433340"
   },
@@ -377,7 +376,7 @@
    "c": [
     "macera"
    ],
-   "d": "&quot;As the world sank, I found you.&quot; In the near future, a sudden and unexplained sea rise has left much of human civilization underwater. In a little…",
+   "d": "\"Dünya batarken seni buldum.\" Yakın gelecekte, ani ve açıklanamayan bir deniz seviyesi yükselmesi insan uygarlığının büyük bir kısmını sular altında bıraktı. Küçük bir...",
    "e": "",
    "u": "https://store.steampowered.com/app/1230140"
   },
@@ -449,7 +448,7 @@
     "hayatta kalma",
     "aksiyon"
    ],
-   "d": "Picayune Dreams is a roguelike blend of bullet heaven horde survival, and bullet hell gameplay. Adrift across the endless void, you must fend off thousands of…",
+   "d": "Picayune Dreams, bullet heaven tarzı sürüden sağ çıkma ve bullet hell tarzı oyun mekaniklerinin roguelike bir harmanıdır. Sonsuz boşlukta sürüklenirken binlerce...",
    "e": "",
    "u": "https://store.steampowered.com/app/2088840"
   },
@@ -717,7 +716,7 @@
     "hikaye",
     "macera"
    ],
-   "d": "&quot;Hira Hira Hihiru&quot; is a visual novel set in a fictional Taishō Era. It tells the story of its two protagonists' struggle against Aerodema, a…",
+   "d": "\"Hira Hira Hihiru\", kurgusal bir Taishō Dönemi'nde geçen bir görsel romandır. İki kahramanının Aerodema'ya karşı mücadelesini anlatıyor…",
    "e": "",
    "u": "https://store.steampowered.com/app/2314820"
   },
@@ -906,88 +905,102 @@
  ],
  "news": [
   {
-   "t": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC",
+   "t": "Senatör Kennedy, Jensen Huang'ı ilişkisi nedeniyle eleştiriyor: \"Sizce Elvis hâlâ yaşıyor mu?\"",
+   "u": "https://www.pcgamer.com/software/ai/sen-kennedy-slams-jensen-huang-over-affair-do-you-think-elvis-is-still-alive/",
+   "s": "PC Gamer",
+   "d": "2026-12-04T01:50:30.000Z",
+   "o": "Sen. Kennedy slams Jensen Huang over affair: 'Do you think Elvis is still alive?'"
+  },
+  {
+   "t": "Take-Two, internette binlerce gayriresmî GTA 6 port projesini yayından kaldırma talebinde bulunurken, GTA 6'nın kendi \"ticari sürümünün\" PC'de çıkacağını da gayet sıradan bir şekilde doğruladı.",
    "u": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
    "s": "PC Gamer",
-   "d": "2026-12-03T23:18:34.000Z"
+   "d": "2026-12-03T23:18:34.000Z",
+   "o": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC"
   },
   {
-   "t": "Honking geese aren’t the only danger in North Shore, an \"atmospheric coming-of-age adventure\" about ice skating through rural Canada",
+   "t": "Kırsal Kanada'da buz pateni yapmayı konu alan \"atmosferik bir gençlik macerası\" olan North Shore'da tek tehlike gürültülü kazlar değil.",
    "u": "https://www.rockpapershotgun.com/honking-geese-arent-the-only-danger-in-north-shore-an-atmospheric-coming-of-age-adventure-about-ice-skating-through-rural-canada",
    "s": "Rock Paper Shotgun",
-   "d": "2026-12-03T23:00:00.000Z"
+   "d": "2026-12-03T23:00:00.000Z",
+   "o": "Honking geese aren’t the only danger in North Shore, an \"atmospheric coming-of-age adventure\" about ice skating through rural Canada"
   },
   {
-   "t": "\"That's going to hit you any minute now\": Larian tease the big multiplayer Divinity world changes you can make that muck up whatever your friends are doing",
+   "t": "\"Bu, her an başınıza gelebilir\": Larian, arkadaşlarınızın yaptığı her şeyi altüst edebileceğiniz büyük Divinity çok oyunculu dünyasında yapabileceğiniz değişiklikleri duyurdu",
    "u": "https://www.rockpapershotgun.com/thats-going-to-hit-you-any-minute-now-larian-tease-the-big-multiplayer-divinity-world-changes-you-can-make-that-muck-up-whatever-your-friends-are-doing",
    "s": "Rock Paper Shotgun",
-   "d": "2026-12-03T22:53:30.000Z"
+   "d": "2026-12-03T22:53:30.000Z",
+   "o": "\"That's going to hit you any minute now\": Larian tease the big multiplayer Divinity world changes you can make that muck up whatever your friends are doing"
   },
   {
-   "t": "Twitch's new CEO is chairman of the board at Discord and a former Google executive",
+   "t": "Twitch'in yeni CEO'su, Discord'un yönetim kurulu başkanı ve eski bir Google yöneticisi",
    "u": "https://www.pcgamer.com/software/platforms/twitchs-new-ceo-is-chairman-of-the-board-at-discord-and-a-former-google-executive/",
    "s": "PC Gamer",
-   "d": "2026-12-03T22:38:07.000Z"
+   "d": "2026-12-03T22:38:07.000Z",
+   "o": "Twitch's new CEO is chairman of the board at Discord and a former Google executive"
   },
   {
-   "t": "Divinity makes an intoxicating character creation promise: 'If you want to customise your lizard genitals, be my guest'",
+   "t": "Divinity, sarhoş edici bir karakter yaratma vaadi sunuyor: \"Kertenkele cinsel organını özelleştirmek istiyorsan buyur.\"",
    "u": "https://www.pcgamer.com/games/rpg/divinity-makes-an-intoxicating-character-creation-promise-if-you-want-to-customise-your-lizard-genitals-be-my-guest/",
    "s": "PC Gamer",
-   "d": "2026-12-03T22:11:36.000Z"
+   "d": "2026-12-03T22:11:36.000Z",
+   "o": "Divinity makes an intoxicating character creation promise: 'If you want to customise your lizard genitals, be my guest'"
   },
   {
-   "t": "Larian design lead on Divinity combat: 'The big thing that is coming back is the elemental interactions'",
+   "t": "Larian'ın tasarım lideri Divinity dövüş sistemi hakkında: \"Geri dönen en önemli şey element etkileşimleri\"",
    "u": "https://www.pcgamer.com/games/rpg/larian-design-lead-on-divinity-combat-the-big-thing-that-is-coming-back-is-the-elemental-interactions/",
    "s": "PC Gamer",
-   "d": "2026-12-03T22:11:17.000Z"
+   "d": "2026-12-03T22:11:17.000Z",
+   "o": "Larian design lead on Divinity combat: 'The big thing that is coming back is the elemental interactions'"
   },
   {
-   "t": "Everything announced at the PC Gaming Show: Most Wanted 2026",
+   "t": "PC Gaming Show: Most Wanted 2026'da duyurulan her şey",
    "u": "https://www.pcgamer.com/gaming-industry/events-conferences/everything-announced-at-the-pc-gaming-show-most-wanted-2026/",
    "s": "PC Gamer",
-   "d": "2026-12-03T22:11:09.000Z"
+   "d": "2026-12-03T22:11:09.000Z",
+   "o": "Everything announced at the PC Gaming Show: Most Wanted 2026"
   },
   {
-   "t": "Divinity's story 'touches on a lot of dark fantasy' and will take 'big influence' from folk horror films like The Wicker Man and Witchfinder General",
-   "u": "https://www.pcgamer.com/games/rpg/divinitys-story-touches-on-a-lot-of-dark-fantasy-and-will-take-big-influence-from-folk-horror-films-like-the-wicker-man-and-witchfinder-general/",
-   "s": "PC Gamer",
-   "d": "2026-12-03T22:08:44.000Z"
-  },
-  {
-   "t": "\"We carve, we crave\": Roadwarden developer Moral Anxiety announces Roadless, a new party-based fantasy RPG set in the same world",
+   "t": "\"Biz oyuyoruz, biz istiyoruz\": Roadwarden geliştiricisi Moral Anxiety, aynı dünyada geçen yeni bir grup tabanlı fantastik RPG olan Roadless'ı duyurdu",
    "u": "https://www.rockpapershotgun.com/we-carve-we-crave-roadwarden-developer-moral-anxiety-announces-roadless-a-new-party-based-fantasy-rpg-set-in-the-same-world",
    "s": "Rock Paper Shotgun",
-   "d": "2026-12-03T22:00:00.000Z"
+   "d": "2026-12-03T22:00:00.000Z",
+   "o": "\"We carve, we crave\": Roadwarden developer Moral Anxiety announces Roadless, a new party-based fantasy RPG set in the same world"
   },
   {
-   "t": "\"What will come after us?\": The Talos Principle 3 is wrapping up its grand sci-fi puzzley narrative with a March 2027 release date",
+   "t": "\"Bizden sonra ne gelecek?\": The Talos Principle 3, muhteşem bilim kurgu bulmaca hikâyesini Mart 2027'de çıkacak oyunuyla sonlandırıyor",
    "u": "https://www.rockpapershotgun.com/what-will-come-after-us-the-talos-principle-3-is-wrapping-up-its-grand-sci-fi-puzzley-narrative-with-a-march-2027-release-date",
    "s": "Rock Paper Shotgun",
-   "d": "2026-12-03T22:00:00.000Z"
+   "d": "2026-12-03T22:00:00.000Z",
+   "o": "\"What will come after us?\": The Talos Principle 3 is wrapping up its grand sci-fi puzzley narrative with a March 2027 release date"
   },
   {
-   "t": "One of the prettiest and deepest retro RPGs in recent years, Roadwarden, is getting a spiritual sequel",
+   "t": "Son yılların en güzel ve en derin retro RPG'lerinden biri olan Roadwarden'ın manevi bir devam oyunu geliyor",
    "u": "https://www.eurogamer.net/roadwarden-spiritual-sequel-roadless-fantasy-rpg",
    "s": "Eurogamer",
-   "d": "2026-12-03T22:00:00.000Z"
+   "d": "2026-12-03T22:00:00.000Z",
+   "o": "One of the prettiest and deepest retro RPGs in recent years, Roadwarden, is getting a spiritual sequel"
   },
   {
-   "t": "Thief has escaped the boring first-person stealth genre and finally achieved its glorious true form as a deckbuilder, created by former Looking Glass devs",
+   "t": "Thief, sıkıcı birinci şahıs gizlilik türünden kurtuldu ve eski Looking Glass geliştiricileri tarafından yaratılan bir deste oluşturma oyunu olarak nihayet görkemli gerçek formuna kavuştu.",
    "u": "https://www.rockpapershotgun.com/thief-has-escaped-the-boring-first-person-stealth-genre-and-finally-achieved-its-glorious-true-form-as-a-deckbuilder-created-by-former-looking-glass-devs",
    "s": "Rock Paper Shotgun",
-   "d": "2026-12-03T21:30:00.000Z"
+   "d": "2026-12-03T21:30:00.000Z",
+   "o": "Thief has escaped the boring first-person stealth genre and finally achieved its glorious true form as a deckbuilder, created by former Looking Glass devs"
   },
   {
-   "t": "Warhammer 40,000: Dawn of War 4 gets a day one patch that makes painting your fidgety units easier, appeals to the ultrawide monitor crowd, and fixes some bugs",
+   "t": "Warhammer 40.000: Dawn of War 4, huzursuz birimlerinizi boyamanızı kolaylaştıran, ultra geniş monitör kullanan kitleye hitap eden ve bazı hataları düzelten bir ilk gün yamasını aldı",
    "u": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4-gets-a-day-one-patch-that-makes-painting-your-fidgety-units-easier-appeals-to-the-ultrawide-mointor-crowd-and-fixes-some-bugs",
    "s": "Rock Paper Shotgun",
-   "d": "2026-12-03T20:09:20.000Z"
+   "d": "2026-12-03T20:09:20.000Z",
+   "o": "Warhammer 40,000: Dawn of War 4 gets a day one patch that makes painting your fidgety units easier, appeals to the ultrawide monitor crowd, and fixes some bugs"
   },
   {
-   "t": "After handing Halo over to Activision as part of devastating \"reset\", Microsoft acquires team of \"industry veterans\" to develop next Halo game",
+   "t": "Microsoft, yıkıcı \"sıfırlama\" sürecinin bir parçası olarak Halo'yu Activision'a devrettikten sonra, bir sonraki Halo oyununu geliştirmek için \"sektörün emektarlarından\" oluşan bir ekibi bünyesine kattı.",
    "u": "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games",
    "s": "Eurogamer",
-   "d": "2026-12-03T18:18:10.000Z"
+   "d": "2026-12-03T18:18:10.000Z",
+   "o": "After handing Halo over to Activision as part of devastating \"reset\", Microsoft acquires team of \"industry veterans\" to develop next Halo game"
   },
   {
    "t": "CD Projekt Red, önümüzdeki hafta düzenlenecek The Game Awards'ta bir Witcher 4 gösterimi olacağını doğrulamış gibi görünüyor",
