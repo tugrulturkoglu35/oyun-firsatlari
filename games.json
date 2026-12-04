@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:29:34.530Z",
+ "updated": "2026-12-04T00:17:25.854Z",
  "games": [
   {
    "n": "Strange Antiquities",
@@ -10,6 +10,7 @@
    "c": [],
    "d": "Strange Antiquities, Undermere'de geçen bir oyundur. Bu oyunda gizemli eserleri keşfeder ve karanlık sırları çözersiniz. Acemi bir mucize ustası olarak şunları tespit edeceksiniz…",
    "e": "Bitiş: 10.12.2026",
+   "x": 1796918400000,
    "u": "https://store.epicgames.com/tr/p/strange-antiquities-e37660"
   },
   {
@@ -23,13 +24,14 @@
    ],
    "d": "Bu keyifli, orta çağ temalı şehir bulmacasında binaları stratejik olarak yerleştirerek yüzen adalarda muhteşem krallıklar inşa edin. Gizli kombinasyonları keşfedin, şunlarla mücadele edin…",
    "e": "Bitiş: 21.12.2026",
+   "x": 1797868800000,
    "u": "https://store.epicgames.com/tr/p/terrascape-2b12b1"
   },
   {
    "n": "Red Dead Redemption 2",
    "s": "steam",
-   "o": 3053.23,
-   "p": 762.93,
+   "o": 3057.83,
+   "p": 764.08,
    "cur": "TRY",
    "pu": 14.99,
    "c": [
@@ -39,14 +41,47 @@
     "macera"
    ],
    "d": "Arthur Morgan ve Van der Linde çetesi kaçıyor. Federal ajanlar ve ödül avcılarının amansız takibi altında çete üyeleri hayatta kalabilmek için soyguna, yağmaya…",
+   "x": 1796666400000,
    "e": "Bitiş: 07.12.2026",
    "u": "https://store.steampowered.com/app/1174180"
   },
   {
+   "n": "Resident Evil Requiem",
+   "s": "steam",
+   "o": 2675.54,
+   "p": 1524.58,
+   "cur": "TRY",
+   "pu": 29.91,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Ölüler için ağıt, yaşayanlar için kâbus. Tüylerini diken diken edecek, yürekleri hoplatan bir deneyimde ölümden kaçmaya hazırlan.",
+   "x": 1797530400000,
+   "e": "Bitiş: 17.12.2026",
+   "u": "https://store.steampowered.com/app/3764200"
+  },
+  {
+   "n": "Cyberpunk 2077",
+   "s": "steam",
+   "o": 2293.25,
+   "p": 687.62,
+   "cur": "TRY",
+   "pu": 13.49,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Cyberpunk 2077, karanlık bir gelecekte güç, gösteriş ve vücut modifikasyonu çılgınlığına kapılmış Night City kümekentinde geçen bir açık dünya aksiyon macera…",
+   "x": 1796950800000,
+   "e": "Bitiş: 11.12.2026",
+   "u": "https://store.steampowered.com/app/1091500"
+  },
+  {
    "n": "Grand Theft Auto V Enhanced",
    "s": "steam",
-   "o": 2289.79,
-   "p": 1007.22,
+   "o": 2293.25,
+   "p": 1008.74,
    "cur": "TRY",
    "pu": 19.79,
    "c": [
@@ -55,30 +90,15 @@
     "macera"
    ],
    "d": "Eğlence dünyasının gişe rekortmenleri Grand Theft Auto V ve Grand Theft Auto Online'ı deneyimleyin. Şimdi yeni nesil için geliştirildi: Çarpıcı görseller, daha hızlı yükleme...",
+   "x": 1796666400000,
    "e": "Bitiş: 07.12.2026",
    "u": "https://store.steampowered.com/app/3240220"
   },
   {
-   "n": "It Takes Two",
-   "s": "steam",
-   "o": 2035.32,
-   "p": 406.66,
-   "cur": "TRY",
-   "pu": 7.99,
-   "c": [
-    "coop",
-    "aksiyon",
-    "macera"
-   ],
-   "d": "It Takes Two’da hayatınızın en çılgın yolculuğuna çıkın. Friend’s Pass* ile bir arkadaşınızı ücretsiz oynamaya davet edin, neşeli ve karışık çeşitli oynanış…",
-   "e": "Bitiş: 03.12.2026",
-   "u": "https://store.steampowered.com/app/1426210"
-  },
-  {
    "n": "HUNGER",
    "s": "steam",
-   "o": 913.58,
-   "p": 821.96,
+   "o": 914.95,
+   "p": 823.2,
    "cur": "TRY",
    "pu": 16.15,
    "c": [
@@ -87,29 +107,15 @@
     "korku"
    ],
    "d": "HUNGER, RYO ögeleri barındıran, PvPvE birinci şahıs korku extraction shooter ve slasher oyunudur. Bacterium sonrasını yaşayan Napolyon dönemi Avrupası'nda…",
+   "x": 1797530440000,
    "e": "Bitiş: 17.12.2026",
    "u": "https://store.steampowered.com/app/1752080"
   },
   {
-   "n": "Cyberpunk 2077",
-   "s": "steam",
-   "o": 2289.79,
-   "p": 686.58,
-   "cur": "TRY",
-   "pu": 13.49,
-   "c": [
-    "aksiyon",
-    "macera"
-   ],
-   "d": "Cyberpunk 2077, karanlık bir gelecekte güç, gösteriş ve vücut modifikasyonu çılgınlığına kapılmış Night City kümekentinde geçen bir açık dünya aksiyon macera…",
-   "e": "Bitiş: 11.12.2026",
-   "u": "https://store.steampowered.com/app/1091500"
-  },
-  {
    "n": "007 First Light",
    "s": "steam",
-   "o": 2035.32,
-   "p": 1017.4,
+   "o": 2038.39,
+   "p": 1018.94,
    "cur": "TRY",
    "pu": 19.99,
    "c": [
@@ -117,61 +123,15 @@
     "macera"
    ],
    "d": "Kod adını kazan. 007 First Light, IO Interactive tarafından geliştirilmiş heyecan dolu bir casusluk aksiyon-macera oyunudur. MI6 eğitim programına yeni…",
+   "x": 1796666400000,
    "e": "Bitiş: 07.12.2026",
    "u": "https://store.steampowered.com/app/3768760"
   },
   {
-   "n": "Forza Horizon 6",
-   "s": "steam",
-   "o": 2493.38,
-   "p": 1869.91,
-   "cur": "TRY",
-   "pu": 36.74,
-   "c": [
-    "coop",
-    "simülasyon"
-   ],
-   "d": "Gerçek dünyadan 550’nin üzerinde araç ile Japonya’nın nefes kesici manzaralarını keşfet ve Forza Horizon’ın şimdiye kadarki en büyük açık dünya sürüş…",
-   "e": "Bitiş: 03.12.2026",
-   "u": "https://store.steampowered.com/app/2483190"
-  },
-  {
-   "n": "Forza Horizon 5",
-   "s": "steam",
-   "o": 1668.36,
-   "p": 667.24,
-   "cur": "TRY",
-   "pu": 13.11,
-   "c": [
-    "coop",
-    "aksiyon",
-    "macera",
-    "simülasyon"
-   ],
-   "d": "Dünyanın en harika araçlarında sınırsız ve eğlenceli sürüş aksiyonuyla Meksika'nın canlı açık dünya manzaralarını keşfedin.",
-   "e": "Bitiş: 03.12.2026",
-   "u": "https://store.steampowered.com/app/1551360"
-  },
-  {
-   "n": "Battlefield™ 1",
-   "s": "steam",
-   "o": 2035.32,
-   "p": 101.28,
-   "cur": "TRY",
-   "pu": 1.99,
-   "c": [
-    "hikaye",
-    "aksiyon"
-   ],
-   "d": "Büyük Battlefield topluluğuna katılarak destansı çok oyunculu takım çatışmalarıyla veya Savaş Hikayeleri harekat moduyla topyekün savaşın doğuşunu deneyimleyin.",
-   "e": "Bitiş: 03.12.2026",
-   "u": "https://store.steampowered.com/app/1238840"
-  },
-  {
    "n": "Warhammer 40,000: Space Marine 2",
    "s": "steam",
-   "o": 2035.32,
-   "p": 508.45,
+   "o": 2038.39,
+   "p": 509.21,
    "cur": "TRY",
    "pu": 9.99,
    "c": [
@@ -180,14 +140,64 @@
     "macera"
    ],
    "d": "Bir Uzay Deniz Piyadesinin insanüstü yeteneğini ve vahşiliğini ete kemiğe büründür. Ölümcül yetenekler ve yıkıcı silahlarla Tiranit sürülerinin kökünü kazı.…",
+   "x": 1796407200000,
    "e": "Bitiş: 04.12.2026",
    "u": "https://store.steampowered.com/app/2183900"
   },
   {
+   "n": "PRAGMATA",
+   "s": "steam",
+   "o": 2293.25,
+   "p": 1513.37,
+   "cur": "TRY",
+   "pu": 29.69,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Pragmata, Capcom'un benzersiz bir bilim kurgu aksiyon-macera oyunudur. Dünya'ya ulaşma arayışındaki başına buyruk bir yapay zekânın ele geçirdiği bir Ay…",
+   "x": 1797530400000,
+   "e": "Bitiş: 17.12.2026",
+   "u": "https://store.steampowered.com/app/3357650"
+  },
+  {
+   "n": "Split Fiction",
+   "s": "steam",
+   "o": 2548.11,
+   "p": 1528.66,
+   "cur": "TRY",
+   "pu": 29.99,
+   "c": [
+    "coop",
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Sınırları zorlayan heyecan dolu eşli aksiyon macera oyunu Split Fiction'ın birçok dünyasının derinliklerine inerken akıllara durgunluk veren anları benimseyin.",
+   "x": 1796666400000,
+   "e": "Bitiş: 07.12.2026",
+   "u": "https://store.steampowered.com/app/2001120"
+  },
+  {
+   "n": "Cyberpunk 2077: Phantom Liberty",
+   "s": "steam",
+   "o": 1146.37,
+   "p": 687.62,
+   "cur": "TRY",
+   "pu": 13.49,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Açık dünya aksiyon macera RYO Cyberpunk 2077 Phantom Liberty genişlemesinde casusluk-gerilim deneyimi yaşayın. Siber güçlendirmeli paralı asker V ile sadakatin…",
+   "x": 1796950800000,
+   "e": "Bitiş: 11.12.2026",
+   "u": "https://store.steampowered.com/app/2138330"
+  },
+  {
    "n": "Dressmaker",
    "s": "steam",
-   "o": 435.16,
-   "p": 348.13,
+   "o": 435.81,
+   "p": 348.65,
    "cur": "TRY",
    "pu": 6.84,
    "c": [
@@ -200,8 +210,8 @@
   {
    "n": "A Castle Full of Cats",
    "s": "steam",
-   "o": 122.15,
-   "p": 48.86,
+   "o": 122.33,
+   "p": 48.93,
    "cur": "TRY",
    "pu": 0.96,
    "c": [
@@ -214,8 +224,8 @@
   {
    "n": "A Tower Full of Cats",
    "s": "steam",
-   "o": 178.13,
-   "p": 89.07,
+   "o": 178.4,
+   "p": 89.2,
    "cur": "TRY",
    "pu": 1.75,
    "c": [
@@ -228,8 +238,8 @@
   {
    "n": "Mesmalie",
    "s": "steam",
-   "o": 294.56,
-   "p": 235.65,
+   "o": 295,
+   "p": 236,
    "cur": "TRY",
    "pu": 4.63,
    "c": [
@@ -242,8 +252,8 @@
   {
    "n": "Chicken Hill",
    "s": "steam",
-   "o": 100.68,
-   "p": 46.32,
+   "o": 100.84,
+   "p": 46.38,
    "cur": "TRY",
    "pu": 0.91,
    "c": [
@@ -256,8 +266,8 @@
   {
    "n": "Tall Trails",
    "s": "steam",
-   "o": 294.47,
-   "p": 206.13,
+   "o": 294.91,
+   "p": 206.44,
    "cur": "TRY",
    "pu": 4.05,
    "c": [
@@ -269,10 +279,55 @@
    "u": "https://store.steampowered.com/app/2393760"
   },
   {
+   "n": "LOK Digital",
+   "s": "steam",
+   "o": 406.93,
+   "p": 244.16,
+   "cur": "TRY",
+   "pu": 4.79,
+   "c": [
+    "bulmaca"
+   ],
+   "d": "Learn a cryptic language of world-changing words and master their mind-bending effects. Embark on your charming puzzle-solving journey to help the LOK…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2207440"
+  },
+  {
+   "n": "Slime Rancher",
+   "s": "steam",
+   "o": 456.2,
+   "p": 91.24,
+   "cur": "TRY",
+   "pu": 1.79,
+   "c": [
+    "aksiyon",
+    "macera",
+    "simülasyon"
+   ],
+   "d": "Slime Rancher is the tale of Beatrix LeBeau, a plucky, young rancher who sets out for a life a thousand light years away from Earth on the ‘Far, Far Range’…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/433340"
+  },
+  {
+   "n": "Half-Life: Alyx",
+   "s": "steam",
+   "o": 1631.12,
+   "p": 407.78,
+   "cur": "TRY",
+   "pu": 8,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Valve, Half-Life serisine VR'a çıkardığı Half-Life: Alyx ile geri dönüyor. Alyx, Half-Life ve Half-Life 2 arasında geçiyor ve İttifak adıyla bilinen acımasız…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/546560"
+  },
+  {
    "n": "The Henry Stickmin Collection",
    "s": "steam",
-   "o": 355,
-   "p": 142,
+   "o": 355.53,
+   "p": 142.21,
    "cur": "TRY",
    "pu": 2.79,
    "c": [
@@ -285,8 +340,8 @@
   {
    "n": "Crime Scene Cleaner",
    "s": "steam",
-   "o": 660.92,
-   "p": 462.64,
+   "o": 661.91,
+   "p": 463.34,
    "cur": "TRY",
    "pu": 9.09,
    "c": [
@@ -300,8 +355,8 @@
   {
    "n": "Chants of Sennaar",
    "s": "steam",
-   "o": 711.52,
-   "p": 355.76,
+   "o": 712.59,
+   "p": 356.3,
    "cur": "TRY",
    "pu": 6.99,
    "c": [
@@ -313,10 +368,38 @@
    "u": "https://store.steampowered.com/app/1931770"
   },
   {
+   "n": "ATRI -My Dear Moments-",
+   "s": "steam",
+   "o": 535.21,
+   "p": 214.08,
+   "cur": "TRY",
+   "pu": 4.2,
+   "c": [
+    "macera"
+   ],
+   "d": "&quot;As the world sank, I found you.&quot; In the near future, a sudden and unexplained sea rise has left much of human civilization underwater. In a little…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1230140"
+  },
+  {
+   "n": "Wobbledogs",
+   "s": "steam",
+   "o": 456.71,
+   "p": 114.18,
+   "cur": "TRY",
+   "pu": 2.24,
+   "c": [
+    "simülasyon"
+   ],
+   "d": "Mutasyona uğrayan köpeklerden oluşan kovanınızı yetiştirdiğiniz 3 boyutlu bir evcil hayvan simülasyonu. Hem de bağırsaklarına kadar simüle edildiler!…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/1424330"
+  },
+  {
    "n": "Chill with You : Lo-Fi Story",
    "s": "steam",
-   "o": 335.13,
-   "p": 217.83,
+   "o": 335.63,
+   "p": 218.16,
    "cur": "TRY",
    "pu": 4.28,
    "c": [
@@ -330,8 +413,8 @@
   {
    "n": "Berry Bury Berry",
    "s": "steam",
-   "o": 228.18,
-   "p": 136.91,
+   "o": 228.53,
+   "p": 137.12,
    "cur": "TRY",
    "pu": 2.69,
    "c": [
@@ -344,8 +427,8 @@
   {
    "n": "Lost in Play",
    "s": "steam",
-   "o": 241.75,
-   "p": 48.35,
+   "o": 242.12,
+   "p": 48.42,
    "cur": "TRY",
    "pu": 0.95,
    "c": [
@@ -356,10 +439,25 @@
    "u": "https://store.steampowered.com/app/1328840"
   },
   {
+   "n": "Picayune Dreams",
+   "s": "steam",
+   "o": 151.9,
+   "p": 75.95,
+   "cur": "TRY",
+   "pu": 1.49,
+   "c": [
+    "hayatta kalma",
+    "aksiyon"
+   ],
+   "d": "Picayune Dreams is a roguelike blend of bullet heaven horde survival, and bullet hell gameplay. Adrift across the endless void, you must fend off thousands of…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2088840"
+  },
+  {
    "n": "A Building Full of Cats",
    "s": "steam",
-   "o": 96.7,
-   "p": 29.01,
+   "o": 96.85,
+   "p": 29.05,
    "cur": "TRY",
    "pu": 0.57,
    "c": [],
@@ -368,10 +466,24 @@
    "u": "https://store.steampowered.com/app/1969080"
   },
   {
+   "n": "The Artisan of Glimmith",
+   "s": "steam",
+   "o": 371.08,
+   "p": 278.31,
+   "cur": "TRY",
+   "pu": 5.46,
+   "c": [
+    "strateji"
+   ],
+   "d": "The Artisan of Glimmith'te bulutların arasındaki krallığın eserlerini yenileyin! Bu huzurlu ve rahatlatıcı dünyada camları renklendirin ve özenle tasarlanmış…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/4160210"
+  },
+  {
    "n": "CATO: Buttered Cat",
    "s": "steam",
-   "o": 319.79,
-   "p": 191.88,
+   "o": 320.28,
+   "p": 192.17,
    "cur": "TRY",
    "pu": 3.77,
    "c": [
@@ -386,8 +498,8 @@
   {
    "n": "Flock Around",
    "s": "steam",
-   "o": 151.96,
-   "p": 106.37,
+   "o": 152.19,
+   "p": 106.53,
    "cur": "TRY",
    "pu": 2.09,
    "c": [
@@ -398,24 +510,10 @@
    "u": "https://store.steampowered.com/app/3618030"
   },
   {
-   "n": "Birdwatching Notebook",
-   "s": "steam",
-   "o": 319.74,
-   "p": 271.78,
-   "cur": "TRY",
-   "pu": 5.34,
-   "c": [
-    "coop"
-   ],
-   "d": "Masaüstünüzü kendi kuş gözlem alanınıza dönüştürün ve yeni kuş arkadaşlarının gelmesini bekleyin! Keyifli bir boşta oynanan oyunun tadını çıkarın - küçük bir kartpostalı... üzerine koyun.",
-   "e": "",
-   "u": "https://store.steampowered.com/app/4111370"
-  },
-  {
    "n": "Am I Nima",
    "s": "steam",
-   "o": 559.29,
-   "p": 503.36,
+   "o": 560.13,
+   "p": 504.12,
    "cur": "TRY",
    "pu": 9.89,
    "c": [
@@ -427,10 +525,24 @@
    "u": "https://store.steampowered.com/app/3224600"
   },
   {
+   "n": "Birdwatching Notebook",
+   "s": "steam",
+   "o": 320.23,
+   "p": 272.19,
+   "cur": "TRY",
+   "pu": 5.34,
+   "c": [
+    "coop"
+   ],
+   "d": "Masaüstünüzü kendi kuş gözlem alanınıza dönüştürün ve yeni kuş arkadaşlarının gelmesini bekleyin! Keyifli bir boşta oynanan oyunun tadını çıkarın - küçük bir kartpostalı... üzerine koyun.",
+   "e": "",
+   "u": "https://store.steampowered.com/app/4111370"
+  },
+  {
    "n": "Squeakross: Home Squeak Home",
    "s": "steam",
-   "o": 406.49,
-   "p": 304.86,
+   "o": 407.1,
+   "p": 305.32,
    "cur": "TRY",
    "pu": 5.99,
    "c": [
@@ -443,8 +555,8 @@
   {
    "n": "Woodo",
    "s": "steam",
-   "o": 762.59,
-   "p": 457.55,
+   "o": 763.74,
+   "p": 458.24,
    "cur": "TRY",
    "pu": 8.99,
    "c": [
@@ -457,8 +569,8 @@
   {
    "n": "Pronoun Palace",
    "s": "steam",
-   "o": 559.22,
-   "p": 447.37,
+   "o": 560.06,
+   "p": 448.05,
    "cur": "TRY",
    "pu": 8.79,
    "c": [],
@@ -469,8 +581,8 @@
   {
    "n": "Sudocats",
    "s": "steam",
-   "o": 61.07,
-   "p": 24.43,
+   "o": 61.17,
+   "p": 24.47,
    "cur": "TRY",
    "pu": 0.48,
    "c": [],
@@ -481,8 +593,8 @@
   {
    "n": "Wagotabi: A Japanese Journey",
    "s": "steam",
-   "o": 294.47,
-   "p": 206.13,
+   "o": 294.91,
+   "p": 206.44,
    "cur": "TRY",
    "pu": 4.05,
    "c": [
@@ -496,8 +608,8 @@
   {
    "n": "Sorry We're Closed",
    "s": "steam",
-   "o": 610.02,
-   "p": 427.01,
+   "o": 610.94,
+   "p": 427.66,
    "cur": "TRY",
    "pu": 8.39,
    "c": [
@@ -512,25 +624,10 @@
    "u": "https://store.steampowered.com/app/1796580"
   },
   {
-   "n": "隐藏真探",
-   "s": "steam",
-   "o": 711.86,
-   "p": 533.9,
-   "cur": "TRY",
-   "pu": 10.49,
-   "c": [
-    "aksiyon",
-    "macera"
-   ],
-   "d": "Once, in Times of Chaos, Çin Cumhuriyeti döneminde geçen bir canlı çekim FMV casusluk oyunudur. \"Oak\" kod adlı bir ajanın rolünü üstlenecek ve...",
-   "e": "",
-   "u": "https://store.steampowered.com/app/1647220"
-  },
-  {
    "n": "Great God Grove",
    "s": "steam",
-   "o": 635.18,
-   "p": 317.59,
+   "o": 636.14,
+   "p": 318.07,
    "cur": "TRY",
    "pu": 6.24,
    "c": [
@@ -544,8 +641,8 @@
   {
    "n": "Travellin Cats in Bali",
    "s": "steam",
-   "o": 45.7,
-   "p": 22.39,
+   "o": 45.77,
+   "p": 22.43,
    "cur": "TRY",
    "pu": 0.44,
    "c": [],
@@ -556,8 +653,8 @@
   {
    "n": "Snail Simulator",
    "s": "steam",
-   "o": 151.96,
-   "p": 106.37,
+   "o": 152.19,
+   "p": 106.53,
    "cur": "TRY",
    "pu": 2.09,
    "c": [
@@ -573,8 +670,8 @@
   {
    "n": "Zodiacats",
    "s": "steam",
-   "o": 61.07,
-   "p": 24.43,
+   "o": 61.17,
+   "p": 24.47,
    "cur": "TRY",
    "pu": 0.48,
    "c": [],
@@ -585,8 +682,8 @@
   {
    "n": "Travellin Cats in China",
    "s": "steam",
-   "o": 50.9,
-   "p": 24.94,
+   "o": 50.97,
+   "p": 24.98,
    "cur": "TRY",
    "pu": 0.49,
    "c": [],
@@ -597,8 +694,8 @@
   {
    "n": "Little Big Adventure 2",
    "s": "steam",
-   "o": 252.78,
-   "p": 75.83,
+   "o": 253.16,
+   "p": 75.95,
    "cur": "TRY",
    "pu": 1.49,
    "c": [
@@ -610,10 +707,25 @@
    "u": "https://store.steampowered.com/app/398000"
   },
   {
+   "n": "ヒラヒラヒヒル",
+   "s": "steam",
+   "o": 635.76,
+   "p": 349.67,
+   "cur": "TRY",
+   "pu": 6.86,
+   "c": [
+    "hikaye",
+    "macera"
+   ],
+   "d": "&quot;Hira Hira Hihiru&quot; is a visual novel set in a fictional Taishō Era. It tells the story of its two protagonists' struggle against Aerodema, a…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2314820"
+  },
+  {
    "n": "Mumiş: Sıcacık Bir Kış",
    "s": "steam",
-   "o": 482.49,
-   "p": 361.87,
+   "o": 483.22,
+   "p": 362.41,
    "cur": "TRY",
    "pu": 7.11,
    "c": [
@@ -626,8 +738,8 @@
   {
    "n": "Moss II VR",
    "s": "steam",
-   "o": 1016.89,
-   "p": 508.45,
+   "o": 1018.43,
+   "p": 509.21,
    "cur": "TRY",
    "pu": 9.99,
    "c": [
@@ -641,8 +753,8 @@
   {
    "n": "Capote",
    "s": "steam",
-   "o": 182.5,
-   "p": 127.75,
+   "o": 182.77,
+   "p": 127.94,
    "cur": "TRY",
    "pu": 2.51,
    "c": [
@@ -657,8 +769,8 @@
   {
    "n": "毛绒天使疗愈人生",
    "s": "steam",
-   "o": 101.06,
-   "p": 70.74,
+   "o": 101.22,
+   "p": 70.85,
    "cur": "TRY",
    "pu": 1.39,
    "c": [
@@ -671,8 +783,8 @@
   {
    "n": "Bit Buddy",
    "s": "steam",
-   "o": 76.34,
-   "p": 56.49,
+   "o": 76.46,
+   "p": 56.58,
    "cur": "TRY",
    "pu": 1.11,
    "c": [
@@ -685,8 +797,8 @@
   {
    "n": "Mushroom Nook",
    "s": "steam",
-   "o": 152.04,
-   "p": 120.11,
+   "o": 152.27,
+   "p": 120.29,
    "cur": "TRY",
    "pu": 2.36,
    "c": [
@@ -699,8 +811,8 @@
   {
    "n": "Bloons TD 6",
    "s": "steam",
-   "o": 394.44,
-   "p": 78.89,
+   "o": 395.04,
+   "p": 79.01,
    "cur": "TRY",
    "pu": 1.55,
    "c": [
@@ -712,10 +824,27 @@
    "u": "https://store.steampowered.com/app/960090"
   },
   {
+   "n": "Satisfactory",
+   "s": "steam",
+   "o": 967.75,
+   "p": 677.42,
+   "cur": "TRY",
+   "pu": 13.29,
+   "c": [
+    "coop",
+    "macera",
+    "simülasyon",
+    "strateji"
+   ],
+   "d": "Satisfactory, bir parça keşif ve dövüş de içeren, birinci şahıs açık dünya fabrika inşası oyunudur. Tek başına ya da arkadaşlarınla oyna, bir uzaylı gezegenini…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/526870"
+  },
+  {
    "n": "RimWorld",
    "s": "steam",
-   "o": 915.49,
-   "p": 732.39,
+   "o": 916.87,
+   "p": 733.49,
    "cur": "TRY",
    "pu": 14.39,
    "c": [
@@ -728,10 +857,27 @@
    "u": "https://store.steampowered.com/app/294100"
   },
   {
+   "n": "Resident Evil 4",
+   "s": "steam",
+   "o": 1527.13,
+   "p": 381.78,
+   "cur": "TRY",
+   "pu": 7.49,
+   "c": [
+    "hayatta kalma",
+    "hikaye",
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Hayatta kalmak sadece başlangıç. Modernleştirilmiş oynanış, yeniden yapılandırılmış bir hikaye ve son derece detaylı grafikleri ile Resident Evil 4,…",
+   "e": "",
+   "u": "https://store.steampowered.com/app/2050650"
+  },
+  {
    "n": "Slay the Spire",
    "s": "steam",
-   "o": 584.28,
-   "p": 146.07,
+   "o": 585.16,
+   "p": 146.29,
    "cur": "TRY",
    "pu": 2.87,
    "c": [
@@ -744,8 +890,8 @@
   {
    "n": "Dispatch",
    "s": "steam",
-   "o": 762.8,
-   "p": 610.24,
+   "o": 763.95,
+   "p": 611.16,
    "cur": "TRY",
    "pu": 11.99,
    "c": [
@@ -756,188 +902,99 @@
    "d": "Dispatch; süperkahramanların iş hayatını konu alan, her seçimin fark yarattığı bir komedi. Kural tanımaz kahramanlardan oluşan bir ekibi yönet, şehirdeki acil…",
    "e": "",
    "u": "https://store.steampowered.com/app/2592160"
-  },
-  {
-   "n": "Stray",
-   "s": "steam",
-   "o": 711.52,
-   "p": 355.76,
-   "cur": "TRY",
-   "pu": 6.99,
-   "c": [
-    "macera"
-   ],
-   "d": "Ailesinden kopmuş, yalnız ve kaybolmuş bir sokak kedisi, unutulmuş bir siber şehirden kurtulmak ve eve giden yolu bulmak için antik bir gizemi çözmek zorunda.",
-   "e": "",
-   "u": "https://store.steampowered.com/app/1332010"
-  },
-  {
-   "n": "Totally Accurate Battle Simulator",
-   "s": "steam",
-   "o": 456.56,
-   "p": 155.23,
-   "cur": "TRY",
-   "pu": 3.05,
-   "c": [
-    "simülasyon",
-    "strateji"
-   ],
-   "d": "Eski diyarlardan, ürkütücü yerlerden ve fantastik dünyalardan gelen sallananların lideri olun. Onların şimdiye kadarki en sallantılı fizik sistemiyle oluşturulan simülasyonlarda savaşmalarını izleyin…",
-   "e": "",
-   "u": "https://store.steampowered.com/app/508440"
-  },
-  {
-   "n": "Celeste",
-   "s": "steam",
-   "o": 482.49,
-   "p": 120.62,
-   "cur": "TRY",
-   "pu": 2.37,
-   "c": [
-    "aksiyon",
-    "macera"
-   ],
-   "d": "TowerFall’un yaratıcıları tarafından üretilmiş bu süper ötesi platform oyununda Madeline’in Celeste Dağı’nın zirvesine yaptığı yolculuğunda içindeki…",
-   "e": "",
-   "u": "https://store.steampowered.com/app/504230"
-  },
-  {
-   "n": "Split Fiction",
-   "s": "steam",
-   "o": 2543.93,
-   "p": 1526.36,
-   "cur": "TRY",
-   "pu": 29.99,
-   "c": [
-    "coop",
-    "aksiyon",
-    "macera"
-   ],
-   "d": "Sınırları zorlayan heyecan dolu eşli aksiyon macera oyunu Split Fiction'ın birçok dünyasının derinliklerine inerken akıllara durgunluk veren anları benimseyin.",
-   "e": "",
-   "u": "https://store.steampowered.com/app/2001120"
-  },
-  {
-   "n": "BattleBlock Theater®",
-   "s": "steam",
-   "o": 405.47,
-   "p": 121.64,
-   "cur": "TRY",
-   "pu": 2.39,
-   "c": [
-    "coop",
-    "aksiyon",
-    "macera"
-   ],
-   "d": "BattleBlock Theater'a hoş geldiniz! Gidecek başka yerin yok, sahneye çıkmaktan başka... Arkadaşlarını kurtarmak ve Hatty Hattington'ı kurtarmak için tek oyunculu veya iş birliği modunda oyna! Zıpla,…",
-   "e": "",
-   "u": "https://store.steampowered.com/app/238460"
-  },
-  {
-   "n": "Doki Doki Literature Club Plus!",
-   "s": "steam",
-   "o": 571.49,
-   "p": 400.04,
-   "cur": "TRY",
-   "pu": 7.86,
-   "c": [
-    "hikaye",
-    "korku"
-   ],
-   "d": "Kulübe hoş geldiniz! Bu eleştirmenler tarafından beğenilen psikolojik korku hikâyesinde hoşlandığınız kişiye şiirler yazın ve okul aşkının dehşetini yaşayın.",
-   "e": "",
-   "u": "https://store.steampowered.com/app/1388880"
-  },
-  {
-   "n": "Just Shapes & Beats",
-   "s": "steam",
-   "o": 457.21,
-   "p": 274.33,
-   "cur": "TRY",
-   "pu": 5.39,
-   "c": [
-    "coop",
-    "aksiyon"
-   ],
-   "d": "\"Just Shapes &amp; Beats\", üç basit şeye dayanan kaotik bir iş birliğine dayalı müzikli bullet-hell oyunudur: Şekillerden kaçın, harika Ritimlere ayak uydurun ve ölün...",
-   "e": "",
-   "u": "https://store.steampowered.com/app/531510"
-  },
-  {
-   "n": "Gorogoa",
-   "s": "steam",
-   "o": 421.42,
-   "p": 105.35,
-   "cur": "TRY",
-   "pu": 2.07,
-   "c": [
-    "hikaye",
-    "macera",
-    "bulmaca"
-   ],
-   "d": "Gorogoa hikayesi ve muhteşem çizimleri Jason Roberts tarafından hazırlanmış, gelişmiş bir bulmaca oyunudur.",
-   "e": "",
-   "u": "https://store.steampowered.com/app/557600"
-  },
-  {
-   "n": "Placid Plastic Duck Simulator",
-   "s": "steam",
-   "o": 85.5,
-   "p": 42.75,
-   "cur": "TRY",
-   "pu": 0.84,
-   "c": [
-    "coop",
-    "simülasyon"
-   ],
-   "d": "Nihai yüksek-teknolojili plastik ördek simülasyonu olan Placid Plastic Duck, size tehlikeli seviyelerde rahatlama getiriyor. Rahatlatıcı müzik, rüya gibi 3D…",
-   "e": "",
-   "u": "https://store.steampowered.com/app/1999360"
-  },
-  {
-   "n": "Stronghold Crusader HD (2012)",
-   "s": "steam",
-   "o": 292.65,
-   "p": 58.53,
-   "cur": "TRY",
-   "pu": 1.15,
-   "c": [
-    "simülasyon",
-    "strateji"
-   ],
-   "d": "Çok satan Stronghold’dan sonra merakla beklenen Stronghold Crusader HD zorlu yapay zeka rakiplerle, yeni birimlerle, 4 tarihi seferle ve 100’den fazla çarpışma…",
-   "e": "",
-   "u": "https://store.steampowered.com/app/40970"
   }
  ],
  "news": [
+  {
+   "t": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC",
+   "u": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
+   "s": "PC Gamer",
+   "d": "2026-12-03T23:18:34.000Z"
+  },
+  {
+   "t": "Honking geese aren’t the only danger in North Shore, an \"atmospheric coming-of-age adventure\" about ice skating through rural Canada",
+   "u": "https://www.rockpapershotgun.com/honking-geese-arent-the-only-danger-in-north-shore-an-atmospheric-coming-of-age-adventure-about-ice-skating-through-rural-canada",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-03T23:00:00.000Z"
+  },
+  {
+   "t": "\"That's going to hit you any minute now\": Larian tease the big multiplayer Divinity world changes you can make that muck up whatever your friends are doing",
+   "u": "https://www.rockpapershotgun.com/thats-going-to-hit-you-any-minute-now-larian-tease-the-big-multiplayer-divinity-world-changes-you-can-make-that-muck-up-whatever-your-friends-are-doing",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-03T22:53:30.000Z"
+  },
+  {
+   "t": "Twitch's new CEO is chairman of the board at Discord and a former Google executive",
+   "u": "https://www.pcgamer.com/software/platforms/twitchs-new-ceo-is-chairman-of-the-board-at-discord-and-a-former-google-executive/",
+   "s": "PC Gamer",
+   "d": "2026-12-03T22:38:07.000Z"
+  },
+  {
+   "t": "Divinity makes an intoxicating character creation promise: 'If you want to customise your lizard genitals, be my guest'",
+   "u": "https://www.pcgamer.com/games/rpg/divinity-makes-an-intoxicating-character-creation-promise-if-you-want-to-customise-your-lizard-genitals-be-my-guest/",
+   "s": "PC Gamer",
+   "d": "2026-12-03T22:11:36.000Z"
+  },
+  {
+   "t": "Larian design lead on Divinity combat: 'The big thing that is coming back is the elemental interactions'",
+   "u": "https://www.pcgamer.com/games/rpg/larian-design-lead-on-divinity-combat-the-big-thing-that-is-coming-back-is-the-elemental-interactions/",
+   "s": "PC Gamer",
+   "d": "2026-12-03T22:11:17.000Z"
+  },
+  {
+   "t": "Everything announced at the PC Gaming Show: Most Wanted 2026",
+   "u": "https://www.pcgamer.com/gaming-industry/events-conferences/everything-announced-at-the-pc-gaming-show-most-wanted-2026/",
+   "s": "PC Gamer",
+   "d": "2026-12-03T22:11:09.000Z"
+  },
+  {
+   "t": "Divinity's story 'touches on a lot of dark fantasy' and will take 'big influence' from folk horror films like The Wicker Man and Witchfinder General",
+   "u": "https://www.pcgamer.com/games/rpg/divinitys-story-touches-on-a-lot-of-dark-fantasy-and-will-take-big-influence-from-folk-horror-films-like-the-wicker-man-and-witchfinder-general/",
+   "s": "PC Gamer",
+   "d": "2026-12-03T22:08:44.000Z"
+  },
+  {
+   "t": "\"We carve, we crave\": Roadwarden developer Moral Anxiety announces Roadless, a new party-based fantasy RPG set in the same world",
+   "u": "https://www.rockpapershotgun.com/we-carve-we-crave-roadwarden-developer-moral-anxiety-announces-roadless-a-new-party-based-fantasy-rpg-set-in-the-same-world",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-03T22:00:00.000Z"
+  },
+  {
+   "t": "\"What will come after us?\": The Talos Principle 3 is wrapping up its grand sci-fi puzzley narrative with a March 2027 release date",
+   "u": "https://www.rockpapershotgun.com/what-will-come-after-us-the-talos-principle-3-is-wrapping-up-its-grand-sci-fi-puzzley-narrative-with-a-march-2027-release-date",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-03T22:00:00.000Z"
+  },
+  {
+   "t": "One of the prettiest and deepest retro RPGs in recent years, Roadwarden, is getting a spiritual sequel",
+   "u": "https://www.eurogamer.net/roadwarden-spiritual-sequel-roadless-fantasy-rpg",
+   "s": "Eurogamer",
+   "d": "2026-12-03T22:00:00.000Z"
+  },
+  {
+   "t": "Thief has escaped the boring first-person stealth genre and finally achieved its glorious true form as a deckbuilder, created by former Looking Glass devs",
+   "u": "https://www.rockpapershotgun.com/thief-has-escaped-the-boring-first-person-stealth-genre-and-finally-achieved-its-glorious-true-form-as-a-deckbuilder-created-by-former-looking-glass-devs",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-03T21:30:00.000Z"
+  },
+  {
+   "t": "Warhammer 40,000: Dawn of War 4 gets a day one patch that makes painting your fidgety units easier, appeals to the ultrawide monitor crowd, and fixes some bugs",
+   "u": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4-gets-a-day-one-patch-that-makes-painting-your-fidgety-units-easier-appeals-to-the-ultrawide-mointor-crowd-and-fixes-some-bugs",
+   "s": "Rock Paper Shotgun",
+   "d": "2026-12-03T20:09:20.000Z"
+  },
+  {
+   "t": "After handing Halo over to Activision as part of devastating \"reset\", Microsoft acquires team of \"industry veterans\" to develop next Halo game",
+   "u": "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games",
+   "s": "Eurogamer",
+   "d": "2026-12-03T18:18:10.000Z"
+  },
   {
    "t": "CD Projekt Red, önümüzdeki hafta düzenlenecek The Game Awards'ta bir Witcher 4 gösterimi olacağını doğrulamış gibi görünüyor",
    "u": "https://www.eurogamer.net/witcher-4-game-awards-cd-projekt-red",
    "s": "Eurogamer",
    "d": "2026-12-03T17:13:30.000Z",
    "o": "CD Projekt Red seems to confirm a Witcher 4 showing at next week's The Game Awards"
-  },
-  {
-   "t": "Activision'ın Halo'su, Call of Duty ve Epic'ten deneyimli isimlerin liderliğindeki yeni satın alınan Methodical Games tarafından geliştirilecek",
-   "u": "https://www.pcgamer.com/games/halo/activisions-halo-will-be-made-by-newly-acquired-methodical-games-led-by-call-of-duty-and-epic-vets/",
-   "s": "PC Gamer",
-   "d": "2026-12-03T17:05:00.000Z",
-   "o": "Activision's Halo will be made by newly-acquired Methodical Games, led by Call of Duty and Epic vets"
-  },
-  {
-   "t": "Activision QA çalışanları sendikası, ilk sözleşmede garantili maaş artışları, zorunlu yoğun çalışma saatlerine ilişkin sınırlamalar ve \"tek taraflı yapay zekâ uygulamalarına yönelik koruyucu önlemler\"i güvence altına aldı",
-   "u": "https://www.rockpapershotgun.com/activision-qa-worker-union-secure-guaranteed-pay-rises-limits-on-mandatory-crunch-and-guardrails-on-unilateral-ai-implementations-in-first-contract",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-03T16:59:50.000Z",
-   "o": "Activision QA worker union secure guaranteed pay rises, limits on mandatory crunch and \"guardrails on unilateral AI implementations\" in first contract"
-  },
-  {
-   "t": "Steam geri adım atınca itch.io devreye giriyor ve Şubat ayında kendi oyun festivalini düzenleyeceğini duyuruyor",
-   "u": "https://www.pcgamer.com/software/platforms/itch-io-steps-up-after-steam-steps-back-announces-a-games-festival-of-its-own-coming-in-february/",
-   "s": "PC Gamer",
-   "d": "2026-12-03T16:55:13.000Z",
-   "o": "Itch.io steps up after Steam steps back, announces a games festival of its own coming in February"
   },
   {
    "t": "\"Uç, savaş, yarat\" - EA Motive, \"kesin Iron Man deneyimini\" yaratmayı hedeflediği için Tony Stark'a tüm gücüyle odaklanıyor.",
@@ -947,20 +1004,6 @@
    "o": "\"Flight, fight, forge\" - EA Motive is going all-in on Tony Stark as it aims to make \"the definitive Iron Man experience\""
   },
   {
-   "t": "Santa Ragione'nin Horses oyunu, Steam ve Epic mağazasından çıkarılmasından yaklaşık bir yıl sonra özel bir yıldönümü sürümüyle karşımıza çıkıyor",
-   "u": "https://www.rockpapershotgun.com/santa-ragiones-horses-gets-a-special-anniversary-edition-about-a-year-after-being-barred-from-steam-and-the-epic-store",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-03T16:00:00.000Z",
-   "o": "Santa Ragione's Horses gets a special anniversary edition about a year after being barred from Steam and the Epic store"
-  },
-  {
-   "t": "Build a Rocket Boy ile YouTuber arasında bu sabotaj iddialarıyla ilgili yasal mücadele sürerken MindsEye'ın oyunun sözde sabotajcılarıyla ilgili misyonu sessizce ortadan kalkıyor.",
-   "u": "https://www.rockpapershotgun.com/mindseye-mission-about-the-games-alleged-saboteurs-quietly-disappears-as-legal-battle-rages-between-build-a-rocket-boy-and-youtuber-over-those-sabotage-claims",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-03T15:31:20.000Z",
-   "o": "MindsEye mission about the game's alleged saboteurs quietly disappears, as legal battle rages between Build a Rocket Boy and YouTuber over those sabotage claims"
-  },
-  {
    "t": "GTA 6'nın en iyi görevlerinden birinin iki tamamen farklı sonucu var ve kimse bunların neye bağlı olduğunu bilmiyor gibi görünüyor.",
    "u": "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate",
    "s": "Eurogamer",
@@ -968,74 +1011,11 @@
    "o": "One of GTA 6's best missions has two dramatically different outcomes, and nobody seems to know what causes them"
   },
   {
-   "t": "GOG, büyük kutulu PC oyunlarınızın fotoğraflarını istiyor",
-   "u": "https://www.pcgamer.com/software/platforms/gog-wants-photos-of-your-big-box-pc-games/",
-   "s": "PC Gamer",
-   "d": "2026-12-03T14:53:55.000Z",
-   "o": "GOG wants photos of your big box PC games"
-  },
-  {
    "t": "Nintendo neden oyunların dijital sürümlerini teşvik ediyor? Görünüşe göre kutulu sürümler çok daha \"az kârlı\" olduğu için",
    "u": "https://www.eurogamer.net/nintendo-game-key-cards-profit-digital-kirby",
    "s": "Eurogamer",
    "d": "2026-12-03T14:45:00.000Z",
    "o": "Why is Nintendo reportedly pushing for digital versions of games? Because boxed releases are far \"less profitable\", apparently"
-  },
-  {
-   "t": "Devam eden hukuki sorunlar sürerken Build a Rocket Boy, MindsEye'dan tartışmalı influencer avı görevini sessizce kaldırdı",
-   "u": "https://www.eurogamer.net/build-a-rocket-boy-mindseye-blacklisted-mission-cyberboi-lawsuit",
-   "s": "Eurogamer",
-   "d": "2026-12-03T14:13:20.000Z",
-   "o": "Amid on-going legal troubles, Build a Rocket Boy quietly removes controversial influencer-hunting mission from MindsEye"
-  },
-  {
-   "t": "Canlı Yayın: Jensen Huang şu anda ABD Kongresi'nde sorgulanıyor",
-   "u": "https://www.pcgamer.com/hardware/live/news/live-jensen-huangs-public-committee-hearing-is-today/",
-   "s": "PC Gamer",
-   "d": "2026-12-03T14:01:46.000Z",
-   "o": "Live: Jensen Huang is under question at US Congress right now"
-  },
-  {
-   "t": "\"Biraz bulanık\": Xboxalypse'ten kurtulan State of Decay 3 nihayet yeni bir yayıncıya ve erken erişim tarihine kavuştu",
-   "u": "https://www.rockpapershotgun.com/a-bit-of-a-blur-having-escaped-the-xboxalypse-state-of-decay-3-finally-has-a-new-publisher-and-an-early-access-date",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-03T12:30:00.000Z",
-   "o": "\"A bit of a blur\": having escaped the Xboxalypse, State of Decay 3 finally has a new publisher and an early access date"
-  },
-  {
-   "t": "Kısmen cesur bir samuray, kısmen çevik bir ninja olan Nioh 3, 2026'nın en keskin Soulslike oyunlarından biri.",
-   "u": "https://www.rockpapershotgun.com/part-spirited-samurai-part-nimble-ninja-nioh-3-is-one-of-2026s-sharpest-soulslikes",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-03T12:00:50.000Z",
-   "o": "Part spirited samurai, part nimble ninja, Nioh 3 is one of 2026's sharpest Soulslikes"
-  },
-  {
-   "t": "Vice City'de aşk ve yıkım: GTA 6'nın merkezindeki büyüleyici dinamik",
-   "u": "https://www.eurogamer.net/gta-6-love-and-destruction-captivating-dynamic-at-heart",
-   "s": "Eurogamer",
-   "d": "2026-12-03T11:58:00.000Z",
-   "o": "Love and destruction in Vice City: the captivating dynamic at the heart of GTA 6"
-  },
-  {
-   "t": "GTA 6 her zamanki gibi tartışmalı bir oyun. Ancak Rockstar'ın işleyecek yeni konular bulması gerekiyordu: \"Aşık insanları göstermek yapabileceğimiz en yıkıcı şey hâline geldi.\"",
-   "u": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-just-as-controversial-as-its-always-been-but-rockstar-had-to-find-new-subjects-to-mine-showing-people-in-love-became-the-most-subversive-thing-we-could-do/",
-   "s": "PC Gamer",
-   "d": "2026-12-03T11:57:51.000Z",
-   "o": "GTA 6 is just as controversial as it's always been, but Rockstar had to find new subjects to mine: 'Showing people in love became the most subversive thing we could do'"
-  },
-  {
-   "t": "GTA 6 ikramiyeleriyle ilgili endişelerin, Rockstar personelinin sendikanın tanınmasına karşı oy kullanmasında rol oynadığı bildiriliyor. Aynı şekilde IWGB'nin yetenekleri ve mesajlarıyla ilgili şüphelerin de rol oynadığı söyleniyor.",
-   "u": "https://www.rockpapershotgun.com/concern-over-gta-6-bonuses-reportedly-factored-into-rockstar-staff-voting-against-union-recognition-as-did-scepticism-over-the-iwgbs-abilities-and-messaging",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-03T11:27:30.000Z",
-   "o": "Concern over GTA 6 bonuses reportedly factored into Rockstar staff voting against union recognition, as did scepticism over the IWGB's abilities and messaging"
-  },
-  {
-   "t": "RTX 5070 şu anda en popüler ekran kartı, bu sefer gerçekten öyle.",
-   "u": "https://www.pcgamer.com/hardware/graphics-cards/the-rtx-5070-is-the-most-popular-graphics-card-right-now-for-really-reals-this-time/",
-   "s": "PC Gamer",
-   "d": "2026-12-03T11:02:43.000Z",
-   "o": "The RTX 5070 is the most popular graphics card right now, for really reals this time"
   }
  ]
 }
