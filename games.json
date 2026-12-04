@@ -1,9 +1,10 @@
 {
- "updated": "2026-12-04T02:02:05.256Z",
+ "updated": "2026-12-04T08:43:33.461Z",
  "games": [
   {
    "n": "Strange Antiquities",
    "s": "epic",
+   "img": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
    "o": 249,
    "p": 0,
    "cur": "TRY",
@@ -16,6 +17,7 @@
   {
    "n": "TerraScape",
    "s": "epic",
+   "img": "https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-j7p8d.png",
    "o": 234,
    "p": 163.8,
    "cur": "TRY",
@@ -28,8 +30,26 @@
    "u": "https://store.epicgames.com/tr/p/terrascape-2b12b1"
   },
   {
+   "n": "Resident Evil Requiem",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3764200/header.jpg",
+   "o": 2675.54,
+   "p": 1524.58,
+   "cur": "TRY",
+   "pu": 29.91,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Ölüler için ağıt, yaşayanlar için kâbus. Tüylerini diken diken edecek, yürekleri hoplatan bir deneyimde ölümden kaçmaya hazırlan.",
+   "x": 1797530400000,
+   "e": "Bitiş: 17.12.2026",
+   "u": "https://store.steampowered.com/app/3764200"
+  },
+  {
    "n": "Red Dead Redemption 2",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1174180/header.jpg",
    "o": 3057.83,
    "p": 764.08,
    "cur": "TRY",
@@ -46,57 +66,9 @@
    "u": "https://store.steampowered.com/app/1174180"
   },
   {
-   "n": "Resident Evil Requiem",
-   "s": "steam",
-   "o": 2675.54,
-   "p": 1524.58,
-   "cur": "TRY",
-   "pu": 29.91,
-   "c": [
-    "aksiyon",
-    "macera"
-   ],
-   "d": "Ölüler için ağıt, yaşayanlar için kâbus. Tüylerini diken diken edecek, yürekleri hoplatan bir deneyimde ölümden kaçmaya hazırlan.",
-   "x": 1797530400000,
-   "e": "Bitiş: 17.12.2026",
-   "u": "https://store.steampowered.com/app/3764200"
-  },
-  {
-   "n": "Grand Theft Auto V Enhanced",
-   "s": "steam",
-   "o": 2293.25,
-   "p": 1008.74,
-   "cur": "TRY",
-   "pu": 19.79,
-   "c": [
-    "coop",
-    "aksiyon",
-    "macera"
-   ],
-   "d": "Eğlence dünyasının gişe rekortmenleri Grand Theft Auto V ve Grand Theft Auto Online'ı deneyimleyin. Şimdi yeni nesil için geliştirildi: Çarpıcı görseller, daha hızlı yükleme...",
-   "x": 1796666400000,
-   "e": "Bitiş: 07.12.2026",
-   "u": "https://store.steampowered.com/app/3240220"
-  },
-  {
-   "n": "Cyberpunk 2077",
-   "s": "steam",
-   "o": 2293.25,
-   "p": 687.62,
-   "cur": "TRY",
-   "pu": 13.49,
-   "c": [
-    "aksiyon",
-    "macera"
-   ],
-   "d": "Cyberpunk 2077, karanlık bir gelecekte güç, gösteriş ve vücut modifikasyonu çılgınlığına kapılmış Night City kümekentinde geçen bir açık dünya aksiyon macera…",
-   "x": 1796950800000,
-   "e": "Bitiş: 11.12.2026",
-   "u": "https://store.steampowered.com/app/1091500"
-  },
-  {
    "n": "HUNGER",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1752080/header.jpg",
    "o": 914.95,
    "p": 823.2,
    "cur": "TRY",
@@ -114,6 +86,7 @@
   {
    "n": "007 First Light",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3768760/header.jpg",
    "o": 2038.39,
    "p": 1018.94,
    "cur": "TRY",
@@ -128,8 +101,61 @@
    "u": "https://store.steampowered.com/app/3768760"
   },
   {
+   "n": "Grand Theft Auto V Enhanced",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3240220/header.jpg",
+   "o": 2293.25,
+   "p": 1008.74,
+   "cur": "TRY",
+   "pu": 19.79,
+   "c": [
+    "coop",
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Eğlence dünyasının gişe rekortmenleri Grand Theft Auto V ve Grand Theft Auto Online'ı deneyimleyin. Şimdi yeni nesil için geliştirildi: Çarpıcı görseller, daha hızlı yükleme...",
+   "x": 1796666400000,
+   "e": "Bitiş: 07.12.2026",
+   "u": "https://store.steampowered.com/app/3240220"
+  },
+  {
+   "n": "Cyberpunk 2077",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1091500/header.jpg",
+   "o": 2293.25,
+   "p": 687.62,
+   "cur": "TRY",
+   "pu": 13.49,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Cyberpunk 2077, karanlık bir gelecekte güç, gösteriş ve vücut modifikasyonu çılgınlığına kapılmış Night City kümekentinde geçen bir açık dünya aksiyon macera…",
+   "x": 1796950800000,
+   "e": "Bitiş: 11.12.2026",
+   "u": "https://store.steampowered.com/app/1091500"
+  },
+  {
+   "n": "Onimusha: Way of the Sword",
+   "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2638890/header.jpg",
+   "o": 2701.03,
+   "p": 2160.72,
+   "cur": "TRY",
+   "pu": 42.39,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Oni Eldiveni kullanan bir samuray, sinsice yaklaşan Genma tehdidine karşı Kyoto'da bir mücadele veriyor. Samuray, kanla bezenmiş çetin dövüşler arasında,…",
+   "x": 1797530400000,
+   "e": "Bitiş: 17.12.2026",
+   "u": "https://store.steampowered.com/app/2638890"
+  },
+  {
    "n": "PRAGMATA",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3357650/header.jpg",
    "o": 2293.25,
    "p": 1513.37,
    "cur": "TRY",
@@ -146,6 +172,7 @@
   {
    "n": "Warhammer 40,000: Space Marine 2",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2183900/header.jpg",
    "o": 2038.39,
    "p": 509.21,
    "cur": "TRY",
@@ -161,40 +188,28 @@
    "u": "https://store.steampowered.com/app/2183900"
   },
   {
-   "n": "Onimusha: Way of the Sword",
+   "n": "Resident Evil 4",
    "s": "steam",
-   "o": 2701.03,
-   "p": 2160.72,
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2050650/header.jpg",
+   "o": 1528.66,
+   "p": 381.78,
    "cur": "TRY",
-   "pu": 42.39,
+   "pu": 7.49,
    "c": [
+    "hayatta kalma",
+    "hikaye",
     "aksiyon",
     "macera"
    ],
-   "d": "Oni Eldiveni kullanan bir samuray, sinsice yaklaşan Genma tehdidine karşı Kyoto'da bir mücadele veriyor. Samuray, kanla bezenmiş çetin dövüşler arasında,…",
+   "d": "Hayatta kalmak sadece başlangıç. Modernleştirilmiş oynanış, yeniden yapılandırılmış bir hikaye ve son derece detaylı grafikleri ile Resident Evil 4,…",
    "x": 1797530400000,
    "e": "Bitiş: 17.12.2026",
-   "u": "https://store.steampowered.com/app/2638890"
-  },
-  {
-   "n": "Cyberpunk 2077: Phantom Liberty",
-   "s": "steam",
-   "o": 1146.37,
-   "p": 687.62,
-   "cur": "TRY",
-   "pu": 13.49,
-   "c": [
-    "aksiyon",
-    "macera"
-   ],
-   "d": "Açık dünya aksiyon macera RYO Cyberpunk 2077 Phantom Liberty genişlemesinde casusluk-gerilim deneyimi yaşayın. Siber güçlendirmeli paralı asker V ile sadakatin…",
-   "x": 1796950800000,
-   "e": "Bitiş: 11.12.2026",
-   "u": "https://store.steampowered.com/app/2138330"
+   "u": "https://store.steampowered.com/app/2050650"
   },
   {
    "n": "Dressmaker",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/4019220/header.jpg",
    "o": 435.81,
    "p": 348.65,
    "cur": "TRY",
@@ -209,6 +224,7 @@
   {
    "n": "A Castle Full of Cats",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2070550/header.jpg",
    "o": 122.33,
    "p": 48.93,
    "cur": "TRY",
@@ -223,6 +239,7 @@
   {
    "n": "A Tower Full of Cats",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2179170/header.jpg",
    "o": 178.4,
    "p": 89.2,
    "cur": "TRY",
@@ -237,6 +254,7 @@
   {
    "n": "Mesmalie",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3534790/header.jpg",
    "o": 295,
    "p": 236,
    "cur": "TRY",
@@ -251,6 +269,7 @@
   {
    "n": "Chicken Hill",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1422650/header.jpg",
    "o": 100.84,
    "p": 46.38,
    "cur": "TRY",
@@ -265,6 +284,7 @@
   {
    "n": "Tall Trails",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2393760/header.jpg",
    "o": 294.91,
    "p": 206.44,
    "cur": "TRY",
@@ -280,6 +300,7 @@
   {
    "n": "LOK Digital",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2207440/header.jpg",
    "o": 406.93,
    "p": 244.16,
    "cur": "TRY",
@@ -294,6 +315,7 @@
   {
    "n": "Slime Rancher",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/433340/header.jpg",
    "o": 456.2,
    "p": 91.24,
    "cur": "TRY",
@@ -310,6 +332,7 @@
   {
    "n": "Half-Life: Alyx",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/546560/header.jpg",
    "o": 1631.12,
    "p": 407.78,
    "cur": "TRY",
@@ -325,6 +348,7 @@
   {
    "n": "The Henry Stickmin Collection",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1089980/header.jpg",
    "o": 355.53,
    "p": 142.21,
    "cur": "TRY",
@@ -339,6 +363,7 @@
   {
    "n": "Crime Scene Cleaner",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1040200/header.jpg",
    "o": 661.91,
    "p": 463.34,
    "cur": "TRY",
@@ -354,6 +379,7 @@
   {
    "n": "Chants of Sennaar",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1931770/header.jpg",
    "o": 712.59,
    "p": 356.3,
    "cur": "TRY",
@@ -369,6 +395,7 @@
   {
    "n": "ATRI -My Dear Moments-",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1230140/header.jpg",
    "o": 535.21,
    "p": 214.08,
    "cur": "TRY",
@@ -383,6 +410,7 @@
   {
    "n": "Wobbledogs",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1424330/header.jpg",
    "o": 456.71,
    "p": 114.18,
    "cur": "TRY",
@@ -397,6 +425,7 @@
   {
    "n": "Chill with You : Lo-Fi Story",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3548580/header.jpg",
    "o": 335.63,
    "p": 218.16,
    "cur": "TRY",
@@ -412,6 +441,7 @@
   {
    "n": "Berry Bury Berry",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3370870/header.jpg",
    "o": 228.53,
    "p": 137.12,
    "cur": "TRY",
@@ -426,6 +456,7 @@
   {
    "n": "Lost in Play",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1328840/header.jpg",
    "o": 242.12,
    "p": 48.42,
    "cur": "TRY",
@@ -440,6 +471,7 @@
   {
    "n": "Picayune Dreams",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2088840/header.jpg",
    "o": 151.9,
    "p": 75.95,
    "cur": "TRY",
@@ -455,6 +487,7 @@
   {
    "n": "A Building Full of Cats",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1969080/header.jpg",
    "o": 96.85,
    "p": 29.05,
    "cur": "TRY",
@@ -467,6 +500,7 @@
   {
    "n": "The Artisan of Glimmith",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/4160210/header.jpg",
    "o": 371.08,
    "p": 278.31,
    "cur": "TRY",
@@ -481,6 +515,7 @@
   {
    "n": "CATO: Buttered Cat",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1999520/header.jpg",
    "o": 320.28,
    "p": 192.17,
    "cur": "TRY",
@@ -497,6 +532,7 @@
   {
    "n": "Flock Around",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3618030/header.jpg",
    "o": 152.19,
    "p": 106.53,
    "cur": "TRY",
@@ -511,6 +547,7 @@
   {
    "n": "Am I Nima",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3224600/header.jpg",
    "o": 560.13,
    "p": 504.12,
    "cur": "TRY",
@@ -526,6 +563,7 @@
   {
    "n": "Birdwatching Notebook",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/4111370/header.jpg",
    "o": 320.23,
    "p": 272.19,
    "cur": "TRY",
@@ -540,6 +578,7 @@
   {
    "n": "Squeakross: Home Squeak Home",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2871440/header.jpg",
    "o": 407.1,
    "p": 305.32,
    "cur": "TRY",
@@ -554,6 +593,7 @@
   {
    "n": "Woodo",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2572040/header.jpg",
    "o": 763.74,
    "p": 458.24,
    "cur": "TRY",
@@ -568,6 +608,7 @@
   {
    "n": "Pronoun Palace",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3618850/header.jpg",
    "o": 560.06,
    "p": 448.05,
    "cur": "TRY",
@@ -580,6 +621,7 @@
   {
    "n": "Sudocats",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1725640/header.jpg",
    "o": 61.17,
    "p": 24.47,
    "cur": "TRY",
@@ -592,6 +634,7 @@
   {
    "n": "Wagotabi: A Japanese Journey",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2701720/header.jpg",
    "o": 294.91,
    "p": 206.44,
    "cur": "TRY",
@@ -607,6 +650,7 @@
   {
    "n": "Sorry We're Closed",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1796580/header.jpg",
    "o": 610.94,
    "p": 427.66,
    "cur": "TRY",
@@ -625,6 +669,7 @@
   {
    "n": "Great God Grove",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2840190/header.jpg",
    "o": 636.14,
    "p": 318.07,
    "cur": "TRY",
@@ -640,6 +685,7 @@
   {
    "n": "Travellin Cats in Bali",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2356500/header.jpg",
    "o": 45.77,
    "p": 22.43,
    "cur": "TRY",
@@ -652,6 +698,7 @@
   {
    "n": "Snail Simulator",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1500740/header.jpg",
    "o": 152.19,
    "p": 106.53,
    "cur": "TRY",
@@ -669,6 +716,7 @@
   {
    "n": "Zodiacats",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/1817000/header.jpg",
    "o": 61.17,
    "p": 24.47,
    "cur": "TRY",
@@ -681,6 +729,7 @@
   {
    "n": "Travellin Cats in China",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2608040/header.jpg",
    "o": 50.97,
    "p": 24.98,
    "cur": "TRY",
@@ -693,6 +742,7 @@
   {
    "n": "Little Big Adventure 2",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/398000/header.jpg",
    "o": 253.16,
    "p": 75.95,
    "cur": "TRY",
@@ -708,6 +758,7 @@
   {
    "n": "ヒラヒラヒヒル",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2314820/header.jpg",
    "o": 635.76,
    "p": 349.67,
    "cur": "TRY",
@@ -723,6 +774,7 @@
   {
    "n": "Mumiş: Sıcacık Bir Kış",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3256150/header.jpg",
    "o": 483.22,
    "p": 362.41,
    "cur": "TRY",
@@ -737,6 +789,7 @@
   {
    "n": "Moss II VR",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2059670/header.jpg",
    "o": 1018.43,
    "p": 509.21,
    "cur": "TRY",
@@ -752,6 +805,7 @@
   {
    "n": "Capote",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3345950/header.jpg",
    "o": 182.77,
    "p": 127.94,
    "cur": "TRY",
@@ -768,6 +822,7 @@
   {
    "n": "毛绒天使疗愈人生",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2910460/header.jpg",
    "o": 101.22,
    "p": 70.85,
    "cur": "TRY",
@@ -782,6 +837,7 @@
   {
    "n": "Bit Buddy",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/3874950/header.jpg",
    "o": 76.46,
    "p": 56.58,
    "cur": "TRY",
@@ -796,6 +852,7 @@
   {
    "n": "Mushroom Nook",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/4211860/header.jpg",
    "o": 152.27,
    "p": 120.29,
    "cur": "TRY",
@@ -810,6 +867,7 @@
   {
    "n": "Bloons TD 6",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/960090/header.jpg",
    "o": 395.04,
    "p": 79.01,
    "cur": "TRY",
@@ -825,6 +883,7 @@
   {
    "n": "Satisfactory",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/526870/header.jpg",
    "o": 967.75,
    "p": 677.42,
    "cur": "TRY",
@@ -842,6 +901,7 @@
   {
    "n": "RimWorld",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/294100/header.jpg",
    "o": 916.87,
    "p": 733.49,
    "cur": "TRY",
@@ -856,25 +916,9 @@
    "u": "https://store.steampowered.com/app/294100"
   },
   {
-   "n": "Resident Evil 4",
-   "s": "steam",
-   "o": 1527.13,
-   "p": 381.78,
-   "cur": "TRY",
-   "pu": 7.49,
-   "c": [
-    "hayatta kalma",
-    "hikaye",
-    "aksiyon",
-    "macera"
-   ],
-   "d": "Hayatta kalmak sadece başlangıç. Modernleştirilmiş oynanış, yeniden yapılandırılmış bir hikaye ve son derece detaylı grafikleri ile Resident Evil 4,…",
-   "e": "",
-   "u": "https://store.steampowered.com/app/2050650"
-  },
-  {
    "n": "Slay the Spire",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/646570/header.jpg",
    "o": 585.16,
    "p": 146.29,
    "cur": "TRY",
@@ -889,6 +933,7 @@
   {
    "n": "Dispatch",
    "s": "steam",
+   "img": "https://cdn.akamai.steamstatic.com/steam/apps/2592160/header.jpg",
    "o": 763.95,
    "p": 611.16,
    "cur": "TRY",
@@ -904,6 +949,27 @@
   }
  ],
  "news": [
+  {
+   "t": "GTA 6'da Gallivanter Baller ST-D nasıl alınır?",
+   "u": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/",
+   "s": "PC Gamer",
+   "d": "2026-12-04T05:24:23.000Z",
+   "o": "How to get the Gallivanter Baller ST-D in GTA 6"
+  },
+  {
+   "t": "Piyasaya sürüldüğünde Aralık 2026 için geçerli tüm aktif Petit Planet kodları",
+   "u": "https://www.pcgamer.com/games/life-sim/petit-planet-codes/",
+   "s": "PC Gamer",
+   "d": "2026-12-04T04:38:58.000Z",
+   "o": "All active Petit Planet codes for December 2026 at launch"
+  },
+  {
+   "t": "GTA 6'da Ascot Paragon nasıl alınır?",
+   "u": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ascot-paragon-location/",
+   "s": "PC Gamer",
+   "d": "2026-12-04T04:09:36.000Z",
+   "o": "How to get the Ascot Paragon in GTA 6"
+  },
   {
    "t": "Senatör Kennedy, Jensen Huang'ı ilişkisi nedeniyle eleştiriyor: \"Sizce Elvis hâlâ yaşıyor mu?\"",
    "u": "https://www.pcgamer.com/software/ai/sen-kennedy-slams-jensen-huang-over-affair-do-you-think-elvis-is-still-alive/",
@@ -938,27 +1004,6 @@
    "s": "PC Gamer",
    "d": "2026-12-03T22:38:07.000Z",
    "o": "Twitch's new CEO is chairman of the board at Discord and a former Google executive"
-  },
-  {
-   "t": "Divinity, sarhoş edici bir karakter yaratma vaadi sunuyor: \"Kertenkele cinsel organını özelleştirmek istiyorsan buyur.\"",
-   "u": "https://www.pcgamer.com/games/rpg/divinity-makes-an-intoxicating-character-creation-promise-if-you-want-to-customise-your-lizard-genitals-be-my-guest/",
-   "s": "PC Gamer",
-   "d": "2026-12-03T22:11:36.000Z",
-   "o": "Divinity makes an intoxicating character creation promise: 'If you want to customise your lizard genitals, be my guest'"
-  },
-  {
-   "t": "Larian'ın tasarım lideri Divinity dövüş sistemi hakkında: \"Geri dönen en önemli şey element etkileşimleri\"",
-   "u": "https://www.pcgamer.com/games/rpg/larian-design-lead-on-divinity-combat-the-big-thing-that-is-coming-back-is-the-elemental-interactions/",
-   "s": "PC Gamer",
-   "d": "2026-12-03T22:11:17.000Z",
-   "o": "Larian design lead on Divinity combat: 'The big thing that is coming back is the elemental interactions'"
-  },
-  {
-   "t": "PC Gaming Show: Most Wanted 2026'da duyurulan her şey",
-   "u": "https://www.pcgamer.com/gaming-industry/events-conferences/everything-announced-at-the-pc-gaming-show-most-wanted-2026/",
-   "s": "PC Gamer",
-   "d": "2026-12-03T22:11:09.000Z",
-   "o": "Everything announced at the PC Gaming Show: Most Wanted 2026"
   },
   {
    "t": "\"Biz oyuyoruz, biz istiyoruz\": Roadwarden geliştiricisi Moral Anxiety, aynı dünyada geçen yeni bir grup tabanlı fantastik RPG olan Roadless'ı duyurdu",
