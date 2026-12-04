@@ -3,6 +3,9 @@ import { writeFileSync, readFileSync } from "node:fs";
 
 const H = { headers: { "User-Agent": "Mozilla/5.0" } };
 const getJson = async (u) => { const r = await fetch(u, H); if (!r.ok) throw new Error(r.status + " " + u); return r.json(); };
+function epicImgs(k) { k = k || []; const seen = new Set(); return k.filter((i) => /Wide|Screenshot|Thumbnail|Tall/i.test(i.type) && i.url && !seen.has(i.url) && seen.add(i.url)).map((i) => i.url).slice(0, 5); }
+function epicImg(k) { k = k || []; return (k.find((i) => /OfferImageWide|DieselStoreFrontWide/i.test(i.type)) || k.find((i) => /Thumbnail/i.test(i.type)) || k[0])?.url; }
+const steamImg = (id) => `https://cdn.akamai.steamstatic.com/steam/apps/${id}/header.jpg`;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const strip = (s = "") => s.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
 const short = (s, n = 160) => (s.length > n ? s.slice(0, n).replace(/\s\S*$/, "") + "…" : s);
@@ -49,7 +52,7 @@ async function steam() {
     let o = x.original_price / 100, p = x.final_price / 100, cur = x.currency || "USD", pu;
     if (cur === "USD" && RATE) { pu = p; o = Math.round(o * RATE * 100) / 100; p = Math.round(p * RATE * 100) / 100; cur = "TRY"; }
     out.push({
-      n: x.name, s: "steam", o, p, cur, pu, c, d: desc,
+      n: x.name, s: "steam", img: steamImg(x.id), o, p, cur, pu, c, d: desc,
       x: x.discount_expiration ? x.discount_expiration * 1000 : undefined,
       e: x.discount_expiration ? "Bitiş: " + new Date(x.discount_expiration * 1000).toLocaleDateString("tr-TR") : "",
       u: `https://store.steampowered.com/app/${x.id}`,
@@ -69,7 +72,7 @@ async function epic() {
     const slug = el.offerMappings?.[0]?.pageSlug || el.productSlug || el.urlSlug;
     const desc = short(strip(el.description));
     out.push({
-      n: el.title, s: "epic", o: tp.originalPrice / div, p: tp.discountPrice / div, cur: tp.currencyCode || "TRY",
+      n: el.title, s: "epic", img: epicImg(el.keyImages), _im: epicImgs(el.keyImages), _full: strip(el.description), o: tp.originalPrice / div, p: tp.discountPrice / div, cur: tp.currencyCode || "TRY",
       c: cats(el.title + " " + desc), d: desc,
       e: "Bitiş: " + new Date(offer.endDate).toLocaleDateString("tr-TR"), x: Date.parse(offer.endDate),
       u: slug ? `https://store.epicgames.com/tr/p/${slug}` : "https://store.epicgames.com/tr/free-games",
@@ -119,7 +122,7 @@ async function steamMore() {
     let p = +m[1] / 100, o = p / (1 - pct / 100), pu;
     if (/TL|₺/.test(b)) { o = Math.round(o * 100) / 100; }
     else { if (!RATE) continue; pu = p; p = Math.round(p * RATE * 100) / 100; o = Math.round(o * RATE * 100) / 100; }
-    out.push({ id, n, s: "steam", o, p, cur: "TRY", pu, c: [], d: "", e: "", u: `https://store.steampowered.com/app/${id}` });
+    out.push({ id, n, s: "steam", img: steamImg(id), o, p, cur: "TRY", pu, c: [], d: "", e: "", u: `https://store.steampowered.com/app/${id}` });
   }
   for (const g of out) {
     for (let t = 0; t < 2 && !g.d; t++) {
@@ -143,7 +146,7 @@ const SITE = "https://turrux.github.io/oyun-firsatlari/";
 
 // Epic indirimleri (resmi olmayan GraphQL; engellenirse atlanır)
 async function epicSale() {
-  const query = `query q($allowCountries:String,$count:Int,$country:String!,$locale:String,$onSale:Boolean,$sortBy:String,$sortDir:String){Catalog{searchStore(allowCountries:$allowCountries,count:$count,country:$country,locale:$locale,onSale:$onSale,sortBy:$sortBy,sortDir:$sortDir){elements{title description productSlug urlSlug offerMappings{pageSlug} price(country:$country){totalPrice{discountPrice originalPrice currencyCode currencyInfo{decimals}}}}}}}`;
+  const query = `query q($allowCountries:String,$count:Int,$country:String!,$locale:String,$onSale:Boolean,$sortBy:String,$sortDir:String){Catalog{searchStore(allowCountries:$allowCountries,count:$count,country:$country,locale:$locale,onSale:$onSale,sortBy:$sortBy,sortDir:$sortDir){elements{title description productSlug urlSlug keyImages{type url} offerMappings{pageSlug} price(country:$country){totalPrice{discountPrice originalPrice currencyCode currencyInfo{decimals}}}}}}}`;
   const variables = { country: "TR", allowCountries: "TR", locale: "tr", count: 60, onSale: true, sortBy: "releaseDate", sortDir: "DESC" };
   const r = await fetch("https://store.epicgames.com/graphql", {
     method: "POST",
@@ -159,7 +162,7 @@ async function epicSale() {
     const slug = el.offerMappings?.[0]?.pageSlug || el.productSlug || el.urlSlug;
     const desc = short(strip(el.description));
     out.push({
-      n: el.title, s: "epic", o: tp.originalPrice / div, p: tp.discountPrice / div, cur: tp.currencyCode || "TRY",
+      n: el.title, s: "epic", img: epicImg(el.keyImages), _im: epicImgs(el.keyImages), _full: strip(el.description), o: tp.originalPrice / div, p: tp.discountPrice / div, cur: tp.currencyCode || "TRY",
       c: cats(el.title + " " + desc), d: desc, e: "",
       u: slug ? `https://store.epicgames.com/tr/p/${slug.replace(/\/home$/, "")}` : "https://store.epicgames.com/tr/",
     });
@@ -238,6 +241,80 @@ for (const n of await news()) {
   await sleep(300);
 }
 
+// ---- Oyun ayrıntıları (details.json): resimler, Türkçe açıklama, puan ve yorumlar ----
+const LBL = { 9: "Aşırı Olumlu", 8: "Çok Olumlu", 7: "Olumlu", 6: "Çoğunlukla Olumlu", 5: "Karışık", 4: "Çoğunlukla Olumsuz", 3: "Olumsuz", 2: "Çok Olumsuz", 1: "Aşırı Olumsuz" };
+const BADSUB = ["orospu", "siktir", "yarrak", "pezevenk", "fuck", "nigg", "fagg", "cunt", "bitch", "whore", "retard", "amına", "amina", "http", "www."];
+const BADTOK = new Set(["amk", "aq", "amq", "sik", "ibne", "piç", "pic", "kahpe", "shit", "dick", "slut"]);
+const dirty = (t) => { const l = t.toLowerCase(); return BADSUB.some((w) => l.includes(w)) || l.split(/[^a-zçğıöşü0-9]+/).some((w) => BADTOK.has(w)); };
+const cleanRev = (t) => short(t.replace(/\[\/?[a-z0-9*=_#]+[^\]]*\]/gi, " ").replace(/https?:\S+/g, "").replace(/\s+/g, " ").trim(), 380);
+const normName = (n) => n.toLowerCase().replace(/[^a-z0-9]+/g, "");
+
+async function steamDetail(id) {
+  const d = {};
+  const a = await getJson(`https://store.steampowered.com/api/appdetails?appids=${id}&cc=tr&l=turkish`);
+  const info = a[id]?.data;
+  if (info) {
+    d.img = info.header_image;
+    d.shots = (info.screenshots || []).slice(0, 6).map((s) => [s.path_thumbnail, s.path_full]);
+    d.about = short(strip(info.about_the_game || info.detailed_description || info.short_description || ""), 700);
+    d.date = info.release_date?.date;
+  }
+  await sleep(1000);
+  try {
+    const all = await getJson(`https://store.steampowered.com/appreviews/${id}?json=1&language=all&purchase_type=all&num_per_page=1`);
+    const q = all.query_summary;
+    if (q?.total_reviews) d.rate = { p: Math.round((100 * q.total_positive) / q.total_reviews), n: q.total_reviews, l: LBL[q.review_score] || "" };
+  } catch {}
+  await sleep(1000);
+  d.revs = [];
+  for (const lang of ["turkish", "english"]) {
+    if (d.revs.length >= 3) break;
+    try {
+      const r = await getJson(`https://store.steampowered.com/appreviews/${id}?json=1&language=${lang}&purchase_type=all&filter=all&num_per_page=12`);
+      for (const rv of r.reviews || []) {
+        const t = cleanRev(rv.review || "");
+        if (t.length < 25 || dirty(t)) continue;
+        d.revs.push({ up: !!rv.voted_up, h: Math.round((rv.author?.playtime_forever || 0) / 6) / 10, t, lang: lang === "turkish" ? "tr" : "en" });
+        if (d.revs.length >= 3) break;
+      }
+    } catch {}
+    await sleep(1000);
+  }
+  return d;
+}
+
+let prevDet = {};
+try { prevDet = JSON.parse(readFileSync("details.json", "utf8")); } catch {}
+const det = {};
+let budget = 60; // bir çalıştırmada en fazla bu kadar oyunun ayrıntısı yenilenir
+for (const g of games) {
+  const key = g.s + "|" + g.n, old = prevDet[key];
+  if (old && Date.now() - old.at < 3 * 864e5) { det[key] = old; continue; }
+  if (budget-- <= 0) { if (old) det[key] = old; continue; }
+  try {
+    let id = g.s === "steam" ? g.u.match(/\/app\/(\d+)/)?.[1] : null, via = "steam";
+    if (g.s === "epic") {
+      const s = await getJson(`https://store.steampowered.com/api/storesearch/?term=${encodeURIComponent(g.n)}&l=turkish&cc=tr`);
+      const hit = (s.items || []).find((i) => normName(i.name) && normName(i.name) === normName(g.n));
+      id = hit ? String(hit.id) : null; via = "steam-esles";
+      await sleep(1000);
+    }
+    const d = id ? await steamDetail(id) : {};
+    if (g.s === "epic") {
+      d.img = g.img || d.img;
+      if ((g._im || []).length >= 2) d.shots = g._im.map((u) => [u, u]);
+      if (g._full) d.about = short(g._full, 700);
+    }
+    if (id) d.via = via;
+    if (d.about && isEn(d.about)) { const t = await tr(d.about); if (t) d.about = t; await sleep(300); }
+    for (const r of d.revs || []) { if (r.lang === "en") { const t = await tr(r.t); if (t) r.tr = t; await sleep(300); } }
+    d.at = Date.now();
+    det[key] = d;
+  } catch (e) { console.error("ayrıntı hatası:", g.n, e.message); if (old) det[key] = old; }
+}
+for (const g of games) { const d = det[g.s + "|" + g.n]; if (d?.rate) { g.rp = d.rate.p; g.rn = d.rate.n; } }
+writeFileSync("details.json", JSON.stringify(det));
+
 // Fiyat geçmişi (history.json): her gün her oyunun indirimli fiyatı kaydedilir
 let hist = {};
 try { hist = JSON.parse(readFileSync("history.json", "utf8")); } catch {}
@@ -250,6 +327,6 @@ for (const g of games) {
 const cutoff = new Date(Date.now() - 180 * 864e5).toISOString().slice(0, 10);
 for (const k of Object.keys(hist)) if (hist[k][hist[k].length - 1][0] < cutoff) delete hist[k];
 writeFileSync("history.json", JSON.stringify(hist));
-writeFileSync("games.json", JSON.stringify({ updated: new Date().toISOString(), games, news: newsList }, null, 1));
+writeFileSync("games.json", JSON.stringify({ updated: new Date().toISOString(), games: games.map(({ _im, _full, ...g }) => g), news: newsList }, null, 1));
 console.log(games.length + " oyun, " + newsList.length + " haber yazıldı.");
 try { await notify(games, newsList, prev); } catch (e) { console.error("Discord hatası:", e.message); }

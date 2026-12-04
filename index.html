@@ -85,6 +85,20 @@ input[type=range]{accent-color:var(--ac)}
 .lay-table .g:last-child{border-radius:0 0 var(--r,14px) var(--r,14px);border-bottom-width:1px}
 .lay-table .p{display:flex;gap:10px;align-items:center}.lay-table .old,.lay-table .end{display:none}
 .lay-table .acts{margin-top:0}.lay-table .l{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.th{width:112px;height:52px;object-fit:cover;border-radius:8px;flex:none;cursor:pointer;background:var(--tag)}
+.noimg .th,.lay-compact .th,.lay-table .th{display:none}
+.lay-grid .th,.lay-big .th{width:100%;height:auto;aspect-ratio:460/215;margin-bottom:6px}
+@media(max-width:480px){.th{width:84px;height:40px}}
+.dt{position:fixed;inset:0;background:var(--bg);z-index:30;overflow-y:auto;display:none;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.dt.show{display:block}
+.dtb{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}
+.hero{width:100%;border-radius:var(--r,14px);display:block;margin-bottom:12px;background:var(--tag)}
+.dh{font-size:22px;margin:4px 0 8px;display:flex;align-items:center;gap:8px}
+.rate{margin:10px 0;padding:10px 12px;background:var(--card);border:1px solid var(--line);border-radius:var(--rb,10px)}
+.shots{display:flex;gap:8px;overflow-x:auto;margin:12px 0;padding-bottom:6px}.shots img{height:130px;border-radius:8px;flex:none;display:block}
+.rv{background:var(--card);border:1px solid var(--line);border-radius:var(--rb,10px);padding:10px 12px;margin:8px 0}
+.rv small{color:var(--mut)}.rv p{margin:6px 0 0;overflow-wrap:anywhere}
+.ask{background:var(--tag);border-radius:var(--rb,10px);padding:10px 12px;margin:10px 0}.ask .ib{margin:8px 8px 0 0}
 </style>
 </head>
 <body>
@@ -112,12 +126,14 @@ input[type=range]{accent-color:var(--ac)}
 <div class="set"><span>Köşeler</span><select id="sRad"><option value="soft">Yumuşak</option><option value="sharp">Keskin</option><option value="round">Çok yuvarlak</option></select></div>
 <div class="set"><span>Sayfa genişliği</span><select id="sW"><option value="narrow">Dar</option><option value="mid">Orta</option><option value="wide">Geniş</option></select></div>
 <div class="set"><span>Kategori etiketlerini göster</span><input type="checkbox" id="sTags"></div>
+<div class="set"><span>Oyun resimlerini göster</span><input type="checkbox" id="sImg"></div>
 <div class="set"><span>Açıklamaları göster</span><input type="checkbox" id="sDesc"></div>
 <div class="set"><span>Vurgu rengi</span><div class="sw" id="sw"></div></div>
 <div class="set"><span>Tüm ayarları sıfırla</span><button class="ib" id="sAll">Sıfırla</button></div>
 <div class="set"><span>Filtreleri sıfırla</span><button class="ib" id="rst">Sıfırla</button></div>
 <div class="set" style="border:0"><button class="ib" id="cl" style="width:100%">Kapat</button></div>
 </div></div>
+<div class="dt" id="dt"><div class="wrap" id="dtc"></div></div>
 <script>
 // ---- VERİ: her çarşamba 03:00 sonrası yenilenir (güncelleme tarihi aşağıda) ----
 var UPDATED="";
@@ -125,7 +141,7 @@ var GAMES=[],NEWS=[],TAB="deals";
 function tl(v,cur){return v.toLocaleString("tr-TR",{style:"currency",currency:cur||"TRY",maximumFractionDigits:v<100?2:0})}
 var CATS=["coop","hikaye","hayatta kalma","aksiyon","rpg","macera","bulmaca","korku","simülasyon","strateji"];
 var COLORS=["#4f8cff","#a06bff","#ff6b81","#3ddc84","#f0a030","#22d3ee","#f5c542","#ff9a4d"];
-var S={limit:25,sort:"asc",cmp:false,desc:true,ac:COLORS[0],layout:"list",theme:"dark",fs:"m",rad:"soft",w:"narrow",tags:true};
+var S={limit:25,sort:"asc",cmp:false,desc:true,ac:COLORS[0],layout:"list",theme:"dark",fs:"m",rad:"soft",w:"narrow",tags:true,img:true};
 var DEF=JSON.parse(JSON.stringify(S));
 var F={q:"",stores:{},cats:{},free:false,fav:false,mx:1500};
 function ld(){try{var x=localStorage.getItem("oyun-set");if(x)S=Object.assign(S,JSON.parse(x))}catch(e){}if(S.cmp){S.layout="compact";S.cmp=false}}
@@ -154,7 +170,7 @@ if(a.length>=3&&cur<=min+1e-9)return '<span class="tag low">🔥 Kayıtlı en d�
 return '<span class="tag">Kayıtlı en düşük: '+f(min)+'</span>'}
 function soon(g){if(!g.x)return "";var l=g.x-Date.now();if(l<=0||l>864e5)return "";return '<div class="soon">⏰ '+Math.max(1,Math.ceil(l/36e5))+' saat kaldı</div>'}
 function loadHist(){fetch("history.json?"+Date.now()).then(function(r){return r.json()}).then(function(h){HIST=h;render()}).catch(function(){})}
-function loadVotes(){if(!CFG.url)return;rpc("get_votes",{}).then(function(x){if(x.ok&&x.d&&typeof x.d==="object"){VOTES=x.d;render()}}).catch(function(){})}
+function loadVotes(){if(!CFG.url)return;rpc("get_votes",{}).then(function(x){if(x.ok&&x.d&&typeof x.d==="object"){VOTES=x.d;render();if(CURD)paintDetail(CURD)}}).catch(function(){})}
 function vote(g){
 var k=gk(g),on=!!MY[k];
 if(on){delete MY[k];VOTES[k]=Math.max(0,(VOTES[k]||1)-1)}else{MY[k]=1;VOTES[k]=(VOTES[k]||0)+1}
@@ -162,6 +178,45 @@ jset("oyun-votes",MY);render();
 rpc("toggle_vote",{p_uid:CH.uid,p_key:k}).then(function(x){
 if(x.ok&&(x.d==="ON"||x.d==="OFF")){if(x.d==="ON")MY[k]=1;else delete MY[k];jset("oyun-votes",MY);loadVotes()}
 else{if(on){MY[k]=1}else{delete MY[k]}jset("oyun-votes",MY);loadVotes()}}).catch(function(){loadVotes()})}
+var CURD=null,DET=null,DETP=null;
+function safeUrl(u){return /^https:\/\//.test(u||"")?u:""}
+function kfmt(n){return n>=10000?Math.round(n/1000)+" B":n>=1000?(n/1000).toFixed(1)+" B":String(n)}
+function rtag(g){return g.rp?'<span class="tag">👍 %'+g.rp+' ('+kfmt(g.rn||0)+')</span>':''}
+function loadDet(){if(!DETP)DETP=fetch("details.json?"+Date.now()).then(function(r){return r.json()}).then(function(d){DET=d}).catch(function(){DET={}});return DETP}
+function openDetail(g){CURD=g;$("dt").classList.add("show");document.body.style.overflow="hidden";try{history.pushState({d:1},"")}catch(e){}paintDetail(g);$("dt").scrollTop=0;loadDet().then(function(){if(CURD===g)paintDetail(g)})}
+function closeDetail(){CURD=null;$("dt").classList.remove("show");document.body.style.overflow=""}
+function dclose(){if(history.state&&history.state.d)history.back();else closeDetail()}
+window.addEventListener("popstate",function(){if(CURD)closeDetail()});
+document.addEventListener("keydown",function(e){if(e.key=="Escape"&&CURD)dclose()});
+function paintDetail(g){
+var k=gk(g),d=DET?DET[k]:null,h="",RT=lsGet("oyun-revtr");
+h+='<div class="dtb"><button class="ib" id="dback">← Geri</button><span><button class="st" id="dfav">'+(FAV[k]?"★ Favoride":"☆ Favori")+'</button> '+(CFG.url?'<button class="st'+(MY[k]?" on":"")+'" id="dvote">👍 '+(VOTES[k]||0)+'</button>':"")+'</span></div>';
+var hero=safeUrl((d&&d.img)||g.img);
+if(hero)h+='<img class="hero" src="'+esc(hero)+'" alt="" onerror="this.style.display=\'none\'">';
+h+='<h2 class="dh">'+LG[g.s]+'<span>'+esc(g.n)+'</span></h2>';
+h+='<div>'+(g.p===0?'<span class="free">ÜCRETSİZ</span>':'<span class="off">-'+Math.round((1-g.p/g.o)*100)+'%</span> <span class="old">'+tl(g.o,g.cur)+'</span> <span class="new">'+tl(g.p,g.cur)+'</span>'+(g.pu!=null?' <small class="old" style="text-decoration:none">≈ $'+g.pu.toFixed(2)+'</small>':""))+'</div>';
+if(g.e)h+='<div class="end" style="margin-top:4px">'+esc(g.e)+'</div>';
+var r=d&&d.rate;
+if(r)h+='<div class="rate"><b>👍 %'+r.p+' olumlu</b> · '+esc(r.l||"")+' · '+r.n.toLocaleString("tr-TR")+' değerlendirme'+(d.via==="steam-esles"?' <small>(Steam kullanıcıları)</small>':'')+'</div>';
+else if(DET&&g.s==="epic")h+='<div class="rate"><small>Epic Games Store herkese açık puan ve yorum sunmuyor, bu oyun Steam\'de de bulunamadı.</small></div>';
+else if(DET)h+='<div class="rate"><small>Henüz yeterli değerlendirme yok.</small></div>';
+var ab=(d&&d.about)||g.d;
+if(ab)h+='<p style="margin:12px 0;line-height:1.55">'+esc(ab)+'</p>';
+if(d&&d.shots&&d.shots.length)h+='<div class="shots">'+d.shots.map(function(s){var t=safeUrl(s[0]),f=safeUrl(s[1])||t;return t?'<a href="'+esc(f)+'" target="_blank" rel="noopener"><img loading="lazy" src="'+esc(t)+'" alt=""></a>':""}).join("")+'</div>';
+if(d&&d.revs&&d.revs.length){
+var need=d.revs.some(function(x){return x.lang!=="tr"&&x.tr});
+h+='<h3 style="margin:16px 0 4px">Oyuncu yorumları <small style="color:var(--mut);font-weight:400">'+(d.via?"(Steam)":"")+'</small></h3>';
+if(need&&RT===null)h+='<div class="ask">💬 Yorumların bir kısmı Türkçe değil. Türkçeye çevrilsin mi?<br><button class="ib" id="drt1">Evet, çevir</button><button class="ib" id="drt0">Hayır, orijinal kalsın</button></div>';
+else if(need)h+='<div style="margin:4px 0"><button class="st" id="drtt">'+(RT==="yes"?"Çeviri açık · orijinali göster":"Türkçeye çevir")+'</button></div>';
+d.revs.forEach(function(x){var tt=RT==="yes"&&x.tr&&x.lang!=="tr";h+='<div class="rv"><b>'+(x.up?"👍 Önerdi":"👎 Önermedi")+'</b> <small>· '+x.h+' saat oynadı'+(tt?" · otomatik çevrildi":"")+'</small><p>'+esc(tt?x.tr:x.t)+'</p></div>'})}
+if(safeUrl(g.u))h+='<p style="margin:16px 0"><a class="ib" style="text-decoration:none;color:var(--tx);display:inline-block" href="'+esc(g.u)+'" target="_blank" rel="noopener">Mağazada aç ↗</a></p>';
+$("dtc").innerHTML=h;
+$("dback").onclick=dclose;
+$("dfav").onclick=function(){if(FAV[k])delete FAV[k];else FAV[k]=1;jset("oyun-fav",FAV);render();paintDetail(g)};
+if($("dvote"))$("dvote").onclick=function(){vote(g);paintDetail(g)};
+if($("drt1"))$("drt1").onclick=function(){lsSet("oyun-revtr","yes");paintDetail(g)};
+if($("drt0"))$("drt0").onclick=function(){lsSet("oyun-revtr","no");paintDetail(g)};
+if($("drtt"))$("drtt").onclick=function(){lsSet("oyun-revtr",RT==="yes"?"no":"yes");paintDetail(g)}}
 var CFG={url:"https://nmahcemfzmsyueyzhpzb.supabase.co",key:"sb_publishable_tsAkNt-guB6z5Xb1aoP9iA_tOroJXVg"}; // Supabase Project URL ve anahtar buraya
 var ROOMS=[["genel","💬 Genel"],["coop","🤝 Co-op arkadaş bul"],["firsat","🎁 Fırsat paylaş"]];
 var CH={msgs:[],sig:null,timer:null,nick:"",uid:"",first:true,admin:"",room:"genel"};
@@ -257,10 +312,10 @@ var da=a.o?1-a.p/a.o:0,db=b.o?1-b.p/b.o:0;return S.sort=="asc"?a.p-b.p:S.sort=="
 var total=L.length;if(S.limit)L=L.slice(0,S.limit);
 CUR=L;var h="";L.forEach(function(g,i){
 var pr=g.p===0?'<span class="free">ÜCRETSİZ</span>'+(g.o>0?'<div class="old" style="margin-top:4px">'+tl(g.o,g.cur)+'</div>':''):'<div class="off">-'+Math.round((1-g.p/g.o)*100)+'%</div><div><span class="old">'+tl(g.o,g.cur)+'</span> <span class="new">'+tl(g.p,g.cur)+'</span></div>'+(g.pu!=null?'<div class="end">≈ $'+g.pu.toFixed(2)+'</div>':'');
-var k=gk(g),nm=esc(g.n),lk=/^https:\/\//.test(g.u||"")?'<a href="'+esc(g.u)+'" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">'+nm+'</a>':nm;
-h+='<div class="g"><div class="l"><div class="t">'+LG[g.s]+'<span>'+lk+'</span></div>'+
+var k=gk(g),nm=esc(g.n),lk='<a href="#" data-open="'+i+'" style="color:inherit;text-decoration:none">'+nm+'</a>',th=safeUrl(g.img)?'<img class="th" loading="lazy" src="'+esc(g.img)+'" alt="" data-open="'+i+'" onerror="this.style.display=\'none\'">':'';
+h+='<div class="g">'+th+'<div class="l"><div class="t">'+LG[g.s]+'<span>'+lk+'</span></div>'+
 (S.desc?'<div class="d">'+esc(g.d)+'</div>':'')+
-'<div class="tags">'+g.c.map(function(c){return '<span class="tag">'+esc(c)+'</span>'}).join("")+histTag(g)+'</div>'+
+'<div class="tags">'+g.c.map(function(c){return '<span class="tag">'+esc(c)+'</span>'}).join("")+histTag(g)+rtag(g)+'</div>'+
 '<div class="acts"><button class="st" data-fav="'+i+'" title="Favori">'+(FAV[k]?'★':'☆')+'</button>'+(CFG.url?'<button class="st'+(MY[k]?' on':'')+'" data-vote="'+i+'" title="İyi fırsat">👍 '+(VOTES[k]||0)+'</button>':'')+'</div></div>'+
 '<div class="p">'+pr+'<div class="end">'+esc(g.e||"")+'</div>'+soon(g)+'</div></div>'});
 $("list").innerHTML=h||'<div class="empty">Bu filtrelere uyan oyun yok.</div>';
@@ -270,18 +325,19 @@ var ZOOM={s:.9,m:1,l:1.15,xl:1.3},RAD={soft:["14px","99px","10px"],sharp:["3px",
 function apply(){var r=document.documentElement,rd=RAD[S.rad]||RAD.soft;
 r.style.setProperty("--ac",S.ac);r.setAttribute("data-theme",S.theme);
 r.style.setProperty("--z",ZOOM[S.fs]||1);r.style.setProperty("--r",rd[0]);r.style.setProperty("--rc",rd[1]);r.style.setProperty("--rb",rd[2]);
-r.style.setProperty("--w",WID[S.w]||WID.narrow);r.classList.toggle("notags",!S.tags);
+r.style.setProperty("--w",WID[S.w]||WID.narrow);r.classList.toggle("notags",!S.tags);r.classList.toggle("noimg",!S.img);
 var m=document.querySelector("meta[name=theme-color]");if(m)m.setAttribute("content",TBG[S.theme]||"#0f1115")}
 function syncSet(){
-$("sSort").value=S.sort;$("sLim").value=S.limit;$("sDesc").checked=S.desc;$("sTags").checked=S.tags;
+$("sSort").value=S.sort;$("sLim").value=S.limit;$("sDesc").checked=S.desc;$("sTags").checked=S.tags;$("sImg").checked=S.img;
 $("sLay").value=S.layout;$("sTheme").value=S.theme;$("sFs").value=S.fs;$("sRad").value=S.rad;$("sW").value=S.w;
 $("sw").innerHTML=COLORS.map(function(c){return '<i data-c="'+c+'" style="background:'+c+'" class="'+(c==S.ac?"on":"")+'"></i>'}).join("")}
 function init(){ld();chatInit();apply();
 syncSet();
 $("sw").innerHTML=COLORS.map(function(c){return '<i data-c="'+c+'" style="background:'+c+'" class="'+(c==S.ac?"on":"")+'"></i>'}).join("");
 chips();sub();render();setInterval(sub,6e4);
-$("list").onclick=function(e){var t=e.target.closest("[data-fav],[data-vote]");if(!t)return;
+$("list").onclick=function(e){var t=e.target.closest("[data-fav],[data-vote],[data-open]");if(!t)return;
 if(t.dataset.fav!=null){var g=CUR[+t.dataset.fav];if(!g)return;var k=gk(g);if(FAV[k])delete FAV[k];else FAV[k]=1;jset("oyun-fav",FAV);render()}
+else if(t.dataset.open!=null){e.preventDefault();var g3=CUR[+t.dataset.open];if(g3)openDetail(g3)}
 else{var g2=CUR[+t.dataset.vote];if(g2)vote(g2)}};
 $("tabs").onclick=function(e){var t=e.target.dataset.t;if(!t)return;TAB=t;[].forEach.call($("tabs").children,function(i){i.classList.toggle("on",i.dataset.t==t)});$("filters").style.display=t=="deals"?"":"none";render()};
 $("q").oninput=function(e){F.q=e.target.value;render()};
@@ -293,6 +349,7 @@ $("openS").onclick=function(){$("pn").classList.add("show")};
 $("cl").onclick=function(){$("pn").classList.remove("show")};
 $("pn").onclick=function(e){if(e.target.id=="pn")$("pn").classList.remove("show")};
 [["sLay","layout"],["sTheme","theme"],["sFs","fs"],["sRad","rad"],["sW","w"]].forEach(function(p){$(p[0]).onchange=function(e){S[p[1]]=e.target.value;sv();apply();render()}});
+$("sImg").onchange=function(e){S.img=e.target.checked;sv();apply()};
 $("sTags").onchange=function(e){S.tags=e.target.checked;sv();apply()};
 $("sAll").onclick=function(){S=JSON.parse(JSON.stringify(DEF));sv();apply();syncSet();render()};
 $("sLim").onchange=function(e){S.limit=+e.target.value;sv();render()};
