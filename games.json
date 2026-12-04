@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:17:25.854Z",
+ "updated": "2026-12-04T00:37:44.594Z",
  "games": [
   {
    "n": "Strange Antiquities",
@@ -62,22 +62,6 @@
    "u": "https://store.steampowered.com/app/3764200"
   },
   {
-   "n": "Cyberpunk 2077",
-   "s": "steam",
-   "o": 2293.25,
-   "p": 687.62,
-   "cur": "TRY",
-   "pu": 13.49,
-   "c": [
-    "aksiyon",
-    "macera"
-   ],
-   "d": "Cyberpunk 2077, karanlık bir gelecekte güç, gösteriş ve vücut modifikasyonu çılgınlığına kapılmış Night City kümekentinde geçen bir açık dünya aksiyon macera…",
-   "x": 1796950800000,
-   "e": "Bitiş: 11.12.2026",
-   "u": "https://store.steampowered.com/app/1091500"
-  },
-  {
    "n": "Grand Theft Auto V Enhanced",
    "s": "steam",
    "o": 2293.25,
@@ -93,6 +77,22 @@
    "x": 1796666400000,
    "e": "Bitiş: 07.12.2026",
    "u": "https://store.steampowered.com/app/3240220"
+  },
+  {
+   "n": "Cyberpunk 2077",
+   "s": "steam",
+   "o": 2293.25,
+   "p": 687.62,
+   "cur": "TRY",
+   "pu": 13.49,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Cyberpunk 2077, karanlık bir gelecekte güç, gösteriş ve vücut modifikasyonu çılgınlığına kapılmış Night City kümekentinde geçen bir açık dünya aksiyon macera…",
+   "x": 1796950800000,
+   "e": "Bitiş: 11.12.2026",
+   "u": "https://store.steampowered.com/app/1091500"
   },
   {
    "n": "HUNGER",
@@ -161,6 +161,22 @@
    "u": "https://store.steampowered.com/app/3357650"
   },
   {
+   "n": "Onimusha: Way of the Sword",
+   "s": "steam",
+   "o": 2701.03,
+   "p": 2160.72,
+   "cur": "TRY",
+   "pu": 42.39,
+   "c": [
+    "aksiyon",
+    "macera"
+   ],
+   "d": "Oni Eldiveni kullanan bir samuray, sinsice yaklaşan Genma tehdidine karşı Kyoto'da bir mücadele veriyor. Samuray, kanla bezenmiş çetin dövüşler arasında,…",
+   "x": 1797530400000,
+   "e": "Bitiş: 17.12.2026",
+   "u": "https://store.steampowered.com/app/2638890"
+  },
+  {
    "n": "Split Fiction",
    "s": "steam",
    "o": 2548.11,
@@ -176,22 +192,6 @@
    "x": 1796666400000,
    "e": "Bitiş: 07.12.2026",
    "u": "https://store.steampowered.com/app/2001120"
-  },
-  {
-   "n": "Cyberpunk 2077: Phantom Liberty",
-   "s": "steam",
-   "o": 1146.37,
-   "p": 687.62,
-   "cur": "TRY",
-   "pu": 13.49,
-   "c": [
-    "aksiyon",
-    "macera"
-   ],
-   "d": "Açık dünya aksiyon macera RYO Cyberpunk 2077 Phantom Liberty genişlemesinde casusluk-gerilim deneyimi yaşayın. Siber güçlendirmeli paralı asker V ile sadakatin…",
-   "x": 1796950800000,
-   "e": "Bitiş: 11.12.2026",
-   "u": "https://store.steampowered.com/app/2138330"
   },
   {
    "n": "Dressmaker",
