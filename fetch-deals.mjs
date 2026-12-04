@@ -50,6 +50,7 @@ async function steam() {
     if (cur === "USD" && RATE) { pu = p; o = Math.round(o * RATE * 100) / 100; p = Math.round(p * RATE * 100) / 100; cur = "TRY"; }
     out.push({
       n: x.name, s: "steam", o, p, cur, pu, c, d: desc,
+      x: x.discount_expiration ? x.discount_expiration * 1000 : undefined,
       e: x.discount_expiration ? "Bitiş: " + new Date(x.discount_expiration * 1000).toLocaleDateString("tr-TR") : "",
       u: `https://store.steampowered.com/app/${x.id}`,
     });
@@ -70,7 +71,7 @@ async function epic() {
     out.push({
       n: el.title, s: "epic", o: tp.originalPrice / div, p: tp.discountPrice / div, cur: tp.currencyCode || "TRY",
       c: cats(el.title + " " + desc), d: desc,
-      e: "Bitiş: " + new Date(offer.endDate).toLocaleDateString("tr-TR"),
+      e: "Bitiş: " + new Date(offer.endDate).toLocaleDateString("tr-TR"), x: Date.parse(offer.endDate),
       u: slug ? `https://store.epicgames.com/tr/p/${slug}` : "https://store.epicgames.com/tr/free-games",
     });
   }
@@ -237,6 +238,18 @@ for (const n of await news()) {
   await sleep(300);
 }
 
+// Fiyat geçmişi (history.json): her gün her oyunun indirimli fiyatı kaydedilir
+let hist = {};
+try { hist = JSON.parse(readFileSync("history.json", "utf8")); } catch {}
+const today = new Date().toISOString().slice(0, 10);
+for (const g of games) {
+  const k = g.s + "|" + g.n, v = g.pu ?? g.p, a = hist[k] || [];
+  if (a.length && a[a.length - 1][0] === today) a[a.length - 1][1] = v; else a.push([today, v]);
+  hist[k] = a.slice(-120);
+}
+const cutoff = new Date(Date.now() - 180 * 864e5).toISOString().slice(0, 10);
+for (const k of Object.keys(hist)) if (hist[k][hist[k].length - 1][0] < cutoff) delete hist[k];
+writeFileSync("history.json", JSON.stringify(hist));
 writeFileSync("games.json", JSON.stringify({ updated: new Date().toISOString(), games, news: newsList }, null, 1));
 console.log(games.length + " oyun, " + newsList.length + " haber yazıldı.");
 try { await notify(games, newsList, prev); } catch (e) { console.error("Discord hatası:", e.message); }
