@@ -1,5 +1,5 @@
 // Steam + Epic fırsatlarını çeker, TL fiyatlarıyla games.json yazar. Node 18+ gerekir.
-import { writeFileSync, readFileSync } from "node:fs";
+import { writeFileSync, readFileSync, mkdirSync } from "node:fs";
 
 const H = { headers: { "User-Agent": "Mozilla/5.0" } };
 const getJson = async (u) => { const r = await fetch(u, H); if (!r.ok) throw new Error(r.status + " " + u); return r.json(); };
@@ -249,6 +249,7 @@ const dirty = (t) => { const l = t.toLowerCase(); return BADSUB.some((w) => l.in
 const cleanRev = (t) => short(t.replace(/\[\/?[a-z0-9*=_#]+[^\]]*\]/gi, " ").replace(/https?:\S+/g, "").replace(/\s+/g, " ").trim(), 380);
 const normName = (n) => n.toLowerCase().replace(/[^a-z0-9]+/g, "");
 
+const reqLines = (html) => (html || "").replace(/<(br|\/li|\/p|\/ul)[^>]*>/gi, "\n").replace(/<[^>]+>/g, "").split("\n").map((l) => dec(l).replace(/\s+/g, " ").trim()).filter((l, i) => l && !(i === 0 && l.length <= 14 && l.endsWith(":"))).slice(0, 10).map((l) => short(l, 130));
 async function steamDetail(id) {
   const d = {};
   const a = await getJson(`https://store.steampowered.com/api/appdetails?appids=${id}&cc=tr&l=turkish`);
@@ -258,6 +259,12 @@ async function steamDetail(id) {
     d.shots = (info.screenshots || []).slice(0, 6).map((s) => [s.path_thumbnail, s.path_full]);
     d.about = short(strip(info.about_the_game || info.detailed_description || info.short_description || ""), 700);
     d.date = info.release_date?.date;
+    const pr = info.pc_requirements;
+    if (pr && !Array.isArray(pr) && pr.minimum) {
+      const min = reqLines(pr.minimum), rec = reqLines(pr.recommended);
+      if (min.length) d.req = { min, rec };
+    }
+    d.plat = Object.entries(info.platforms || {}).filter(([, v]) => v).map(([k]) => ({ windows: "Windows", mac: "macOS", linux: "Linux" }[k] || k));
   }
   await sleep(1000);
   try {
@@ -289,7 +296,7 @@ const det = {};
 let budget = 60; // bir çalıştırmada en fazla bu kadar oyunun ayrıntısı yenilenir
 for (const g of games) {
   const key = g.s + "|" + g.n, old = prevDet[key];
-  if (old && Date.now() - old.at < 3 * 864e5) { det[key] = old; continue; }
+  if (old && old.v === 2 && Date.now() - old.at < 3 * 864e5) { det[key] = old; continue; }
   if (budget-- <= 0) { if (old) det[key] = old; continue; }
   try {
     let id = g.s === "steam" ? g.u.match(/\/app\/(\d+)/)?.[1] : null, via = "steam";
@@ -308,12 +315,50 @@ for (const g of games) {
     if (id) d.via = via;
     if (d.about && isEn(d.about)) { const t = await tr(d.about); if (t) d.about = t; await sleep(300); }
     for (const r of d.revs || []) { if (r.lang === "en") { const t = await tr(r.t); if (t) r.tr = t; await sleep(300); } }
-    d.at = Date.now();
+    d.at = Date.now(); d.v = 2;
     det[key] = d;
   } catch (e) { console.error("ayrıntı hatası:", g.n, e.message); if (old) det[key] = old; }
 }
 for (const g of games) { const d = det[g.s + "|" + g.n]; if (d?.rate) { g.rp = d.rate.p; g.rn = d.rate.n; } }
 writeFileSync("details.json", JSON.stringify(det));
+
+// ---- Çoklu dil içeriği (tx/<dil>.json): oyun açıklamaları ve haber başlıkları ----
+const TLANGS = ["en", "de", "es", "fr", "ru", "pt", "ar"];
+const hsh = (s) => { let h = 5381; for (const c of s) h = ((h << 5) + h + c.charCodeAt(0)) | 0; return String(h); };
+let tbudget = 600, tfail = 0; // bir çalıştırmada en fazla bu kadar çeviri isteği
+async function trTo(text, lang, from = "auto") {
+  if (!text || tbudget <= 0 || tfail >= 6) return null;
+  tbudget--;
+  try {
+    const d = await getJson("https://translate.googleapis.com/translate_a/single?client=gtx&sl=" + from + "&tl=" + lang + "&dt=t&q=" + encodeURIComponent(text));
+    const t = d[0].map((x) => x[0]).join("");
+    if (t) { tfail = 0; return t; }
+  } catch {}
+  tfail++;
+  return null;
+}
+mkdirSync("tx", { recursive: true });
+for (const L of TLANGS) {
+  let old = { g: {}, n: {} };
+  try { old = JSON.parse(readFileSync(`tx/${L}.json`, "utf8")); } catch {}
+  const cur = { g: {}, n: {} };
+  for (const g of games) {
+    const key = g.s + "|" + g.n, about = det[key]?.about || "";
+    if (!g.d && !about) continue;
+    const h = hsh(g.d + "|" + about), o = old.g?.[key];
+    if (o && o.h === h) { cur.g[key] = o; continue; }
+    const d = g.d ? await trTo(g.d, L) : "";
+    const a = about ? await trTo(about, L) : "";
+    if (d || a) { cur.g[key] = { h, d: d || "", a: a || "" }; await sleep(250); }
+    else if (o) cur.g[key] = o;
+  }
+  for (const n of newsList) {
+    if (old.n?.[n.u]) { cur.n[n.u] = old.n[n.u]; continue; }
+    const t = await trTo(n.o || n.t, L, "en");
+    if (t) { cur.n[n.u] = t; await sleep(250); }
+  }
+  writeFileSync(`tx/${L}.json`, JSON.stringify(cur));
+}
 
 // Fiyat geçmişi (history.json): her gün her oyunun indirimli fiyatı kaydedilir
 let hist = {};

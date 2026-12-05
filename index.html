@@ -13,7 +13,7 @@
 *{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .wrap{max-width:var(--w,760px);margin:0 auto;padding:16px;zoom:var(--z,1)}
-header{display:flex;align-items:center;justify-content:space-between;gap:8px}
+header{flex-wrap:wrap;display:flex;align-items:center;justify-content:space-between;gap:8px}
 h1{font-size:22px;margin:0}
 .sub{color:var(--mut);font-size:13px;margin:4px 0 14px}
 button,select,input{font:inherit;color:var(--tx)}
@@ -35,7 +35,7 @@ input[type=range]{accent-color:var(--ac)}
 .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
 .tag{font-size:11.5px;background:var(--tag);border-radius:6px;padding:2px 7px;color:var(--mut)}
 .tag.s{background:#3a2f12;color:#f0c24b}
-.p{text-align:right;flex:none}
+.p{text-align:end;flex:none}
 .free{background:var(--ok);color:#06210f;font-weight:700;border-radius:8px;padding:3px 10px;display:inline-block}
 .off{background:var(--offbg);color:var(--ok);font-weight:700;border-radius:6px;padding:2px 7px;font-size:13px;display:inline-block}
 .old{color:var(--mut);text-decoration:line-through;font-size:12.5px}
@@ -52,13 +52,13 @@ input[type=range]{accent-color:var(--ac)}
 .sw{display:flex;gap:8px}.sw i{width:24px;height:24px;border-radius:50%;cursor:pointer;border:2px solid transparent}.sw i.on{border-color:var(--tx)}
 .foot{color:var(--mut);font-size:12px;text-align:center;margin:18px 0}
 .cm{height:55vh;overflow-y:auto;padding:8px 10px;background:var(--card);border:1px solid var(--line);border-radius:var(--r,14px)}
-.m{margin:8px 0;max-width:85%}.m b{font-size:12.5px;color:var(--ac)}.m small{color:var(--mut);font-size:11px;margin-left:6px}
-.m .b{background:var(--tag);padding:6px 11px;border-radius:12px;overflow-wrap:anywhere;margin-top:2px;display:inline-block;text-align:left}
-.m.me{margin-left:auto;text-align:right}.m.me .b{background:var(--ac);color:#fff}
+.m{margin:8px 0;max-width:85%}.m b{font-size:12.5px;color:var(--ac)}.m small{color:var(--mut);font-size:11px;margin-inline-start:6px}
+.m .b{background:var(--tag);padding:6px 11px;border-radius:12px;overflow-wrap:anywhere;margin-top:2px;display:inline-block;text-align:start}
+.m.me{margin-inline-start:auto;text-align:end}.m.me .b{background:var(--ac);color:#fff}
 .cf{display:flex;gap:8px;margin-top:8px}.cf input{flex:1;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:var(--rb,10px);padding:10px 12px}
 .cn{color:#ff6b81;font-size:13px;min-height:18px;margin-top:6px}.ch{display:flex;justify-content:space-between;align-items:center;color:var(--mut);font-size:12.5px;margin-bottom:8px;gap:8px}
 .adm{color:#f5c542!important}.m.gold .b{box-shadow:0 0 0 1px #f5c54299}
-.mx{background:none;border:0;color:var(--mut);cursor:pointer;font-size:12px;margin-left:6px;padding:0}
+.mx{background:none;border:0;color:var(--mut);cursor:pointer;font-size:12px;margin-inline-start:6px;padding:0}
 .acts{display:flex;gap:6px;margin-top:8px}
 .st{background:var(--tag);border:1px solid var(--line);border-radius:8px;padding:3px 10px;color:var(--tx);cursor:pointer;font-size:13px}
 .st.on{border-color:var(--ac);color:var(--ac)}
@@ -75,10 +75,10 @@ input[type=range]{accent-color:var(--ac)}
 .lay-compact .d,.lay-compact .tags,.lay-table .d,.lay-table .tags{display:none}
 .lay-compact .g{padding:8px 12px}
 #list.lay-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
-.lay-grid .g{flex-direction:column;margin:0}.lay-grid .p{text-align:left;width:100%}
+.lay-grid .g{flex-direction:column;margin:0}.lay-grid .p{text-align:start;width:100%}
 .lay-big .g{flex-direction:column;padding:18px 20px;margin-bottom:14px}
 .lay-big .t{font-size:20px}.lay-big .d{font-size:15px;margin-top:8px}.lay-big .new{font-size:26px}
-.lay-big .p{text-align:left;display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:8px}
+.lay-big .p{text-align:start;display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:8px}
 .lay-table .g{border-radius:0;margin:0;border-bottom-width:0;padding:8px 12px;align-items:center}
 .lay-table .g:nth-child(even){background:var(--bg)}
 .lay-table .g:first-child{border-radius:var(--r,14px) var(--r,14px) 0 0}
@@ -98,12 +98,15 @@ input[type=range]{accent-color:var(--ac)}
 .shots{display:flex;gap:8px;overflow-x:auto;margin:12px 0;padding-bottom:6px}.shots img{height:130px;border-radius:8px;flex:none;display:block}
 .rv{background:var(--card);border:1px solid var(--line);border-radius:var(--rb,10px);padding:10px 12px;margin:8px 0}
 .rv small{color:var(--mut)}.rv p{margin:6px 0 0;overflow-wrap:anywhere}
-.ask{background:var(--tag);border-radius:var(--rb,10px);padding:10px 12px;margin:10px 0}.ask .ib{margin:8px 8px 0 0}
+.reqg{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px}.req{background:var(--card);border:1px solid var(--line);border-radius:var(--rb,10px);padding:10px 12px}.req b{display:block;margin-bottom:4px}.req ul{margin:0;padding-left:18px;font-size:13.5px;color:var(--mut)}.req li{margin:2px 0;overflow-wrap:anywhere}
+.ask{background:var(--tag);border-radius:var(--rb,10px);padding:10px 12px;margin:10px 0}.ask .ib{margin-top:8px;margin-inline-end:8px}
+#hLang{padding:8px 6px;max-width:130px}
+html[dir=rtl] .sw{direction:ltr}
 </style>
 </head>
 <body>
 <div class="wrap" id="app">
-<header><h1><img src="icon-192.png" alt="" width="30" height="30" style="border-radius:8px;vertical-align:-7px;margin-right:8px">Oyun Fırsatları</h1><button class="ib" id="openS">⚙ Ayarlar</button></header>
+<header><h1><img src="icon-192.png" alt="" width="30" height="30" style="border-radius:8px;vertical-align:-7px;margin-right:8px">Oyun Fırsatları</h1><div style="display:flex;gap:8px;align-items:center"><select class="ib" id="hLang" aria-label="Language"></select><button class="ib" id="openS">⚙ Ayarlar</button></div></header>
 <div class="sub" id="sub"></div>
 <div class="chips" id="tabs"><span class="chip on" data-t="deals">İndirimler</span><span class="chip" data-t="news">Haberler</span><span class="chip" data-t="chat">Sohbet</span></div>
 <div id="filters"><div class="bar"><input type="search" id="q" placeholder="Oyun ara…"></div>
@@ -135,13 +138,17 @@ input[type=range]{accent-color:var(--ac)}
 </div></div>
 <div class="dt" id="dt"><div class="wrap" id="dtc"></div></div>
 <script>
+var LANGS=[["tr","Türkçe"],["en","English"],["de","Deutsch"],["es","Español"],["fr","Français"],["ru","Русский"],["pt","Português"],["ar","العربية"]];
+var LOC={tr:"tr-TR",en:"en-US",de:"de-DE",es:"es-ES",fr:"fr-FR",ru:"ru-RU",pt:"pt-BR",ar:"ar-u-nu-latn"};
+var LANG="tr",UPD="";
+function detLang(){var n=((navigator.language||"tr")+"").slice(0,2).toLowerCase();return LANGS.some(function(l){return l[0]==n})?n:"en"}
 // ---- VERİ: her çarşamba 03:00 sonrası yenilenir (güncelleme tarihi aşağıda) ----
 var UPDATED="";
 var GAMES=[],NEWS=[],TAB="deals";
-function tl(v,cur){return v.toLocaleString("tr-TR",{style:"currency",currency:cur||"TRY",maximumFractionDigits:v<100?2:0})}
+function tl(v,cur){return v.toLocaleString(LOC[LANG],{style:"currency",currency:cur||"TRY",currencyDisplay:"narrowSymbol",maximumFractionDigits:v<100?2:0})}
 var CATS=["coop","hikaye","hayatta kalma","aksiyon","rpg","macera","bulmaca","korku","simülasyon","strateji"];
 var COLORS=["#4f8cff","#a06bff","#ff6b81","#3ddc84","#f0a030","#22d3ee","#f5c542","#ff9a4d"];
-var S={limit:25,sort:"asc",cmp:false,desc:true,ac:COLORS[0],layout:"list",theme:"dark",fs:"m",rad:"soft",w:"narrow",tags:true,img:true};
+var S={limit:25,sort:"asc",cmp:false,desc:true,ac:COLORS[0],layout:"list",theme:"dark",fs:"m",rad:"soft",w:"narrow",tags:true,img:true,lang:detLang()};
 var DEF=JSON.parse(JSON.stringify(S));
 var F={q:"",stores:{},cats:{},free:false,fav:false,mx:1500};
 function ld(){try{var x=localStorage.getItem("oyun-set");if(x)S=Object.assign(S,JSON.parse(x))}catch(e){}if(S.cmp){S.layout="compact";S.cmp=false}}
@@ -150,9 +157,9 @@ var $=function(i){return document.getElementById(i)};
 var LG={
 steam:'<svg width="20" height="20" viewBox="0 0 24 24" aria-label="Steam"><circle cx="12" cy="12" r="12" fill="#1b2838"/><circle cx="14.6" cy="9.2" r="3.1" fill="none" stroke="#fff" stroke-width="1.6"/><circle cx="8.6" cy="15.6" r="2.1" fill="none" stroke="#fff" stroke-width="1.6"/><path d="M10.5 14.6l2.4-3.4" stroke="#fff" stroke-width="1.6"/></svg>',
 epic:'<svg width="20" height="20" viewBox="0 0 24 24" aria-label="Epic Games"><rect width="24" height="24" rx="5" fill="#2a2a2a"/><path d="M7 5h10v2H9.2v3.6h6.3v2H9.2V17H17v2H7z" fill="#fff"/></svg>'};
-function nextWed(){var d=new Date(),x=new Date(d);x.setHours(3,0,0,0);if(x<=d)x.setDate(x.getDate()+1);return x}
+function nextWed(){var d=new Date(),x=new Date(d);x.setUTCHours(0,0,0,0);if(x<=d)x.setUTCDate(x.getUTCDate()+1);return x}
 function sub(){var n=nextWed();var ms=n-new Date();var dd=Math.floor(ms/864e5),hh=Math.floor(ms%864e5/36e5);
-$("sub").textContent="Liste her gün 03:00’te yenilenir · Sonraki yenilenme: "+dd+" gün "+hh+" saat sonra"}
+$("sub").textContent=T("Liste her gün 03:00’te yenilenir · Sonraki yenilenme: {d} gün {h} saat sonra").replace("{d}",dd).replace("{h}",hh)}
 function chips(){
 var h="";["steam","epic"].forEach(function(s){h+='<span class="chip '+(F.stores[s]?"on":"")+'" data-s="'+s+'">'+(s=="steam"?"Steam":"Epic")+'</span>'});h+='<span class="chip '+(F.fav?"on":"")+'" data-f="1">⭐ Favoriler</span>';$("stores").innerHTML=h;
 h="";CATS.forEach(function(c){h+='<span class="chip '+(F.cats[c]?"on":"")+'" data-c="'+c+'">'+c+'</span>'});$("cats").innerHTML=h}
@@ -167,8 +174,8 @@ if(g.p===0)return "";var a=HIST[gk(g)];if(!a||a.length<2)return "";
 var cur=g.pu!=null?g.pu:g.p,min=Math.min.apply(null,a.map(function(x){return x[1]}));
 var f=function(v){return g.pu!=null?"$"+v.toFixed(2):tl(v,g.cur)};
 if(a.length>=3&&cur<=min+1e-9)return '<span class="tag low">🔥 Kayıtlı en düşük fiyat</span>';
-return '<span class="tag">Kayıtlı en düşük: '+f(min)+'</span>'}
-function soon(g){if(!g.x)return "";var l=g.x-Date.now();if(l<=0||l>864e5)return "";return '<div class="soon">⏰ '+Math.max(1,Math.ceil(l/36e5))+' saat kaldı</div>'}
+return '<span class="tag">'+T("Kayıtlı en düşük: {v}").replace("{v}",f(min))+'</span>'}
+function soon(g){if(!g.x)return "";var l=g.x-Date.now();if(l<=0||l>864e5)return "";return '<div class="soon">'+T("⏰ {h} saat kaldı").replace("{h}",Math.max(1,Math.ceil(l/36e5)))+'</div>'}
 function loadHist(){fetch("history.json?"+Date.now()).then(function(r){return r.json()}).then(function(h){HIST=h;render()}).catch(function(){})}
 function loadVotes(){if(!CFG.url)return;rpc("get_votes",{}).then(function(x){if(x.ok&&x.d&&typeof x.d==="object"){VOTES=x.d;render();if(CURD)paintDetail(CURD)}}).catch(function(){})}
 function vote(g){
@@ -180,7 +187,7 @@ if(x.ok&&(x.d==="ON"||x.d==="OFF")){if(x.d==="ON")MY[k]=1;else delete MY[k];jset
 else{if(on){MY[k]=1}else{delete MY[k]}jset("oyun-votes",MY);loadVotes()}}).catch(function(){loadVotes()})}
 var CURD=null,DET=null,DETP=null;
 function safeUrl(u){return /^https:\/\//.test(u||"")?u:""}
-function kfmt(n){return n>=10000?Math.round(n/1000)+" B":n>=1000?(n/1000).toFixed(1)+" B":String(n)}
+function kfmt(n){var u=LANG==="tr"?" B":"K";return n>=10000?Math.round(n/1000)+u:n>=1000?(n/1000).toFixed(1)+u:String(n)}
 function rtag(g){return g.rp?'<span class="tag">👍 %'+g.rp+' ('+kfmt(g.rn||0)+')</span>':''}
 function loadDet(){if(!DETP)DETP=fetch("details.json?"+Date.now()).then(function(r){return r.json()}).then(function(d){DET=d}).catch(function(){DET={}});return DETP}
 function openDetail(g){CURD=g;$("dt").classList.add("show");document.body.style.overflow="hidden";try{history.pushState({d:1},"")}catch(e){}paintDetail(g);$("dt").scrollTop=0;loadDet().then(function(){if(CURD===g)paintDetail(g)})}
@@ -193,22 +200,26 @@ var k=gk(g),d=DET?DET[k]:null,h="",RT=lsGet("oyun-revtr");
 h+='<div class="dtb"><button class="ib" id="dback">← Geri</button><span><button class="st" id="dfav">'+(FAV[k]?"★ Favoride":"☆ Favori")+'</button> '+(CFG.url?'<button class="st'+(MY[k]?" on":"")+'" id="dvote">👍 '+(VOTES[k]||0)+'</button>':"")+'</span></div>';
 var hero=safeUrl((d&&d.img)||g.img);
 if(hero)h+='<img class="hero" src="'+esc(hero)+'" alt="" onerror="this.style.display=\'none\'">';
-h+='<h2 class="dh">'+LG[g.s]+'<span>'+esc(g.n)+'</span></h2>';
+h+='<h2 class="dh">'+LG[g.s]+'<span translate="no">'+esc(g.n)+'</span></h2>';
 h+='<div>'+(g.p===0?'<span class="free">ÜCRETSİZ</span>':'<span class="off">-'+Math.round((1-g.p/g.o)*100)+'%</span> <span class="old">'+tl(g.o,g.cur)+'</span> <span class="new">'+tl(g.p,g.cur)+'</span>'+(g.pu!=null?' <small class="old" style="text-decoration:none">≈ $'+g.pu.toFixed(2)+'</small>':""))+'</div>';
-if(g.e)h+='<div class="end" style="margin-top:4px">'+esc(g.e)+'</div>';
+if(g.e||g.x)h+='<div class="end" style="margin-top:4px">'+esc(endTxt(g))+'</div>';
 var r=d&&d.rate;
-if(r)h+='<div class="rate"><b>👍 %'+r.p+' olumlu</b> · '+esc(r.l||"")+' · '+r.n.toLocaleString("tr-TR")+' değerlendirme'+(d.via==="steam-esles"?' <small>(Steam kullanıcıları)</small>':'')+'</div>';
+if(r)h+='<div class="rate"><b>👍 %'+r.p+' '+T("olumlu")+'</b> · '+esc(T(r.l||""))+' · '+r.n.toLocaleString(LOC[LANG])+' '+T("değerlendirme")+(d.via==="steam-esles"?' <small>(Steam kullanıcıları)</small>':'')+'</div>';
 else if(DET&&g.s==="epic")h+='<div class="rate"><small>Epic Games Store herkese açık puan ve yorum sunmuyor, bu oyun Steam\'de de bulunamadı.</small></div>';
 else if(DET)h+='<div class="rate"><small>Henüz yeterli değerlendirme yok.</small></div>';
-var ab=(d&&d.about)||g.d;
-if(ab)h+='<p style="margin:12px 0;line-height:1.55">'+esc(ab)+'</p>';
+var ab=(LANG!=="tr"&&TX.g&&TX.g[k]&&TX.g[k].a)||(d&&d.about)||gdesc(g);
+if(ab)h+='<p style="margin:12px 0;line-height:1.55" translate="no">'+esc(ab)+'</p>';
 if(d&&d.shots&&d.shots.length)h+='<div class="shots">'+d.shots.map(function(s){var t=safeUrl(s[0]),f=safeUrl(s[1])||t;return t?'<a href="'+esc(f)+'" target="_blank" rel="noopener"><img loading="lazy" src="'+esc(t)+'" alt=""></a>':""}).join("")+'</div>';
+if(d&&d.req){
+var bx=function(t,a){return a&&a.length?'<div class="req"><b>'+t+'</b><ul>'+a.map(function(l){return '<li translate="no">'+esc(reqTr(l))+'</li>'}).join("")+'</ul></div>':""};
+h+='<h3 style="margin:16px 0 8px">Sistem gereksinimleri <small style="color:var(--mut);font-weight:400">'+(d.via==="steam-esles"?"(Steam sayfasından)":"")+'</small></h3>'+(d.plat&&d.plat.length?'<div style="color:var(--mut);font-size:13px;margin-bottom:6px">'+esc(T("Platformlar:"))+' '+esc(d.plat.join(" · "))+'</div>':"")+'<div class="reqg">'+bx("Minimum",d.req.min)+bx("Önerilen",d.req.rec)+'</div>'}
+else if(DET&&d)h+='<p style="color:var(--mut);font-size:13px;margin:14px 0 0">Sistem gereksinimi bilgisi bulunamadı.</p>';
 if(d&&d.revs&&d.revs.length){
-var need=d.revs.some(function(x){return x.lang!=="tr"&&x.tr});
+var need=d.revs.some(function(x){return x.lang!==LANG});
 h+='<h3 style="margin:16px 0 4px">Oyuncu yorumları <small style="color:var(--mut);font-weight:400">'+(d.via?"(Steam)":"")+'</small></h3>';
 if(need&&RT===null)h+='<div class="ask">💬 Yorumların bir kısmı Türkçe değil. Türkçeye çevrilsin mi?<br><button class="ib" id="drt1">Evet, çevir</button><button class="ib" id="drt0">Hayır, orijinal kalsın</button></div>';
 else if(need)h+='<div style="margin:4px 0"><button class="st" id="drtt">'+(RT==="yes"?"Çeviri açık · orijinali göster":"Türkçeye çevir")+'</button></div>';
-d.revs.forEach(function(x){var tt=RT==="yes"&&x.tr&&x.lang!=="tr";h+='<div class="rv"><b>'+(x.up?"👍 Önerdi":"👎 Önermedi")+'</b> <small>· '+x.h+' saat oynadı'+(tt?" · otomatik çevrildi":"")+'</small><p>'+esc(tt?x.tr:x.t)+'</p></div>'})}
+d.revs.forEach(function(x){var tt=RT==="yes"&&x.lang!==LANG?revTr(x):null;h+='<div class="rv"><b>'+(x.up?"👍 Önerdi":"👎 Önermedi")+'</b> <small>· '+x.h+' '+T("saat oynadı")+(tt?" · "+T("otomatik çevrildi"):"")+'</small><p translate="no">'+esc(tt||x.t)+'</p></div>'})}
 if(safeUrl(g.u))h+='<p style="margin:16px 0"><a class="ib" style="text-decoration:none;color:var(--tx);display:inline-block" href="'+esc(g.u)+'" target="_blank" rel="noopener">Mağazada aç ↗</a></p>';
 $("dtc").innerHTML=h;
 $("dback").onclick=dclose;
@@ -217,6 +228,47 @@ if($("dvote"))$("dvote").onclick=function(){vote(g);paintDetail(g)};
 if($("drt1"))$("drt1").onclick=function(){lsSet("oyun-revtr","yes");paintDetail(g)};
 if($("drt0"))$("drt0").onclick=function(){lsSet("oyun-revtr","no");paintDetail(g)};
 if($("drtt"))$("drtt").onclick=function(){lsSet("oyun-revtr",RT==="yes"?"no":"yes");paintDetail(g)}}
+var ROWS=[["Oyun Fırsatları","Game Deals","Spiele-Angebote","Ofertas de juegos","Bons plans jeux","Скидки на игры","Ofertas de jogos","عروض الألعاب"],["Ayarlar","Settings","Einstellungen","Ajustes","Paramètres","Настройки","Configurações","الإعدادات"],["⚙ Ayarlar","⚙ Settings","⚙ Einstellungen","⚙ Ajustes","⚙ Paramètres","⚙ Настройки","⚙ Configurações","⚙ الإعدادات"],["İndirimler","Deals","Angebote","Ofertas","Promotions","Скидки","Ofertas","العروض"],["Haberler","News","Neuigkeiten","Noticias","Actualités","Новости","Notícias","الأخبار"],["Sohbet","Chat","Chat","Chat","Chat","Чат","Chat","الدردشة"],["Oyun ara…","Search games…","Spiele suchen…","Buscar juegos…","Rechercher un jeu…","Поиск игр…","Buscar jogos…","ابحث عن لعبة…"],["⭐ Favoriler","⭐ Favorites","⭐ Favoriten","⭐ Favoritos","⭐ Favoris","⭐ Избранное","⭐ Favoritos","⭐ المفضلة"],["coop","co-op","Koop","cooperativo","coop","кооператив","cooperativo","تعاوني"],["hikaye","story","Story","historia","histoire","сюжет","história","قصة"],["hayatta kalma","survival","Survival","supervivencia","survie","выживание","sobrevivência","بقاء"],["aksiyon","action","Action","acción","action","экшен","ação","أكشن"],["macera","adventure","Abenteuer","aventura","aventure","приключения","aventura","مغامرة"],["bulmaca","puzzle","Rätsel","puzles","puzzle","головоломка","quebra-cabeça","ألغاز"],["korku","horror","Horror","terror","horreur","хоррор","terror","رعب"],["simülasyon","simulation","Simulation","simulación","simulation","симулятор","simulação","محاكاة"],["strateji","strategy","Strategie","estrategia","stratégie","стратегия","estratégia","استراتيجية"],["Sadece ücretsiz","Free only","Nur kostenlos","Solo gratis","Gratuits uniquement","Только бесплатные","Somente grátis","المجانية فقط"],["Maks. fiyat","Max price","Max. Preis","Precio máx.","Prix max.","Макс. цена","Preço máx.","السعر الأقصى"],["Hepsi","All","Alle","Todos","Tous","Все","Todos","الكل"],["Listede gösterilecek oyun","Games shown in list","Angezeigte Spiele","Juegos en la lista","Jeux affichés","Игр в списке","Jogos na lista","عدد الألعاب المعروضة"],["Sıralama","Sort by","Sortierung","Ordenar","Tri","Сортировка","Ordenar","الترتيب"],["Ucuzdan pahalıya","Price: low to high","Preis aufsteigend","Precio: menor a mayor","Prix croissant","Сначала дешёвые","Menor preço","من الأرخص للأغلى"],["Pahalıdan ucuza","Price: high to low","Preis absteigend","Precio: mayor a menor","Prix décroissant","Сначала дорогие","Maior preço","من الأغلى للأرخص"],["İndirim oranı","Discount %","Rabatt in %","Descuento %","Remise %","Размер скидки","Desconto %","نسبة الخصم"],["Bitiş tarihi (yakın önce)","Ending soonest","Endet bald","Terminan antes","Se termine bientôt","Скоро заканчиваются","Terminam em breve","تنتهي قريبًا"],["En çok beğenilen","Most liked","Beliebteste","Más votados","Les plus aimés","Самые популярные","Mais curtidos","الأكثر إعجابًا"],["Düzen","Layout","Layout","Diseño","Disposition","Макет","Layout","التخطيط"],["Liste","List","Liste","Lista","Liste","Список","Lista","قائمة"],["Kompakt","Compact","Kompakt","Compacto","Compact","Компактно","Compacto","مضغوط"],["Izgara (kartlar)","Grid (cards)","Raster (Karten)","Cuadrícula (tarjetas)","Grille (cartes)","Сетка (карточки)","Grade (cartões)","شبكة (بطاقات)"],["Büyük kartlar","Large cards","Große Karten","Tarjetas grandes","Grandes cartes","Крупные карточки","Cartões grandes","بطاقات كبيرة"],["Tablo","Table","Tabelle","Tabla","Tableau","Таблица","Tabela","جدول"],["Tema","Theme","Design","Tema","Thème","Тема","Tema","السمة"],["Koyu","Dark","Dunkel","Oscuro","Sombre","Тёмная","Escuro","داكن"],["AMOLED siyah","AMOLED black","AMOLED-Schwarz","Negro AMOLED","Noir AMOLED","AMOLED чёрная","Preto AMOLED","أسود AMOLED"],["Gece mavisi","Midnight blue","Mitternachtsblau","Azul noche","Bleu nuit","Ночной синий","Azul noite","أزرق ليلي"],["Orman","Forest","Wald","Bosque","Forêt","Лес","Floresta","غابة"],["Gün batımı","Sunset","Sonnenuntergang","Atardecer","Coucher de soleil","Закат","Pôr do sol","غروب"],["Açık","Light","Hell","Claro","Clair","Светлая","Claro","فاتح"],["Yazı boyutu","Text size","Schriftgröße","Tamaño de texto","Taille du texte","Размер текста","Tamanho do texto","حجم الخط"],["Küçük","Small","Klein","Pequeño","Petit","Маленький","Pequeno","صغير"],["Normal","Normal","Normal","Normal","Normal","Обычный","Normal","عادي"],["Büyük","Large","Groß","Grande","Grand","Большой","Grande","كبير"],["Çok büyük","Extra large","Sehr groß","Muy grande","Très grand","Очень большой","Muito grande","كبير جدًا"],["Köşeler","Corners","Ecken","Esquinas","Coins","Углы","Cantos","الزوايا"],["Yumuşak","Soft","Weich","Suaves","Doux","Мягкие","Suaves","ناعمة"],["Keskin","Sharp","Eckig","Rectas","Droits","Острые","Retos","حادة"],["Çok yuvarlak","Very round","Sehr rund","Muy redondeadas","Très arrondis","Очень круглые","Bem arredondados","مستديرة جدًا"],["Sayfa genişliği","Page width","Seitenbreite","Ancho de página","Largeur de page","Ширина страницы","Largura da página","عرض الصفحة"],["Dar","Narrow","Schmal","Estrecho","Étroit","Узкая","Estreita","ضيق"],["Orta","Medium","Mittel","Medio","Moyen","Средняя","Média","متوسط"],["Geniş","Wide","Breit","Ancho","Large","Широкая","Larga","واسع"],["Kategori etiketlerini göster","Show category tags","Kategorie-Tags anzeigen","Mostrar etiquetas","Afficher les étiquettes","Показывать теги","Mostrar etiquetas","إظهار وسوم الفئات"],["Oyun resimlerini göster","Show game images","Spielbilder anzeigen","Mostrar imágenes","Afficher les images","Показывать изображения","Mostrar imagens","إظهار صور الألعاب"],["Açıklamaları göster","Show descriptions","Beschreibungen anzeigen","Mostrar descripciones","Afficher les descriptions","Показывать описания","Mostrar descrições","إظهار الأوصاف"],["Vurgu rengi","Accent color","Akzentfarbe","Color de acento","Couleur d'accent","Акцентный цвет","Cor de destaque","لون التمييز"],["Tüm ayarları sıfırla","Reset all settings","Alle Einstellungen zurücksetzen","Restablecer ajustes","Réinitialiser les paramètres","Сбросить все настройки","Redefinir configurações","إعادة ضبط كل الإعدادات"],["Filtreleri sıfırla","Reset filters","Filter zurücksetzen","Restablecer filtros","Réinitialiser les filtres","Сбросить фильтры","Redefinir filtros","إعادة ضبط المرشحات"],["Sıfırla","Reset","Zurücksetzen","Restablecer","Réinitialiser","Сбросить","Redefinir","إعادة ضبط"],["Kapat","Close","Schließen","Cerrar","Fermer","Закрыть","Fechar","إغلاق"],["ÜCRETSİZ","FREE","KOSTENLOS","GRATIS","GRATUIT","БЕСПЛАТНО","GRÁTIS","مجاني"],["İyi fırsat","Good deal","Gutes Angebot","Buena oferta","Bonne affaire","Выгодное предложение","Boa oferta","عرض جيد"],["Favori","Favorite","Favorit","Favorito","Favori","Избранное","Favorito","مفضلة"],["Bu filtrelere uyan oyun yok.","No games match these filters.","Keine Spiele passen zu diesen Filtern.","Ningún juego coincide con estos filtros.","Aucun jeu ne correspond à ces filtres.","Нет игр, подходящих под фильтры.","Nenhum jogo corresponde a estes filtros.","لا توجد ألعاب تطابق هذه المرشحات."],["Liste her gün 03:00’te yenilenir · Sonraki yenilenme: {d} gün {h} saat sonra","The list refreshes daily at 03:00 (Turkey time) · Next refresh in {d} d {h} h","Die Liste wird täglich um 03:00 Uhr (türkische Zeit) aktualisiert · Nächste Aktualisierung in {d} T {h} Std.","La lista se actualiza cada día a las 03:00 (hora de Turquía) · Próxima actualización en {d} d {h} h","La liste est mise à jour chaque jour à 03:00 (heure turque) · Prochaine mise à jour dans {d} j {h} h","Список обновляется ежедневно в 03:00 (время Турции) · Следующее обновление через {d} д {h} ч","A lista é atualizada diariamente às 03:00 (horário da Turquia) · Próxima atualização em {d} d {h} h","تُحدَّث القائمة يوميًا عند 03:00 (بتوقيت تركيا) · التحديث التالي بعد {d} يوم و{h} ساعة"],["{n} oyun · Veri güncellemesi: {u} · Fiyatlar TL","{n} games · Data updated: {u} · Prices in TRY","{n} Spiele · Daten aktualisiert: {u} · Preise in TRY","{n} juegos · Datos actualizados: {u} · Precios en TRY","{n} jeux · Données mises à jour : {u} · Prix en TRY","{n} игр · Данные обновлены: {u} · Цены в TRY","{n} jogos · Dados atualizados: {u} · Preços em TRY","{n} لعبة · آخر تحديث: {u} · الأسعار بالليرة التركية"],["{n} haber · Başlıklar otomatik çevrilir · Güncelleme: {u}","{n} articles · Titles are auto-translated · Updated: {u}","{n} Artikel · Titel werden automatisch übersetzt · Aktualisiert: {u}","{n} noticias · Títulos traducidos automáticamente · Actualizado: {u}","{n} articles · Titres traduits automatiquement · Mis à jour : {u}","{n} новостей · Заголовки переводятся автоматически · Обновлено: {u}","{n} notícias · Títulos traduzidos automaticamente · Atualizado: {u}","{n} خبر · العناوين مترجمة تلقائيًا · آخر تحديث: {u}"],["⏰ {h} saat kaldı","⏰ {h} h left","⏰ noch {h} Std.","⏰ quedan {h} h","⏰ encore {h} h","⏰ осталось {h} ч","⏰ restam {h} h","⏰ متبقي {h} ساعة"],["🔥 Kayıtlı en düşük fiyat","🔥 Lowest recorded price","🔥 Niedrigster erfasster Preis","🔥 Precio más bajo registrado","🔥 Prix le plus bas enregistré","🔥 Самая низкая зафиксированная цена","🔥 Menor preço registrado","🔥 أدنى سعر مسجّل"],["Kayıtlı en düşük: {v}","Lowest recorded: {v}","Niedrigster erfasst: {v}","Más bajo registrado: {v}","Plus bas enregistré : {v}","Минимум в записях: {v}","Menor registrado: {v}","أدنى سعر مسجّل: {v}"],["Bitiş:","Ends:","Endet:","Termina:","Se termine :","Окончание:","Termina:","ينتهي:"],["Liste yüklenemedi, internet bağlantını kontrol et.","The list could not be loaded. Check your connection.","Die Liste konnte nicht geladen werden. Prüfe deine Verbindung.","No se pudo cargar la lista. Revisa tu conexión.","Impossible de charger la liste. Vérifie ta connexion.","Не удалось загрузить список. Проверьте соединение.","Não foi possível carregar a lista. Verifique sua conexão.","تعذّر تحميل القائمة. تحقّق من اتصالك."],["Henüz haber yok. Bir sonraki güncellemeyi bekle.","No news yet. Wait for the next update.","Noch keine Neuigkeiten. Warte auf das nächste Update.","Aún no hay noticias. Espera la próxima actualización.","Pas encore d'actualités. Attends la prochaine mise à jour.","Новостей пока нет. Дождитесь следующего обновления.","Ainda não há notícias. Aguarde a próxima atualização.","لا توجد أخبار بعد. انتظر التحديث القادم."],["💬 Genel","💬 General","💬 Allgemein","💬 General","💬 Général","💬 Общий","💬 Geral","💬 عام"],["🤝 Co-op arkadaş bul","🤝 Find co-op friends","🤝 Koop-Freunde finden","🤝 Buscar amigos co-op","🤝 Trouver des amis coop","🤝 Найти друзей для коопа","🤝 Achar amigos co-op","🤝 ابحث عن أصدقاء للعب التعاوني"],["🎁 Fırsat paylaş","🎁 Share deals","🎁 Angebote teilen","🎁 Compartir ofertas","🎁 Partager des bons plans","🎁 Делиться скидками","🎁 Compartilhar ofertas","🎁 شارك العروض"],["Sohbet henüz kurulmadı.","Chat is not set up yet.","Der Chat ist noch nicht eingerichtet.","El chat aún no está configurado.","Le chat n'est pas encore configuré.","Чат ещё не настроен.","O chat ainda não foi configurado.","لم يتم إعداد الدردشة بعد."],["Sohbete girmek için bir takma ad seç","Pick a nickname to join the chat","Wähle einen Spitznamen, um dem Chat beizutreten","Elige un apodo para unirte al chat","Choisis un pseudo pour rejoindre le chat","Выберите ник, чтобы войти в чат","Escolha um apelido para entrar no chat","اختر اسمًا مستعارًا للانضمام إلى الدردشة"],["Takma ad","Nickname","Spitzname","Apodo","Pseudo","Ник","Apelido","الاسم المستعار"],["Takma ad:","Nickname:","Spitzname:","Apodo:","Pseudo :","Ник:","Apelido:","الاسم المستعار:"],["Gir","Join","Beitreten","Entrar","Rejoindre","Войти","Entrar","انضم"],["En az 2 karakter yaz.","Type at least 2 characters.","Gib mindestens 2 Zeichen ein.","Escribe al menos 2 caracteres.","Saisis au moins 2 caractères.","Введите минимум 2 символа.","Digite pelo menos 2 caracteres.","اكتب حرفين على الأقل."],["Değiştir","Change","Ändern","Cambiar","Modifier","Изменить","Alterar","تغيير"],["Mesaj yaz…","Write a message…","Nachricht schreiben…","Escribe un mensaje…","Écris un message…","Напишите сообщение…","Escreva uma mensagem…","اكتب رسالة…"],["Gönder","Send","Senden","Enviar","Envoyer","Отправить","Enviar","إرسال"],["Henüz mesaj yok. İlk yazan sen ol!","No messages yet. Be the first to write!","Noch keine Nachrichten. Schreib als Erstes!","Aún no hay mensajes. ¡Sé el primero en escribir!","Pas encore de messages. Sois le premier à écrire !","Сообщений пока нет. Напишите первым!","Ainda não há mensagens. Seja o primeiro a escrever!","لا توجد رسائل بعد. كن أول من يكتب!"],["Mesajlar herkese açıktır · Küfür ve link yasak","Messages are public · No profanity or links","Nachrichten sind öffentlich · Keine Beleidigungen oder Links","Los mensajes son públicos · Prohibidos insultos y enlaces","Les messages sont publics · Insultes et liens interdits","Сообщения публичны · Брань и ссылки запрещены","As mensagens são públicas · Proibidos palavrões e links","الرسائل علنية · يُمنع السباب والروابط"],["Mesajında yasak bir kelime var.","Your message contains a banned word.","Deine Nachricht enthält ein verbotenes Wort.","Tu mensaje contiene una palabra prohibida.","Ton message contient un mot interdit.","В вашем сообщении есть запрещённое слово.","Sua mensagem contém uma palavra proibida.","تحتوي رسالتك على كلمة محظورة."],["Link paylaşmak yasak.","Sharing links is not allowed.","Links teilen ist nicht erlaubt.","No se permite compartir enlaces.","Le partage de liens est interdit.","Делиться ссылками запрещено.","Compartilhar links não é permitido.","مشاركة الروابط غير مسموحة."],["Çok hızlı yazıyorsun, biraz bekle.","You're typing too fast, wait a moment.","Du schreibst zu schnell, warte kurz.","Escribes demasiado rápido, espera un poco.","Tu écris trop vite, attends un peu.","Вы пишете слишком быстро, подождите.","Você está digitando rápido demais, aguarde.","تكتب بسرعة كبيرة، انتظر قليلًا."],["Sohbetten engellendin.","You have been blocked from the chat.","Du wurdest aus dem Chat gesperrt.","Has sido bloqueado del chat.","Tu as été bloqué du chat.","Вы заблокированы в чате.","Você foi bloqueado do chat.","تم حظرك من الدردشة."],["Bu takma ad kullanılamaz. Sadece harf, rakam, boşluk, _ . - kullan.","This nickname can't be used. Use only letters, digits, spaces, _ . -","Dieser Spitzname ist nicht erlaubt. Nur Buchstaben, Ziffern, Leerzeichen, _ . -","Este apodo no se puede usar. Solo letras, números, espacios, _ . -","Ce pseudo n'est pas autorisé. Utilise lettres, chiffres, espaces, _ . -","Этот ник недоступен. Только буквы, цифры, пробелы, _ . -","Este apelido não pode ser usado. Use letras, números, espaços, _ . -","لا يمكن استخدام هذا الاسم. استخدم الأحرف والأرقام والمسافات و _ . - فقط"],["Mesaj gönderilemedi.","The message could not be sent.","Die Nachricht konnte nicht gesendet werden.","No se pudo enviar el mensaje.","Le message n'a pas pu être envoyé.","Не удалось отправить сообщение.","Não foi possível enviar a mensagem.","تعذّر إرسال الرسالة."],["Bağlantı hatası.","Connection error.","Verbindungsfehler.","Error de conexión.","Erreur de connexion.","Ошибка соединения.","Erro de conexão.","خطأ في الاتصال."],["← Geri","← Back","← Zurück","← Atrás","← Retour","← Назад","← Voltar","→ رجوع"],["★ Favoride","★ Favorited","★ Favorit","★ En favoritos","★ Dans les favoris","★ В избранном","★ Favoritado","★ في المفضلة"],["☆ Favori","☆ Favorite","☆ Favorit","☆ Favorito","☆ Favori","☆ В избранное","☆ Favoritar","☆ مفضلة"],["olumlu","positive","positiv","positivas","positifs","положительных","positivas","إيجابية"],["değerlendirme","reviews","Bewertungen","reseñas","avis","отзывов","avaliações","تقييم"],["Aşırı Olumlu","Overwhelmingly Positive","Überwältigend positiv","Extremadamente positivas","Extrêmement positives","Крайне положительные","Extremamente positivas","إيجابية للغاية"],["Çok Olumlu","Very Positive","Sehr positiv","Muy positivas","Très positives","Очень положительные","Muito positivas","إيجابية جدًا"],["Olumlu","Positive","Positiv","Positivas","Positives","Положительные","Positivas","إيجابية"],["Çoğunlukla Olumlu","Mostly Positive","Überwiegend positiv","Mayormente positivas","Plutôt positives","В основном положительные","Majoritariamente positivas","إيجابية في الغالب"],["Karışık","Mixed","Ausgeglichen","Variadas","Mitigées","Смешанные","Mistas","متباينة"],["Çoğunlukla Olumsuz","Mostly Negative","Überwiegend negativ","Mayormente negativas","Plutôt négatives","В основном отрицательные","Majoritariamente negativas","سلبية في الغالب"],["Olumsuz","Negative","Negativ","Negativas","Négatives","Отрицательные","Negativas","سلبية"],["Çok Olumsuz","Very Negative","Sehr negativ","Muy negativas","Très négatives","Очень отрицательные","Muito negativas","سلبية جدًا"],["Aşırı Olumsuz","Overwhelmingly Negative","Überwältigend negativ","Extremadamente negativas","Extrêmement négatives","Крайне отрицательные","Extremamente negativas","سلبية للغاية"],["(Steam kullanıcıları)","(Steam users)","(Steam-Nutzer)","(usuarios de Steam)","(utilisateurs Steam)","(пользователи Steam)","(usuários da Steam)","(مستخدمو Steam)"],["Epic Games Store herkese açık puan ve yorum sunmuyor, bu oyun Steam'de de bulunamadı.","Epic Games Store doesn't provide public ratings or reviews, and this game wasn't found on Steam.","Der Epic Games Store bietet keine öffentlichen Bewertungen, und dieses Spiel wurde auf Steam nicht gefunden.","Epic Games Store no ofrece valoraciones ni reseñas públicas, y este juego no se encontró en Steam.","L'Epic Games Store ne propose pas d'avis publics, et ce jeu n'a pas été trouvé sur Steam.","Epic Games Store не публикует оценки и отзывы, а этой игры нет в Steam.","A Epic Games Store não oferece avaliações públicas, e este jogo não foi encontrado na Steam.","لا يوفّر متجر Epic Games تقييمات أو مراجعات عامة، ولم يتم العثور على اللعبة في Steam."],["Henüz yeterli değerlendirme yok.","Not enough reviews yet.","Noch nicht genug Bewertungen.","Aún no hay suficientes reseñas.","Pas encore assez d'avis.","Пока недостаточно отзывов.","Ainda não há avaliações suficientes.","لا توجد تقييمات كافية بعد."],["Sistem gereksinimleri","System requirements","Systemanforderungen","Requisitos del sistema","Configuration requise","Системные требования","Requisitos de sistema","متطلبات النظام"],["(Steam sayfasından)","(from the Steam page)","(von der Steam-Seite)","(de la página de Steam)","(depuis la page Steam)","(со страницы Steam)","(da página da Steam)","(من صفحة Steam)"],["Platformlar:","Platforms:","Plattformen:","Plataformas:","Plateformes :","Платформы:","Plataformas:","المنصات:"],["Minimum","Minimum","Minimum","Mínimos","Minimale","Минимальные","Mínimos","الحد الأدنى"],["Önerilen","Recommended","Empfohlen","Recomendados","Recommandée","Рекомендуемые","Recomendados","الموصى به"],["Sistem gereksinimi bilgisi bulunamadı.","No system requirements info found.","Keine Systemanforderungen gefunden.","No se encontró información de requisitos.","Aucune configuration requise trouvée.","Системные требования не найдены.","Requisitos de sistema não encontrados.","لم يتم العثور على متطلبات النظام."],["İşletim sistemi:","OS:","Betriebssystem:","SO:","Système :","ОС:","Sistema operacional:","نظام التشغيل:"],["İşlemci:","Processor:","Prozessor:","Procesador:","Processeur :","Процессор:","Processador:","المعالج:"],["Bellek:","Memory:","Arbeitsspeicher:","Memoria:","Mémoire :","Память:","Memória:","الذاكرة:"],["Grafikler:","Graphics:","Grafik:","Gráficos:","Graphismes :","Видеокарта:","Placa de vídeo:","الرسوميات:"],["Depolama:","Storage:","Speicherplatz:","Almacenamiento:","Stockage :","Место на диске:","Armazenamento:","التخزين:"],["Ağ:","Network:","Netzwerk:","Red:","Réseau :","Сеть:","Rede:","الشبكة:"],["Ses Kartı:","Sound card:","Soundkarte:","Tarjeta de sonido:","Carte son :","Звуковая карта:","Placa de som:","بطاقة الصوت:"],["Ek Notlar:","Additional notes:","Zusätzliche Hinweise:","Notas adicionales:","Notes supplémentaires :","Примечания:","Notas adicionais:","ملاحظات إضافية:"],["Oyuncu yorumları","Player reviews","Spielerbewertungen","Reseñas de jugadores","Avis des joueurs","Отзывы игроков","Avaliações de jogadores","مراجعات اللاعبين"],["💬 Yorumların bir kısmı Türkçe değil. Türkçeye çevrilsin mi?","💬 Some reviews are not in your language. Translate them?","💬 Einige Bewertungen sind nicht in deiner Sprache. Übersetzen?","💬 Algunas reseñas no están en tu idioma. ¿Traducirlas?","💬 Certains avis ne sont pas dans ta langue. Les traduire ?","💬 Часть отзывов не на вашем языке. Перевести?","💬 Algumas avaliações não estão no seu idioma. Traduzir?","💬 بعض المراجعات ليست بلغتك. هل تريد ترجمتها؟"],["Evet, çevir","Yes, translate","Ja, übersetzen","Sí, traducir","Oui, traduire","Да, перевести","Sim, traduzir","نعم، ترجم"],["Hayır, orijinal kalsın","No, keep original","Nein, Original behalten","No, mantener original","Non, garder l'original","Нет, оставить оригинал","Não, manter original","لا، أبقِ الأصل"],["Çeviri açık · orijinali göster","Translation on · show original","Übersetzung an · Original zeigen","Traducción activa · mostrar original","Traduction active · afficher l'original","Перевод включён · показать оригинал","Tradução ativa · mostrar original","الترجمة مفعّلة · عرض الأصل"],["Türkçeye çevir","Translate","Übersetzen","Traducir","Traduire","Перевести","Traduzir","ترجم"],["👍 Önerdi","👍 Recommended","👍 Empfohlen","👍 Recomendado","👍 Recommandé","👍 Рекомендует","👍 Recomendou","👍 أوصى به"],["👎 Önermedi","👎 Not recommended","👎 Nicht empfohlen","👎 No recomendado","👎 Non recommandé","👎 Не рекомендует","👎 Não recomendou","👎 لم يوصِ به"],["saat oynadı","h played","Std. gespielt","h jugadas","h de jeu","ч в игре","h jogadas","ساعة لعب"],["otomatik çevrildi","auto-translated","automatisch übersetzt","traducido automáticamente","traduit automatiquement","переведено автоматически","traduzido automaticamente","مترجم تلقائيًا"],["Mağazada aç ↗","Open in store ↗","Im Store öffnen ↗","Abrir en la tienda ↗","Ouvrir dans la boutique ↗","Открыть в магазине ↗","Abrir na loja ↗","افتح في المتجر ↗"]];
+var DICT={};
+ROWS.forEach(function(r){for(var i=1;i<r.length;i++){var l=LANGS[i][0];(DICT[l]=DICT[l]||{})[r[0]]=r[i]}});
+function T(k){if(LANG==="tr")return k;var d=DICT[LANG];return d&&d[k]!==undefined?d[k]:k}
+var TX={g:{},n:{}},ORIG=new WeakMap(),CTR={},CTRP={};
+function gdesc(g){var e=LANG!=="tr"&&TX.g&&TX.g[gk(g)];return(e&&e.d)||g.d}
+function endTxt(g){return g.x?T("Bitiş:")+" "+new Date(g.x).toLocaleDateString(LOC[LANG]):(g.e||"")}
+function reqTr(l){if(LANG==="tr")return l;var i=l.indexOf(":");if(i<0)return l;var v=DICT[LANG]&&DICT[LANG][l.slice(0,i+1)];return v?v+l.slice(i+1):l}
+function trText(n){
+var p=n.parentNode;if(!p||p.nodeName=="SCRIPT"||p.nodeName=="STYLE"||(p.closest&&p.closest("[translate=no]")))return;
+var raw=ORIG.has(n)?ORIG.get(n):n.nodeValue,key=raw.trim();if(!key)return;
+var v=LANG==="tr"?undefined:(DICT[LANG]&&DICT[LANG][key]);
+if(v!==undefined){if(!ORIG.has(n))ORIG.set(n,raw);var nv=raw.replace(key,function(){return v});if(n.nodeValue!==nv)n.nodeValue=nv}
+else if(ORIG.has(n)&&n.nodeValue!==ORIG.get(n))n.nodeValue=ORIG.get(n)}
+function trAttrs(el){["placeholder","title"].forEach(function(a){
+var v=el.getAttribute(a);if(v==null)return;var k="data-o-"+a,o=el.getAttribute(k);if(o==null)o=v;
+var t=LANG==="tr"?undefined:(DICT[LANG]&&DICT[LANG][o]);
+if(t!==undefined){el.setAttribute(k,o);el.setAttribute(a,t)}else if(el.getAttribute(k)!=null)el.setAttribute(a,o)})}
+function trDom(root){
+if(!root)return;if(root.nodeType===3){trText(root);return}if(root.nodeType!==1)return;
+var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),n;while((n=w.nextNode()))trText(n);
+trAttrs(root);[].forEach.call(root.querySelectorAll("[placeholder],[title]"),trAttrs)}
+var MO=new MutationObserver(function(ms){ms.forEach(function(m){[].forEach.call(m.addedNodes,trDom)})});
+MO.observe(document.body,{childList:true,subtree:true});
+function loadTx(){
+if(LANG==="tr"){TX={g:{},n:{}};return Promise.resolve()}
+return fetch("tx/"+LANG+".json?"+Date.now()).then(function(r){return r.json()}).then(function(d){TX=d}).catch(function(){TX={g:{},n:{}}})}
+function applyLang(){
+var h=document.documentElement;h.lang=LANG;h.dir=LANG==="ar"?"rtl":"ltr";
+var hl=$("hLang");if(!hl.options.length)hl.innerHTML=LANGS.map(function(l){return '<option value="'+l[0]+'">'+l[1]+'</option>'}).join("");hl.value=LANG;
+document.title=T("Oyun Fırsatları");
+if(UPD)UPDATED=new Date(UPD).toLocaleDateString(LOC[LANG]);
+trDom(document.body);sub();chips();
+loadTx().then(function(){render();if(CURD)paintDetail(CURD)})}
+$("hLang").onchange=function(e){S.lang=e.target.value;sv();LANG=S.lang;applyLang()};
+function clientTr(text,from,to){
+return fetch("https://translate.googleapis.com/translate_a/single?client=gtx&sl="+from+"&tl="+to+"&dt=t&q="+encodeURIComponent(text)).then(function(r){return r.json()}).then(function(d){return d[0].map(function(x){return x[0]}).join("")}).catch(function(){
+return fetch("https://api.mymemory.translated.net/get?q="+encodeURIComponent(text.slice(0,450))+"&langpair="+from+"|"+to).then(function(r){return r.json()}).then(function(d){return(d.responseData&&d.responseData.translatedText)||null}).catch(function(){return null})})}
+function revTr(x){
+if(LANG==="tr"&&x.tr)return x.tr;var k=LANG+"|"+x.t;if(CTR[k])return CTR[k];
+if(!CTRP[k]){CTRP[k]=1;clientTr(x.t,x.lang,LANG).then(function(r){if(r){CTR[k]=r;if(CURD)paintDetail(CURD)}})}return null}
 var CFG={url:"https://nmahcemfzmsyueyzhpzb.supabase.co",key:"sb_publishable_tsAkNt-guB6z5Xb1aoP9iA_tOroJXVg"}; // Supabase Project URL ve anahtar buraya
 var ROOMS=[["genel","💬 Genel"],["coop","🤝 Co-op arkadaş bul"],["firsat","🎁 Fırsat paylaş"]];
 var CH={msgs:[],sig:null,timer:null,nick:"",uid:"",first:true,admin:"",room:"genel"};
@@ -241,13 +293,13 @@ box.textContent="";
 if(!CH.msgs.length){var e=document.createElement("div");e.className="empty";e.textContent="Henüz mesaj yok. İlk yazan sen ol!";box.appendChild(e)}
 CH.msgs.forEach(function(m){
 var d=document.createElement("div");d.className="m"+(m.uid===CH.uid?" me":"")+(m.is_admin?" gold":"");
-var h=document.createElement("div"),b=document.createElement("b"),sm=document.createElement("small");
+var h=document.createElement("div"),b=document.createElement("b"),sm=document.createElement("small");b.setAttribute("translate","no");
 b.textContent=(m.is_admin?"👑 ":"")+m.nick;if(m.is_admin)b.className="adm";
-sm.textContent=new Date(m.created_at).toLocaleTimeString("tr-TR",{hour:"2-digit",minute:"2-digit"});h.appendChild(b);h.appendChild(sm);
+sm.textContent=new Date(m.created_at).toLocaleTimeString(LOC[LANG],{hour:"2-digit",minute:"2-digit"});h.appendChild(b);h.appendChild(sm);
 if(CH.admin){
 var x=document.createElement("button");x.className="mx";x.textContent="✕";x.title="Mesajı sil";x.onclick=function(){act("admin_delete",{p:CH.admin,p_id:m.id},poll)};h.appendChild(x);
 if(!m.is_admin){var bn=document.createElement("button");bn.className="mx";bn.textContent="🚫";bn.title="Kullanıcıyı engelle";bn.onclick=function(){if(confirm("Bu kullanıcı engellensin ve mesajları silinsin mi?"))act("admin_ban",{p:CH.admin,p_uid:m.uid},poll)};h.appendChild(bn)}}
-var t=document.createElement("div");t.className="b";t.textContent=m.body;d.appendChild(h);d.appendChild(t);box.appendChild(d)});
+var t=document.createElement("div");t.className="b";t.setAttribute("translate","no");t.textContent=m.body;d.appendChild(h);d.appendChild(t);box.appendChild(d)});
 if(near||CH.first){box.scrollTop=box.scrollHeight;CH.first=false}}
 function send(){
 var i=$("ci"),v=i.value.trim();if(!v)return;
@@ -271,7 +323,7 @@ var go=function(){var v=$("ni").value.trim();if(v.length<2){$("ne").textContent=
 $("nb").onclick=go;$("ni").onkeydown=function(e){if(e.key=="Enter")go()};$("al").onclick=adminLogin;return}
 var head=CH.admin
 ?'<span>👑 <b class="adm">TuruX</b> (yönetici)</span><span><button class="ib" id="ac">Bu odayı temizle</button> <button class="ib" id="ao">Çıkış</button></span>'
-:'<span>Takma ad: <b id="nk"></b></span><span><button class="ib" id="nc">Değiştir</button> <button class="ib" id="al" title="Yönetici girişi">🔑</button></span>';
+:'<span>Takma ad: <b id="nk" translate="no"></b></span><span><button class="ib" id="nc">Değiştir</button> <button class="ib" id="al" title="Yönetici girişi">🔑</button></span>';
 L.innerHTML=roomsHtml()+'<div class="ch">'+head+'</div><div id="cm" class="cm"></div><div class="cf"><input id="ci" maxlength="200" placeholder="Mesaj yaz…"><button class="ib" id="cs">Gönder</button></div><div class="cn" id="ce"></div>';
 if(CH.admin){
 $("ao").onclick=function(){adminOut()};
@@ -289,10 +341,11 @@ if(x.ok&&x.d===true){CH.admin=p;lsSet("oyun-admin",p);renderChat()}
 else{var m=(x.d&&x.d.message)||"";var t=ERR[m]||"Parola yanlış.";if($("ce"))$("ce").textContent=t;else if($("ne"))$("ne").textContent=t}})}
 function renderNews(){
 var h="";NEWS.forEach(function(n){
-var dt=n.d?new Date(n.d).toLocaleDateString("tr-TR",{day:"numeric",month:"long"}):"";
-h+='<a class="g" href="'+n.u+'" target="_blank" rel="noopener" style="color:inherit;text-decoration:none"><div class="l"><div class="t" style="font-size:15px">'+n.t+'</div>'+(n.o?'<div class="d">'+n.o+'</div>':'')+'<div class="tags"><span class="tag">'+n.s+'</span>'+(dt?'<span class="tag">'+dt+'</span>':'')+'</div></div></a>'});
+var dt=n.d?new Date(n.d).toLocaleDateString(LOC[LANG],{day:"numeric",month:"long"}):"";
+var orig=n.o||n.t,ttl=LANG==="tr"?n.t:((TX.n&&TX.n[n.u])||orig),sb=LANG==="tr"?n.o:(ttl!==orig?orig:"");
+h+='<a class="g" href="'+esc(n.u)+'" target="_blank" rel="noopener" style="color:inherit;text-decoration:none"><div class="l"><div class="t" style="font-size:15px" translate="no">'+esc(ttl)+'</div>'+(sb?'<div class="d" translate="no">'+esc(sb)+'</div>':'')+'<div class="tags"><span class="tag" translate="no">'+esc(n.s)+'</span>'+(dt?'<span class="tag" translate="no">'+dt+'</span>':'')+'</div></div></a>'});
 $("list").className="";$("list").innerHTML=h||'<div class="empty">Henüz haber yok. Bir sonraki güncellemeyi bekle.</div>';
-$("foot").textContent=NEWS.length+" haber · Başlıklar otomatik çevrilir · Güncelleme: "+UPDATED}
+$("foot").textContent=T("{n} haber · Başlıklar otomatik çevrilir · Güncelleme: {u}").replace("{n}",NEWS.length).replace("{u}",UPDATED)}
 function render(){
 if(TAB!="chat")stopPoll();
 if(TAB=="chat"){if(!$("cm"))renderChat();return}
@@ -313,14 +366,14 @@ var total=L.length;if(S.limit)L=L.slice(0,S.limit);
 CUR=L;var h="";L.forEach(function(g,i){
 var pr=g.p===0?'<span class="free">ÜCRETSİZ</span>'+(g.o>0?'<div class="old" style="margin-top:4px">'+tl(g.o,g.cur)+'</div>':''):'<div class="off">-'+Math.round((1-g.p/g.o)*100)+'%</div><div><span class="old">'+tl(g.o,g.cur)+'</span> <span class="new">'+tl(g.p,g.cur)+'</span></div>'+(g.pu!=null?'<div class="end">≈ $'+g.pu.toFixed(2)+'</div>':'');
 var k=gk(g),nm=esc(g.n),lk='<a href="#" data-open="'+i+'" style="color:inherit;text-decoration:none">'+nm+'</a>',th=safeUrl(g.img)?'<img class="th" loading="lazy" src="'+esc(g.img)+'" alt="" data-open="'+i+'" onerror="this.style.display=\'none\'">':'';
-h+='<div class="g">'+th+'<div class="l"><div class="t">'+LG[g.s]+'<span>'+lk+'</span></div>'+
-(S.desc?'<div class="d">'+esc(g.d)+'</div>':'')+
+h+='<div class="g">'+th+'<div class="l"><div class="t">'+LG[g.s]+'<span translate="no">'+lk+'</span></div>'+
+(S.desc?'<div class="d" translate="no">'+esc(gdesc(g))+'</div>':'')+
 '<div class="tags">'+g.c.map(function(c){return '<span class="tag">'+esc(c)+'</span>'}).join("")+histTag(g)+rtag(g)+'</div>'+
 '<div class="acts"><button class="st" data-fav="'+i+'" title="Favori">'+(FAV[k]?'★':'☆')+'</button>'+(CFG.url?'<button class="st'+(MY[k]?' on':'')+'" data-vote="'+i+'" title="İyi fırsat">👍 '+(VOTES[k]||0)+'</button>':'')+'</div></div>'+
-'<div class="p">'+pr+'<div class="end">'+esc(g.e||"")+'</div>'+soon(g)+'</div></div>'});
+'<div class="p">'+pr+'<div class="end">'+esc(endTxt(g))+'</div>'+soon(g)+'</div></div>'});
 $("list").innerHTML=h||'<div class="empty">Bu filtrelere uyan oyun yok.</div>';
 $("list").className="lay-"+S.layout;
-$("foot").textContent=(total>L.length?L.length+" / "+total:total)+" oyun · Veri güncellemesi: "+UPDATED+" · Fiyatlar TL"}
+$("foot").textContent=T("{n} oyun · Veri güncellemesi: {u} · Fiyatlar TL").replace("{n}",total>L.length?L.length+" / "+total:total).replace("{u}",UPDATED)}
 var ZOOM={s:.9,m:1,l:1.15,xl:1.3},RAD={soft:["14px","99px","10px"],sharp:["3px","4px","3px"],round:["24px","99px","16px"]},WID={narrow:"760px",mid:"980px",wide:"1240px"},TBG={dark:"#0f1115",amoled:"#000000",blue:"#0a1428",forest:"#0d1511",sunset:"#16101c",light:"#f3f5fa"};
 function apply(){var r=document.documentElement,rd=RAD[S.rad]||RAD.soft;
 r.style.setProperty("--ac",S.ac);r.setAttribute("data-theme",S.theme);
@@ -331,7 +384,7 @@ function syncSet(){
 $("sSort").value=S.sort;$("sLim").value=S.limit;$("sDesc").checked=S.desc;$("sTags").checked=S.tags;$("sImg").checked=S.img;
 $("sLay").value=S.layout;$("sTheme").value=S.theme;$("sFs").value=S.fs;$("sRad").value=S.rad;$("sW").value=S.w;
 $("sw").innerHTML=COLORS.map(function(c){return '<i data-c="'+c+'" style="background:'+c+'" class="'+(c==S.ac?"on":"")+'"></i>'}).join("")}
-function init(){ld();chatInit();apply();
+function init(){ld();LANG=LANGS.some(function(l){return l[0]==S.lang})?S.lang:"en";chatInit();apply();
 syncSet();
 $("sw").innerHTML=COLORS.map(function(c){return '<i data-c="'+c+'" style="background:'+c+'" class="'+(c==S.ac?"on":"")+'"></i>'}).join("");
 chips();sub();render();setInterval(sub,6e4);
@@ -359,7 +412,7 @@ $("sDesc").onchange=function(e){S.desc=e.target.checked;sv();render()};
 $("sw").onclick=function(e){var c=e.target.dataset.c;if(c){S.ac=c;sv();apply();[].forEach.call($("sw").children,function(i){i.classList.toggle("on",i.dataset.c==c)})}};
 $("rst").onclick=function(){F={q:"",stores:{},cats:{},free:false,fav:false,mx:1500};$("q").value="";$("onlyFree").checked=false;$("mx").value=1500;$("mxv").textContent="Hepsi";chips();render()}}
 try{if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js")}catch(e){}
-fetch('games.json?'+Date.now()).then(function(r){return r.json()}).then(function(d){GAMES=d.games;NEWS=d.news||[];UPDATED=new Date(d.updated).toLocaleDateString('tr-TR');init();loadHist();loadVotes()}).catch(function(){init();$('list').innerHTML='<div class="empty">games.json yüklenemedi. Dosyayı sunucuya koyduğundan emin ol.</div>'});
+fetch('games.json?'+Date.now()).then(function(r){return r.json()}).then(function(d){GAMES=d.games;NEWS=d.news||[];UPD=d.updated;UPDATED=new Date(UPD).toLocaleDateString(LOC[LANG]);init();applyLang();loadHist();loadVotes()}).catch(function(){init();applyLang();$('list').innerHTML='<div class="empty">Liste yüklenemedi, internet bağlantını kontrol et.</div>'});
 </script>
 </body>
 </html>
