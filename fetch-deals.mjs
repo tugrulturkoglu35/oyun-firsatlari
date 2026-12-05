@@ -325,16 +325,17 @@ writeFileSync("details.json", JSON.stringify(det));
 // ---- Çoklu dil içeriği (tx/<dil>.json): oyun açıklamaları ve haber başlıkları ----
 const TLANGS = ["en", "de", "es", "fr", "ru", "pt", "ar"];
 const hsh = (s) => { let h = 5381; for (const c of s) h = ((h << 5) + h + c.charCodeAt(0)) | 0; return String(h); };
-let tbudget = 600, tfail = 0; // bir çalıştırmada en fazla bu kadar çeviri isteği
+let tbudget = 3000, tfail = 0, tlogged = false; // bir çalıştırmada en fazla bu kadar çeviri isteği
 async function trTo(text, lang, from = "auto") {
-  if (!text || tbudget <= 0 || tfail >= 6) return null;
+  if (!text || tbudget <= 0 || tfail >= 10) return null;
   tbudget--;
   try {
     const d = await getJson("https://translate.googleapis.com/translate_a/single?client=gtx&sl=" + from + "&tl=" + lang + "&dt=t&q=" + encodeURIComponent(text));
     const t = d[0].map((x) => x[0]).join("");
     if (t) { tfail = 0; return t; }
-  } catch {}
+  } catch (e) { if (!tlogged) { tlogged = true; console.error("çeviri hatası (ilk):", e.message); } }
   tfail++;
+  await sleep(2000);
   return null;
 }
 mkdirSync("tx", { recursive: true });
@@ -349,15 +350,16 @@ for (const L of TLANGS) {
     if (o && o.h === h) { cur.g[key] = o; continue; }
     const d = g.d ? await trTo(g.d, L) : "";
     const a = about ? await trTo(about, L) : "";
-    if (d || a) { cur.g[key] = { h, d: d || "", a: a || "" }; await sleep(250); }
+    if (d || a) { cur.g[key] = { h, d: d || "", a: a || "" }; await sleep(150); }
     else if (o) cur.g[key] = o;
   }
   for (const n of newsList) {
     if (old.n?.[n.u]) { cur.n[n.u] = old.n[n.u]; continue; }
     const t = await trTo(n.o || n.t, L, "en");
-    if (t) { cur.n[n.u] = t; await sleep(250); }
+    if (t) { cur.n[n.u] = t; await sleep(150); }
   }
   writeFileSync(`tx/${L}.json`, JSON.stringify(cur));
+  console.log(`tx/${L}.json: ${Object.keys(cur.g).length}/${games.length} oyun, ${Object.keys(cur.n).length}/${newsList.length} haber (kalan istek hakkı: ${tbudget}, ardışık hata: ${tfail})`);
 }
 
 // Fiyat geçmişi (history.json): her gün her oyunun indirimli fiyatı kaydedilir

@@ -207,7 +207,7 @@ var r=d&&d.rate;
 if(r)h+='<div class="rate"><b>👍 %'+r.p+' '+T("olumlu")+'</b> · '+esc(T(r.l||""))+' · '+r.n.toLocaleString(LOC[LANG])+' '+T("değerlendirme")+(d.via==="steam-esles"?' <small>(Steam kullanıcıları)</small>':'')+'</div>';
 else if(DET&&g.s==="epic")h+='<div class="rate"><small>Epic Games Store herkese açık puan ve yorum sunmuyor, bu oyun Steam\'de de bulunamadı.</small></div>';
 else if(DET)h+='<div class="rate"><small>Henüz yeterli değerlendirme yok.</small></div>';
-var ab=(LANG!=="tr"&&TX.g&&TX.g[k]&&TX.g[k].a)||(d&&d.about)||gdesc(g);
+var ab=(LANG!=="tr"&&TX.g&&TX.g[k]&&TX.g[k].a)||ctx(d&&d.about)||gdesc(g);
 if(ab)h+='<p style="margin:12px 0;line-height:1.55" translate="no">'+esc(ab)+'</p>';
 if(d&&d.shots&&d.shots.length)h+='<div class="shots">'+d.shots.map(function(s){var t=safeUrl(s[0]),f=safeUrl(s[1])||t;return t?'<a href="'+esc(f)+'" target="_blank" rel="noopener"><img loading="lazy" src="'+esc(t)+'" alt=""></a>':""}).join("")+'</div>';
 if(d&&d.req){
@@ -233,7 +233,13 @@ var DICT={};
 ROWS.forEach(function(r){for(var i=1;i<r.length;i++){var l=LANGS[i][0];(DICT[l]=DICT[l]||{})[r[0]]=r[i]}});
 function T(k){if(LANG==="tr")return k;var d=DICT[LANG];return d&&d[k]!==undefined?d[k]:k}
 var TX={g:{},n:{}},ORIG=new WeakMap(),CTR={},CTRP={};
-function gdesc(g){var e=LANG!=="tr"&&TX.g&&TX.g[gk(g)];return(e&&e.d)||g.d}
+var CT=jget("oyun-ct")||{},CTP={},CTQ=[],CTB=0,CTT=null;
+function saveCt(){var k=Object.keys(CT);if(k.length>400)k.slice(0,k.length-400).forEach(function(x){delete CT[x]});jset("oyun-ct",CT)}
+function pumpCt(){
+if(CTB>=3||!CTQ.length)return;var j=CTQ.shift();CTB++;
+clientTr(j[0],"auto",j[1]).then(function(r){CTB--;if(r&&LANG===j[1]){CT[j[2]]=r;saveCt();clearTimeout(CTT);CTT=setTimeout(function(){render();if(CURD)paintDetail(CURD)},400)}pumpCt()});pumpCt()}
+function ctx(t){if(!t||LANG==="tr")return t;var k=LANG+"|"+t;if(CT[k])return CT[k];if(!CTP[k]){CTP[k]=1;CTQ.push([t,LANG,k]);pumpCt()}return t}
+function gdesc(g){if(LANG==="tr")return g.d;var e=TX.g&&TX.g[gk(g)];return(e&&e.d)||ctx(g.d)}
 function endTxt(g){return g.x?T("Bitiş:")+" "+new Date(g.x).toLocaleDateString(LOC[LANG]):(g.e||"")}
 function reqTr(l){if(LANG==="tr")return l;var i=l.indexOf(":");if(i<0)return l;var v=DICT[LANG]&&DICT[LANG][l.slice(0,i+1)];return v?v+l.slice(i+1):l}
 function trText(n){
